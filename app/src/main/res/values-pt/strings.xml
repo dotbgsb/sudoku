@@ -55,7 +55,8 @@
     <string name="theme_dark">escuro</string>
     <string name="theme_light">claro</string>
     <string name="palette">paleta</string>
-    <string name="note_color">cor das notas</string>
+    <string name="note_color">cor das anotações</string>
+    <string name="note_color_about">Cor dos números pequenos que você escreve no modo notas.</string>
     <string name="locked_colors">As cores bloqueadas vêm das conquistas em extras.</string>
     <string name="sound">som</string>
     <string name="vibration">vibração</string>
@@ -72,7 +73,7 @@
     <string name="language_system">idioma do sistema</string>
 
     <string name="kind_palette">paleta</string>
-    <string name="kind_notes">cor das notas</string>
+    <string name="kind_notes">cor das anotações</string>
     <string name="kind_sound">pacote de som</string>
 
     <string name="palette_mustard">mostarda</string>

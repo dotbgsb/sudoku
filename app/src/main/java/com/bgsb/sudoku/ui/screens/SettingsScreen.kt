@@ -1,5 +1,9 @@
 package com.bgsb.sudoku.ui.screens
 
+import com.bgsb.sudoku.engine.Sudoku
+import com.bgsb.sudoku.ui.components.hardShadow
+import com.bgsb.sudoku.ui.components.Cell
+import com.bgsb.sudoku.ui.components.Board
 import com.bgsb.sudoku.ui.soundName
 import com.bgsb.sudoku.ui.noteName
 import com.bgsb.sudoku.ui.paletteName
@@ -84,6 +88,13 @@ fun SettingsScreen(model: AppModel) {
             Spacer(Modifier.height(18.dp))
             Label(stringResource(R.string.note_color))
             val c = LocalColors.current
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(bottom = 14.dp)) {
+                Box(Modifier.size(64.dp).hardShadow(c.shadow, 3.dp)) {
+                    Board(1, 1, { Cell(0, notes = listOf(1, 3, 5, 7, 9).fold(0) { m, d -> m or Sudoku.bit(d) }) }, thickEvery = 1)
+                }
+                Spacer(Modifier.width(14.dp))
+                Txt(stringResource(R.string.note_color_about), Type.small, c.fgDim, Modifier.weight(1f))
+            }
             Swatches(
                 items = Rewards.noteColors.map {
                     Swatch(it.id, noteName(it.id), when (it.color) { null -> c.fgDim; 0L -> c.accent; else -> Color(it.color) })

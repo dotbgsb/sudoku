@@ -55,7 +55,8 @@
     <string name="theme_dark">डार्क</string>
     <string name="theme_light">लाइट</string>
     <string name="palette">रंग सेट</string>
-    <string name="note_color">नोट्स का रंग</string>
+    <string name="note_color">पेंसिल निशान का रंग</string>
+    <string name="note_color_about">नोट्स मोड में लिखे जाने वाले छोटे अंकों का रंग।</string>
     <string name="locked_colors">लॉक रंग अतिरिक्त में उपलब्धियों से मिलते हैं।</string>
     <string name="sound">आवाज़</string>
     <string name="vibration">कंपन</string>
@@ -72,7 +73,7 @@
     <string name="language_system">सिस्टम की भाषा</string>
 
     <string name="kind_palette">रंग सेट</string>
-    <string name="kind_notes">नोट्स का रंग</string>
+    <string name="kind_notes">पेंसिल निशान का रंग</string>
     <string name="kind_sound">साउंड पैक</string>
 
     <string name="palette_mustard">सरसों</string>

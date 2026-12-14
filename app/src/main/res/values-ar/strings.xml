@@ -55,7 +55,8 @@
     <string name="theme_dark">داكن</string>
     <string name="theme_light">فاتح</string>
     <string name="palette">لوحة الألوان</string>
-    <string name="note_color">لون الملاحظات</string>
+    <string name="note_color">لون علامات القلم</string>
+    <string name="note_color_about">لون الأرقام الصغيرة التي تكتبها في وضع الملاحظات.</string>
     <string name="locked_colors">الألوان المقفلة تأتي من الإنجازات في الإضافات.</string>
     <string name="sound">الصوت</string>
     <string name="vibration">الاهتزاز</string>
@@ -72,7 +73,7 @@
     <string name="language_system">لغة النظام</string>
 
     <string name="kind_palette">لوحة ألوان</string>
-    <string name="kind_notes">لون الملاحظات</string>
+    <string name="kind_notes">لون علامات القلم</string>
     <string name="kind_sound">حزمة أصوات</string>
 
     <string name="palette_mustard">خردلي</string>

@@ -56,6 +56,7 @@
     <string name="theme_light">浅色</string>
     <string name="palette">配色</string>
     <string name="note_color">笔记颜色</string>
+    <string name="note_color_about">在笔记模式下写入的小数字的颜色。</string>
     <string name="locked_colors">锁定的颜色可通过额外中的成就解锁。</string>
     <string name="sound">声音</string>
     <string name="vibration">振动</string>

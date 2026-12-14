@@ -55,7 +55,8 @@
     <string name="theme_dark">গাঢ়</string>
     <string name="theme_light">হালকা</string>
     <string name="palette">রঙের সেট</string>
-    <string name="note_color">নোটের রং</string>
+    <string name="note_color">পেন্সিল চিহ্নের রং</string>
+    <string name="note_color_about">নোট মোডে আপনি যে ছোট সংখ্যা লেখেন তার রং।</string>
     <string name="locked_colors">লক করা রং অতিরিক্ত বিভাগের অর্জন থেকে পাওয়া যায়।</string>
     <string name="sound">শব্দ</string>
     <string name="vibration">কম্পন</string>
@@ -72,7 +73,7 @@
     <string name="language_system">সিস্টেমের ভাষা</string>
 
     <string name="kind_palette">রঙের সেট</string>
-    <string name="kind_notes">নোটের রং</string>
+    <string name="kind_notes">পেন্সিল চিহ্নের রং</string>
     <string name="kind_sound">সাউন্ড প্যাক</string>
 
     <string name="palette_mustard">সরিষা</string>

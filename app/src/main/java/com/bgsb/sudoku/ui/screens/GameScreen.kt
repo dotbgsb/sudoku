@@ -169,7 +169,7 @@ fun GameScreen(model: AppModel) {
                         sfx = null,
                     ) { ink ->
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Txt("$d", Type.key.copy(fontSize = 24.sp, fontWeight = if (game.notesMode) FontWeight.Normal else FontWeight.Bold), if (game.notesMode) c.note.takeIf { !c.dark } ?: ink else ink)
+                            Txt("$d", Type.key.copy(fontSize = 24.sp, fontWeight = if (game.notesMode) FontWeight.Normal else FontWeight.Bold), if (game.notesMode) c.note else ink)
                             Txt("$left", Type.small.copy(fontSize = 9.sp), ink.copy(alpha = 0.55f))
                         }
                     }

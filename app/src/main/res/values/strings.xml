@@ -56,7 +56,8 @@
     <string name="theme_dark">dark</string>
     <string name="theme_light">light</string>
     <string name="palette">palette</string>
-    <string name="note_color">note color</string>
+    <string name="note_color">pencil mark color</string>
+    <string name="note_color_about">Color of the small numbers you write in notes mode.</string>
     <string name="locked_colors">Locked colors come from achievements in extras.</string>
     <string name="sound">sound</string>
     <string name="vibration">vibration</string>
@@ -73,7 +74,7 @@
     <string name="language_system">system default</string>
 
     <string name="kind_palette">palette</string>
-    <string name="kind_notes">note color</string>
+    <string name="kind_notes">pencil mark color</string>
     <string name="kind_sound">sound pack</string>
 
     <string name="palette_mustard">mustard</string>

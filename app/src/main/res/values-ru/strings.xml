@@ -55,7 +55,8 @@
     <string name="theme_dark">тёмная</string>
     <string name="theme_light">светлая</string>
     <string name="palette">палитра</string>
-    <string name="note_color">цвет заметок</string>
+    <string name="note_color">цвет пометок</string>
+    <string name="note_color_about">Цвет маленьких цифр, которые вы пишете в режиме заметок.</string>
     <string name="locked_colors">Закрытые цвета открываются достижениями в бонусах.</string>
     <string name="sound">звук</string>
     <string name="vibration">вибрация</string>
@@ -72,7 +73,7 @@
     <string name="language_system">как в системе</string>
 
     <string name="kind_palette">палитра</string>
-    <string name="kind_notes">цвет заметок</string>
+    <string name="kind_notes">цвет пометок</string>
     <string name="kind_sound">набор звуков</string>
 
     <string name="palette_mustard">горчица</string>

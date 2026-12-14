@@ -55,7 +55,8 @@
     <string name="theme_dark">sombre</string>
     <string name="theme_light">clair</string>
     <string name="palette">palette</string>
-    <string name="note_color">couleur des notes</string>
+    <string name="note_color">couleur des annotations</string>
+    <string name="note_color_about">Couleur des petits chiffres que tu écris en mode notes.</string>
     <string name="locked_colors">Les couleurs verrouillées se gagnent avec les succès dans bonus.</string>
     <string name="sound">son</string>
     <string name="vibration">vibration</string>
@@ -72,7 +73,7 @@
     <string name="language_system">langue du système</string>
 
     <string name="kind_palette">palette</string>
-    <string name="kind_notes">couleur des notes</string>
+    <string name="kind_notes">couleur des annotations</string>
     <string name="kind_sound">pack de sons</string>
 
     <string name="palette_mustard">moutarde</string>

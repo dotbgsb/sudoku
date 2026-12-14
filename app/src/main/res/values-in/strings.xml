@@ -55,7 +55,8 @@
     <string name="theme_dark">gelap</string>
     <string name="theme_light">terang</string>
     <string name="palette">palet</string>
-    <string name="note_color">warna catatan</string>
+    <string name="note_color">warna tanda pensil</string>
+    <string name="note_color_about">Warna angka kecil yang kamu tulis dalam mode catatan.</string>
     <string name="locked_colors">Warna yang terkunci didapat dari pencapaian di ekstra.</string>
     <string name="sound">suara</string>
     <string name="vibration">getar</string>
@@ -72,7 +73,7 @@
     <string name="language_system">bawaan sistem</string>
 
     <string name="kind_palette">palet</string>
-    <string name="kind_notes">warna catatan</string>
+    <string name="kind_notes">warna tanda pensil</string>
     <string name="kind_sound">paket suara</string>
 
     <string name="palette_mustard">mustard</string>

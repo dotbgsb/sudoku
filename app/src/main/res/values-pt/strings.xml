@@ -202,4 +202,35 @@
         <item>Nunca chute. Se duas opções parecem certas, existe um passo que você ainda não viu.</item>
         <item>Faça uma pausa. Um olhar descansado encontra o passo que faltou.</item>
     </string-array>
+
+    <string name="board">tabuleiro</string>
+    <string name="timer">cronômetro</string>
+    <string name="board_classic">clássico</string>
+    <string name="board_tiles">peças</string>
+    <string name="board_minimal">minimalista</string>
+    <string name="board_blueprint">planta azul</string>
+    <string name="board_screen">tela lcd</string>
+    <string name="timer_seg">7 segmentos</string>
+    <string name="timer_mono">mono simples</string>
+    <string name="timer_flip">relógio de flip</string>
+    <string name="timer_nixie">tubos nixie</string>
+    <string name="timer_bar">barra de progresso</string>
+    <string name="kind_board">tabuleiro</string>
+    <string name="kind_timer">cronômetro</string>
+    <string name="ach_grinder">incansável</string>
+    <string name="ach_grinder_about">Resolva 25 sudokus no difícil ou acima.</string>
+    <string name="ach_minimalist">minimalista</string>
+    <string name="ach_minimalist_about">Resolva difícil ou acima sem notas.</string>
+    <string name="ach_dedicated">dedicado</string>
+    <string name="ach_dedicated_about">Resolva sudokus em 30 dias diferentes.</string>
+    <string name="ach_master">mestre</string>
+    <string name="ach_master_about">Resolva 25 sudokus no especialista.</string>
+    <string name="ach_clockwork">relojoeiro</string>
+    <string name="ach_clockwork_about">Resolva médio em menos de 10 minutos.</string>
+    <string name="ach_streak">embalado</string>
+    <string name="ach_streak_about">Resolva 3 sudokus seguidos com 0 erros.</string>
+    <string name="ach_nightowl">coruja</string>
+    <string name="ach_nightowl_about">Resolva um sudoku entre meia-noite e 5 da manhã.</string>
+    <string name="ach_zen">zen</string>
+    <string name="ach_zen_about">Resolva 5 sudokus com o cronômetro escondido.</string>
 </resources>

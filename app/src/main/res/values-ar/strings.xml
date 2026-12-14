@@ -202,4 +202,35 @@
         <item>لا تخمّن أبدًا. إذا بدا خياران صحيحين، فهناك خطوة لم ترها بعد.</item>
         <item>خذ استراحة. النظرة الجديدة تجد الخطوة التي فاتتك.</item>
     </string-array>
+
+    <string name="board">اللوحة</string>
+    <string name="timer">المؤقت</string>
+    <string name="board_classic">كلاسيكي</string>
+    <string name="board_tiles">مربعات</string>
+    <string name="board_minimal">بسيط</string>
+    <string name="board_blueprint">مخطط أزرق</string>
+    <string name="board_screen">شاشة lcd</string>
+    <string name="timer_seg">7 مقاطع</string>
+    <string name="timer_mono">نص بسيط</string>
+    <string name="timer_flip">ساعة قلابة</string>
+    <string name="timer_nixie">أنابيب نيكسي</string>
+    <string name="timer_bar">شريط التقدم</string>
+    <string name="kind_board">لوحة</string>
+    <string name="kind_timer">مؤقت</string>
+    <string name="ach_grinder">مثابر</string>
+    <string name="ach_grinder_about">حلّ 25 لغزًا على صعب أو أعلى.</string>
+    <string name="ach_minimalist">بسيط</string>
+    <string name="ach_minimalist_about">حلّ صعب أو أعلى بدون ملاحظات.</string>
+    <string name="ach_dedicated">ملتزم</string>
+    <string name="ach_dedicated_about">حلّ ألغازًا في 30 يومًا مختلفًا.</string>
+    <string name="ach_master">أستاذ</string>
+    <string name="ach_master_about">حلّ 25 لغزًا على خبير.</string>
+    <string name="ach_clockwork">دقيق كالساعة</string>
+    <string name="ach_clockwork_about">حلّ متوسط في أقل من 10 دقائق.</string>
+    <string name="ach_streak">سلسلة</string>
+    <string name="ach_streak_about">حلّ 3 ألغاز متتالية بـ 0 أخطاء.</string>
+    <string name="ach_nightowl">بومة الليل</string>
+    <string name="ach_nightowl_about">حلّ لغزًا بين منتصف الليل والساعة 5 صباحًا.</string>
+    <string name="ach_zen">زن</string>
+    <string name="ach_zen_about">حلّ 5 ألغاز والمؤقت مخفي.</string>
 </resources>

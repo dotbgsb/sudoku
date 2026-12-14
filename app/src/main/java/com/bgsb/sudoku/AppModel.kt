@@ -1,5 +1,6 @@
 package com.bgsb.sudoku
 
+import java.time.LocalTime
 import android.app.Application
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
@@ -113,6 +114,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         val i = g.difficulty.ordinal
         val oldBest = stats.best[i]
         val isBest = oldBest == 0L || g.elapsed < oldBest
+        val streak = if (g.mistakes == 0) stats.streak + 1 else 0
         val next = stats.copy(
             solved = stats.solved.toMutableList().also { it[i]++ },
             best = stats.best.toMutableList().also { if (isBest) it[i] = g.elapsed },
@@ -121,6 +123,11 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             pureSpecialist = stats.pureSpecialist + if (g.hints == 0 && g.mistakes == 0 && g.difficulty == Difficulty.SPECIALIST) 1 else 0,
             notesGames = stats.notesGames + if (g.usedNotes) 1 else 0,
             days = stats.days + LocalDate.now().toString(),
+            streak = streak,
+            bestStreak = maxOf(stats.bestStreak, streak),
+            night = stats.night + if (LocalTime.now().hour < 5) 1 else 0,
+            noNotesHardPlus = stats.noNotesHardPlus + if (!g.usedNotes && g.difficulty >= Difficulty.HARD) 1 else 0,
+            zen = stats.zen + if (!settings.showTimer) 1 else 0,
         )
         stats = next
         storage.save(next)

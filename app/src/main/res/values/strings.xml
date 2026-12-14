@@ -203,4 +203,35 @@
         <item>Never guess. If two options both look right, there is a step you have not seen yet.</item>
         <item>Take a break. A fresh look finds the step you missed.</item>
     </string-array>
+
+    <string name="board">board</string>
+    <string name="timer">timer</string>
+    <string name="board_classic">classic</string>
+    <string name="board_tiles">tiles</string>
+    <string name="board_minimal">minimal</string>
+    <string name="board_blueprint">blueprint</string>
+    <string name="board_screen">lcd screen</string>
+    <string name="timer_seg">7-segment</string>
+    <string name="timer_mono">plain mono</string>
+    <string name="timer_flip">flip clock</string>
+    <string name="timer_nixie">nixie tubes</string>
+    <string name="timer_bar">progress bar</string>
+    <string name="kind_board">board</string>
+    <string name="kind_timer">timer</string>
+    <string name="ach_grinder">grinder</string>
+    <string name="ach_grinder_about">Solve 25 sudokus on hard or higher.</string>
+    <string name="ach_minimalist">minimalist</string>
+    <string name="ach_minimalist_about">Solve hard or higher without notes.</string>
+    <string name="ach_dedicated">dedicated</string>
+    <string name="ach_dedicated_about">Solve sudokus on 30 different days.</string>
+    <string name="ach_master">master</string>
+    <string name="ach_master_about">Solve 25 sudokus on specialist.</string>
+    <string name="ach_clockwork">clockwork</string>
+    <string name="ach_clockwork_about">Solve medium in less than 10 minutes.</string>
+    <string name="ach_streak">on a roll</string>
+    <string name="ach_streak_about">Solve 3 sudokus in a row with 0 mistakes.</string>
+    <string name="ach_nightowl">night owl</string>
+    <string name="ach_nightowl_about">Solve a sudoku between midnight and 5 am.</string>
+    <string name="ach_zen">zen</string>
+    <string name="ach_zen_about">Solve 5 sudokus with the timer hidden.</string>
 </resources>

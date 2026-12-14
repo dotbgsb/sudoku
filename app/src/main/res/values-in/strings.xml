@@ -202,4 +202,35 @@
         <item>Jangan pernah menebak. Jika dua pilihan tampak benar, ada langkah yang belum kamu lihat.</item>
         <item>Istirahatlah. Pandangan segar menemukan langkah yang terlewat.</item>
     </string-array>
+
+    <string name="board">papan</string>
+    <string name="timer">waktu</string>
+    <string name="board_classic">klasik</string>
+    <string name="board_tiles">ubin</string>
+    <string name="board_minimal">minimalis</string>
+    <string name="board_blueprint">cetak biru</string>
+    <string name="board_screen">layar lcd</string>
+    <string name="timer_seg">7 segmen</string>
+    <string name="timer_mono">mono polos</string>
+    <string name="timer_flip">jam flip</string>
+    <string name="timer_nixie">tabung nixie</string>
+    <string name="timer_bar">bar progres</string>
+    <string name="kind_board">papan</string>
+    <string name="kind_timer">waktu</string>
+    <string name="ach_grinder">pekerja keras</string>
+    <string name="ach_grinder_about">Selesaikan 25 sudoku di sulit atau lebih tinggi.</string>
+    <string name="ach_minimalist">minimalis</string>
+    <string name="ach_minimalist_about">Selesaikan sulit atau lebih tinggi tanpa catatan.</string>
+    <string name="ach_dedicated">tekun</string>
+    <string name="ach_dedicated_about">Selesaikan sudoku di 30 hari berbeda.</string>
+    <string name="ach_master">master</string>
+    <string name="ach_master_about">Selesaikan 25 sudoku di ahli.</string>
+    <string name="ach_clockwork">presisi</string>
+    <string name="ach_clockwork_about">Selesaikan sedang dalam kurang dari 10 menit.</string>
+    <string name="ach_streak">beruntun</string>
+    <string name="ach_streak_about">Selesaikan 3 sudoku berturut-turut dengan 0 kesalahan.</string>
+    <string name="ach_nightowl">burung hantu</string>
+    <string name="ach_nightowl_about">Selesaikan sudoku antara tengah malam dan jam 5 pagi.</string>
+    <string name="ach_zen">zen</string>
+    <string name="ach_zen_about">Selesaikan 5 sudoku dengan waktu disembunyikan.</string>
 </resources>

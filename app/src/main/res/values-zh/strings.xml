@@ -202,4 +202,35 @@
         <item>永远不要猜。如果两个选项看起来都对，说明还有一步你没发现。</item>
         <item>休息一下。换个眼光就能找到漏掉的那一步。</item>
     </string-array>
+
+    <string name="board">棋盘</string>
+    <string name="timer">计时器</string>
+    <string name="board_classic">经典</string>
+    <string name="board_tiles">方块</string>
+    <string name="board_minimal">极简</string>
+    <string name="board_blueprint">蓝图</string>
+    <string name="board_screen">液晶屏</string>
+    <string name="timer_seg">七段数码</string>
+    <string name="timer_mono">纯文本</string>
+    <string name="timer_flip">翻页钟</string>
+    <string name="timer_nixie">辉光管</string>
+    <string name="timer_bar">进度条</string>
+    <string name="kind_board">棋盘</string>
+    <string name="kind_timer">计时器</string>
+    <string name="ach_grinder">苦练</string>
+    <string name="ach_grinder_about">在困难或更高难度完成 25 局数独。</string>
+    <string name="ach_minimalist">极简主义</string>
+    <string name="ach_minimalist_about">不用笔记完成困难或更高难度。</string>
+    <string name="ach_dedicated">坚持</string>
+    <string name="ach_dedicated_about">在 30 个不同的日子完成数独。</string>
+    <string name="ach_master">大师</string>
+    <string name="ach_master_about">在专家难度完成 25 局数独。</string>
+    <string name="ach_clockwork">分秒不差</string>
+    <string name="ach_clockwork_about">在 10 分钟内完成中等难度。</string>
+    <string name="ach_streak">连胜</string>
+    <string name="ach_streak_about">连续 3 局以 0 错误完成数独。</string>
+    <string name="ach_nightowl">夜猫子</string>
+    <string name="ach_nightowl_about">在午夜到凌晨 5 点之间完成一局数独。</string>
+    <string name="ach_zen">禅</string>
+    <string name="ach_zen_about">在隐藏计时器的情况下完成 5 局数独。</string>
 </resources>

@@ -1,5 +1,7 @@
 package com.bgsb.sudoku.ui.screens
 
+import com.bgsb.sudoku.ui.components.LocalBoardStyle
+import com.bgsb.sudoku.ui.components.Timer
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.runtime.CompositionLocalProvider
@@ -103,7 +105,11 @@ fun GameScreen(model: AppModel) {
                 Spacer(Modifier.width(10.dp))
                 Tag(game.difficulty.text(), TagStyle.ACCENT)
                 Spacer(Modifier.weight(1f))
-                if (s.showTimer) Lcd { SevenSeg(clock(game.elapsed), 28.dp) }
+                if (s.showTimer) {
+                    val open = game.givens.count { it == 0 }
+                    val filled = (0 until 81).count { game.givens[it] == 0 && game.values[it] != 0 && !game.wrong(it) }
+                    Timer(game.elapsed, s.timerStyle, if (open == 0) 1f else filled.toFloat() / open)
+                }
             }
 
             Box(
@@ -111,6 +117,7 @@ fun GameScreen(model: AppModel) {
                     .fillMaxWidth()
                     .hardShadow(c.shadow)
             ) {
+                CompositionLocalProvider(LocalBoardStyle provides s.boardStyle) {
                 Board(
                     rows = 9,
                     cols = 9,
@@ -121,6 +128,7 @@ fun GameScreen(model: AppModel) {
                         game.select(i)
                     },
                 )
+                }
             }
 
             Box(Modifier.fillMaxWidth().heightIn(min = 44.dp)) {

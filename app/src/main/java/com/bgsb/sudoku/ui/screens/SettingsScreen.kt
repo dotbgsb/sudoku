@@ -1,5 +1,12 @@
 package com.bgsb.sudoku.ui.screens
 
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.runtime.CompositionLocalProvider
+import com.bgsb.sudoku.ui.timerName
+import com.bgsb.sudoku.ui.boardName
+import com.bgsb.sudoku.ui.components.Mark
+import com.bgsb.sudoku.ui.components.LocalBoardStyle
+import com.bgsb.sudoku.ui.components.Timer
 import com.bgsb.sudoku.engine.Sudoku
 import com.bgsb.sudoku.ui.components.hardShadow
 import com.bgsb.sudoku.ui.components.Cell
@@ -103,6 +110,20 @@ fun SettingsScreen(model: AppModel) {
                 owned = owned,
                 onPick = { set(s.copy(noteColor = it)) },
             )
+            Spacer(Modifier.height(18.dp))
+            Label(stringResource(R.string.board))
+            Box(Modifier.padding(bottom = 14.dp).width(150.dp).hardShadow(c.shadow, 3.dp)) {
+                CompositionLocalProvider(LocalBoardStyle provides s.boardStyle) {
+                    Board(3, 3, { i -> previewCells[i] }, thickEvery = 0)
+                }
+            }
+            Choices(Rewards.boards, s.boardStyle, owned, { boardName(it) }) { set(s.copy(boardStyle = it)) }
+            Spacer(Modifier.height(18.dp))
+            Label(stringResource(R.string.timer))
+            Box(Modifier.padding(bottom = 14.dp).heightIn(min = 52.dp), contentAlignment = Alignment.CenterStart) {
+                Timer(754, s.timerStyle, 0.6f)
+            }
+            Choices(Rewards.timers, s.timerStyle, owned, { timerName(it) }) { set(s.copy(timerStyle = it)) }
         }
 
         SectionTitle("02", stringResource(R.string.sound))
@@ -158,6 +179,32 @@ fun SettingsScreen(model: AppModel) {
                 LangKey(stringResource(R.string.language_system), s.language == "") { pick("") }
                 Languages.all.forEach { (tag, name) -> LangKey(name, s.language == tag) { pick(tag) } }
             }
+        }
+    }
+}
+
+private val previewCells = listOf(
+    Cell(5), Cell(0, notes = Sudoku.bit(2) or Sudoku.bit(7)), Cell(8, given = false),
+    Cell(0, mark = Mark.FOCUS), Cell(3), Cell(0),
+    Cell(9, given = false), Cell(0, notes = Sudoku.bit(1) or Sudoku.bit(4) or Sudoku.bit(6)), Cell(1),
+)
+
+@Composable
+private fun Choices(ids: List<String>, selected: String, owned: Set<String>, name: @Composable (String) -> String, onPick: (String) -> Unit) {
+    val feedback = LocalFeedback.current
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        ids.forEach { id ->
+            val have = id in owned
+            val source = Rewards.achievements.firstOrNull { it.reward == id }
+            TextKey(
+                if (have) name(id) else stringResource(R.string.locked_item, name(id)),
+                { if (have) onPick(id) else feedback(Sfx.ERROR) },
+                Modifier.fillMaxWidth(),
+                style = if (selected == id) KeyStyle.ACCENT else KeyStyle.KEY,
+                height = 42.dp,
+                led = if (have) selected == id else null,
+            )
+            if (!have && source != null) Txt("// " + stringResource(R.string.unlock_with, source.about()), Type.small, LocalColors.current.fgDim)
         }
     }
 }

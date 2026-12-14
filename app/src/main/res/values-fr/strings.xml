@@ -202,4 +202,35 @@
         <item>Ne devine jamais. Si deux options semblent justes, il y a une étape que tu n\'as pas encore vue.</item>
         <item>Fais une pause. Un regard neuf trouve l\'étape qui t\'a échappé.</item>
     </string-array>
+
+    <string name="board">grille</string>
+    <string name="timer">chrono</string>
+    <string name="board_classic">classique</string>
+    <string name="board_tiles">tuiles</string>
+    <string name="board_minimal">minimaliste</string>
+    <string name="board_blueprint">plan bleu</string>
+    <string name="board_screen">écran lcd</string>
+    <string name="timer_seg">7 segments</string>
+    <string name="timer_mono">mono simple</string>
+    <string name="timer_flip">horloge à volets</string>
+    <string name="timer_nixie">tubes nixie</string>
+    <string name="timer_bar">barre de progression</string>
+    <string name="kind_board">grille</string>
+    <string name="kind_timer">chrono</string>
+    <string name="ach_grinder">acharné</string>
+    <string name="ach_grinder_about">Résous 25 sudokus en difficile ou plus.</string>
+    <string name="ach_minimalist">minimaliste</string>
+    <string name="ach_minimalist_about">Résous difficile ou plus sans notes.</string>
+    <string name="ach_dedicated">assidu</string>
+    <string name="ach_dedicated_about">Résous des sudokus sur 30 jours différents.</string>
+    <string name="ach_master">maître</string>
+    <string name="ach_master_about">Résous 25 sudokus en expert.</string>
+    <string name="ach_clockwork">horloger</string>
+    <string name="ach_clockwork_about">Résous moyen en moins de 10 minutes.</string>
+    <string name="ach_streak">en série</string>
+    <string name="ach_streak_about">Résous 3 sudokus d\'affilée avec 0 erreur.</string>
+    <string name="ach_nightowl">oiseau de nuit</string>
+    <string name="ach_nightowl_about">Résous un sudoku entre minuit et 5 h.</string>
+    <string name="ach_zen">zen</string>
+    <string name="ach_zen_about">Résous 5 sudokus avec le chrono masqué.</string>
 </resources>

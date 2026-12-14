@@ -202,4 +202,35 @@
         <item>Nunca adivines. Si dos opciones parecen correctas, hay un paso que aún no viste.</item>
         <item>Tómate un descanso. Una mirada fresca encuentra el paso que se te escapó.</item>
     </string-array>
+
+    <string name="board">tablero</string>
+    <string name="timer">reloj</string>
+    <string name="board_classic">clásico</string>
+    <string name="board_tiles">fichas</string>
+    <string name="board_minimal">minimalista</string>
+    <string name="board_blueprint">plano azul</string>
+    <string name="board_screen">pantalla lcd</string>
+    <string name="timer_seg">7 segmentos</string>
+    <string name="timer_mono">mono simple</string>
+    <string name="timer_flip">reloj de paletas</string>
+    <string name="timer_nixie">tubos nixie</string>
+    <string name="timer_bar">barra de progreso</string>
+    <string name="kind_board">tablero</string>
+    <string name="kind_timer">reloj</string>
+    <string name="ach_grinder">incansable</string>
+    <string name="ach_grinder_about">Resuelve 25 sudokus en difícil o superior.</string>
+    <string name="ach_minimalist">minimalista</string>
+    <string name="ach_minimalist_about">Resuelve difícil o superior sin notas.</string>
+    <string name="ach_dedicated">constante</string>
+    <string name="ach_dedicated_about">Resuelve sudokus en 30 días distintos.</string>
+    <string name="ach_master">maestro</string>
+    <string name="ach_master_about">Resuelve 25 sudokus en experto.</string>
+    <string name="ach_clockwork">relojería</string>
+    <string name="ach_clockwork_about">Resuelve medio en menos de 10 minutos.</string>
+    <string name="ach_streak">en racha</string>
+    <string name="ach_streak_about">Resuelve 3 sudokus seguidos con 0 errores.</string>
+    <string name="ach_nightowl">búho nocturno</string>
+    <string name="ach_nightowl_about">Resuelve un sudoku entre la medianoche y las 5 am.</string>
+    <string name="ach_zen">zen</string>
+    <string name="ach_zen_about">Resuelve 5 sudokus con el reloj oculto.</string>
 </resources>

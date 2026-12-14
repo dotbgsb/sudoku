@@ -202,4 +202,35 @@
         <item>Никогда не угадывайте. Если два варианта кажутся верными, вы пропустили какой-то шаг.</item>
         <item>Сделайте перерыв. Свежий взгляд найдёт пропущенный шаг.</item>
     </string-array>
+
+    <string name="board">поле</string>
+    <string name="timer">таймер</string>
+    <string name="board_classic">классика</string>
+    <string name="board_tiles">плитки</string>
+    <string name="board_minimal">минимализм</string>
+    <string name="board_blueprint">чертёж</string>
+    <string name="board_screen">экран lcd</string>
+    <string name="timer_seg">7 сегментов</string>
+    <string name="timer_mono">простой моно</string>
+    <string name="timer_flip">перекидные часы</string>
+    <string name="timer_nixie">лампы nixie</string>
+    <string name="timer_bar">полоса прогресса</string>
+    <string name="kind_board">поле</string>
+    <string name="kind_timer">таймер</string>
+    <string name="ach_grinder">работяга</string>
+    <string name="ach_grinder_about">Решите 25 судоку на сложном уровне или выше.</string>
+    <string name="ach_minimalist">минималист</string>
+    <string name="ach_minimalist_about">Решите сложный уровень или выше без заметок.</string>
+    <string name="ach_dedicated">преданность</string>
+    <string name="ach_dedicated_about">Решайте судоку в 30 разных дней.</string>
+    <string name="ach_master">мастер</string>
+    <string name="ach_master_about">Решите 25 судоку на уровне эксперт.</string>
+    <string name="ach_clockwork">как часы</string>
+    <string name="ach_clockwork_about">Решите средний уровень меньше чем за 10 минут.</string>
+    <string name="ach_streak">серия</string>
+    <string name="ach_streak_about">Решите 3 судоку подряд с 0 ошибок.</string>
+    <string name="ach_nightowl">сова</string>
+    <string name="ach_nightowl_about">Решите судоку между полуночью и 5 утра.</string>
+    <string name="ach_zen">дзен</string>
+    <string name="ach_zen_about">Решите 5 судоку со скрытым таймером.</string>
 </resources>

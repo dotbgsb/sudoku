@@ -61,7 +61,31 @@ private val sounds = mapOf(
     "glass" to R.string.sound_glass,
 )
 
+private val boards = mapOf(
+    "classic" to R.string.board_classic,
+    "tiles" to R.string.board_tiles,
+    "minimal" to R.string.board_minimal,
+    "blueprint" to R.string.board_blueprint,
+    "screen" to R.string.board_screen,
+)
+
+private val timers = mapOf(
+    "seg" to R.string.timer_seg,
+    "mono" to R.string.timer_mono,
+    "flipclock" to R.string.timer_flip,
+    "nixie" to R.string.timer_nixie,
+    "bar" to R.string.timer_bar,
+)
+
 private val achievements = mapOf(
+    "grinder" to (R.string.ach_grinder to R.string.ach_grinder_about),
+    "minimalist" to (R.string.ach_minimalist to R.string.ach_minimalist_about),
+    "dedicated" to (R.string.ach_dedicated to R.string.ach_dedicated_about),
+    "master" to (R.string.ach_master to R.string.ach_master_about),
+    "clockwork" to (R.string.ach_clockwork to R.string.ach_clockwork_about),
+    "streak" to (R.string.ach_streak to R.string.ach_streak_about),
+    "nightowl" to (R.string.ach_nightowl to R.string.ach_nightowl_about),
+    "zen" to (R.string.ach_zen to R.string.ach_zen_about),
     "first" to (R.string.ach_first to R.string.ach_first_about),
     "warmup" to (R.string.ach_warmup to R.string.ach_warmup_about),
     "regular" to (R.string.ach_regular to R.string.ach_regular_about),
@@ -93,11 +117,19 @@ fun noteName(id: String) = stringResource(notes.getValue(id))
 fun soundName(id: String) = stringResource(sounds.getValue(id))
 
 @Composable
+fun boardName(id: String) = stringResource(boards.getValue(id))
+
+@Composable
+fun timerName(id: String) = stringResource(timers.getValue(id))
+
+@Composable
 fun RewardKind.text() = stringResource(
     when (this) {
         RewardKind.PALETTE -> R.string.kind_palette
         RewardKind.NOTES -> R.string.kind_notes
         RewardKind.SOUND -> R.string.kind_sound
+        RewardKind.BOARD -> R.string.kind_board
+        RewardKind.TIMER -> R.string.kind_timer
     }
 )
 
@@ -112,6 +144,8 @@ fun Achievement.rewardText() = when (kind) {
     RewardKind.PALETTE -> paletteName(reward)
     RewardKind.NOTES -> noteName(reward)
     RewardKind.SOUND -> soundName(reward)
+    RewardKind.BOARD -> boardName(reward)
+    RewardKind.TIMER -> timerName(reward)
 }
 
 @Composable

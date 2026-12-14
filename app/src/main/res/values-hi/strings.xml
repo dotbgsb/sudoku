@@ -202,4 +202,35 @@
         <item>कभी अंदाज़ा न लगाएँ। अगर दो विकल्प सही लगें, तो कोई कदम है जो आपने अभी तक नहीं देखा।</item>
         <item>थोड़ा आराम करें। ताज़ा नज़र छूटा हुआ कदम ढूँढ लेती है।</item>
     </string-array>
+
+    <string name="board">बोर्ड</string>
+    <string name="timer">टाइमर</string>
+    <string name="board_classic">क्लासिक</string>
+    <string name="board_tiles">टाइल्स</string>
+    <string name="board_minimal">मिनिमल</string>
+    <string name="board_blueprint">ब्लूप्रिंट</string>
+    <string name="board_screen">एलसीडी स्क्रीन</string>
+    <string name="timer_seg">7-सेगमेंट</string>
+    <string name="timer_mono">सादा मोनो</string>
+    <string name="timer_flip">फ़्लिप घड़ी</string>
+    <string name="timer_nixie">निक्सी ट्यूब</string>
+    <string name="timer_bar">प्रगति पट्टी</string>
+    <string name="kind_board">बोर्ड</string>
+    <string name="kind_timer">टाइमर</string>
+    <string name="ach_grinder">मेहनती</string>
+    <string name="ach_grinder_about">कठिन या उससे ऊपर पर 25 सुडोकू हल करें।</string>
+    <string name="ach_minimalist">मिनिमलिस्ट</string>
+    <string name="ach_minimalist_about">नोट्स के बिना कठिन या उससे ऊपर हल करें।</string>
+    <string name="ach_dedicated">समर्पित</string>
+    <string name="ach_dedicated_about">30 अलग-अलग दिनों में सुडोकू हल करें।</string>
+    <string name="ach_master">उस्ताद</string>
+    <string name="ach_master_about">विशेषज्ञ पर 25 सुडोकू हल करें।</string>
+    <string name="ach_clockwork">घड़ी जैसा</string>
+    <string name="ach_clockwork_about">मध्यम को 10 मिनट से कम में हल करें।</string>
+    <string name="ach_streak">लगातार</string>
+    <string name="ach_streak_about">लगातार 3 सुडोकू 0 गलतियों के साथ हल करें।</string>
+    <string name="ach_nightowl">रात का उल्लू</string>
+    <string name="ach_nightowl_about">आधी रात से सुबह 5 बजे के बीच एक सुडोकू हल करें।</string>
+    <string name="ach_zen">ज़ेन</string>
+    <string name="ach_zen_about">टाइमर छिपाकर 5 सुडोकू हल करें।</string>
 </resources>

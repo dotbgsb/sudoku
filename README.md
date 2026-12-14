@@ -9,7 +9,7 @@ A free sudoku app for Android. No ads, no account, no tracking.
 - Notes, undo, erase and unlimited hints. A hint explains the next logical step.
 - Timer and best times for each level.
 - A tutorial with the rules, the main techniques and solving tips.
-- Achievements that unlock color palettes, note colors and sound packs.
+- Achievements that unlock color palettes, pencil mark colors, sound packs, board styles and timer styles.
 - 10 languages: English, Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian and Indonesian.
 - Dark and light themes based on the [.bgsb design system](https://dotbgsb.github.io/design/).
 

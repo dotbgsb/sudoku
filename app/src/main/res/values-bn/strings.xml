@@ -202,4 +202,35 @@
         <item>কখনো আন্দাজ করবেন না। দুটি বিকল্পই ঠিক মনে হলে, এমন একটি ধাপ আছে যা আপনি এখনো দেখেননি।</item>
         <item>একটু বিরতি নিন। নতুন চোখে হারানো ধাপটি খুঁজে পাওয়া যায়।</item>
     </string-array>
+
+    <string name="board">বোর্ড</string>
+    <string name="timer">টাইমার</string>
+    <string name="board_classic">ক্লাসিক</string>
+    <string name="board_tiles">টাইলস</string>
+    <string name="board_minimal">মিনিমাল</string>
+    <string name="board_blueprint">ব্লুপ্রিন্ট</string>
+    <string name="board_screen">এলসিডি স্ক্রিন</string>
+    <string name="timer_seg">7-সেগমেন্ট</string>
+    <string name="timer_mono">সাধারণ মোনো</string>
+    <string name="timer_flip">ফ্লিপ ঘড়ি</string>
+    <string name="timer_nixie">নিক্সি টিউব</string>
+    <string name="timer_bar">প্রগতি বার</string>
+    <string name="kind_board">বোর্ড</string>
+    <string name="kind_timer">টাইমার</string>
+    <string name="ach_grinder">পরিশ্রমী</string>
+    <string name="ach_grinder_about">কঠিন বা তার বেশিতে 25টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_minimalist">মিনিমালিস্ট</string>
+    <string name="ach_minimalist_about">নোট ছাড়া কঠিন বা তার বেশি সমাধান করুন।</string>
+    <string name="ach_dedicated">নিষ্ঠাবান</string>
+    <string name="ach_dedicated_about">30টি আলাদা দিনে সুডোকু সমাধান করুন।</string>
+    <string name="ach_master">ওস্তাদ</string>
+    <string name="ach_master_about">বিশেষজ্ঞ স্তরে 25টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_clockwork">ঘড়ির মতো</string>
+    <string name="ach_clockwork_about">মাঝারি 10 মিনিটের কম সময়ে সমাধান করুন।</string>
+    <string name="ach_streak">টানা জয়</string>
+    <string name="ach_streak_about">টানা 3টি সুডোকু 0 ভুলে সমাধান করুন।</string>
+    <string name="ach_nightowl">রাতের পেঁচা</string>
+    <string name="ach_nightowl_about">মাঝরাত থেকে ভোর 5টার মধ্যে একটি সুডোকু সমাধান করুন।</string>
+    <string name="ach_zen">জেন</string>
+    <string name="ach_zen_about">টাইমার লুকিয়ে 5টি সুডোকু সমাধান করুন।</string>
 </resources>

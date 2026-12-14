@@ -20,6 +20,8 @@ data class Settings(
     val highlightPeers: Boolean = true,
     val autoRemoveNotes: Boolean = true,
     val language: String = "",
+    val boardStyle: String = "classic",
+    val timerStyle: String = "seg",
 )
 
 @Serializable
@@ -33,6 +35,11 @@ data class Stats(
     val days: Set<String> = emptySet(),
     val tutorialDone: Boolean = false,
     val seen: Set<String> = emptySet(),
+    val streak: Int = 0,
+    val bestStreak: Int = 0,
+    val night: Int = 0,
+    val noNotesHardPlus: Int = 0,
+    val zen: Int = 0,
 ) {
     val total get() = solved.sum()
 

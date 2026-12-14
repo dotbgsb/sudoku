@@ -2,7 +2,7 @@ package com.bgsb.sudoku.data
 
 import com.bgsb.sudoku.engine.Difficulty
 
-enum class RewardKind { PALETTE, NOTES, SOUND }
+enum class RewardKind { PALETTE, NOTES, SOUND, BOARD, TIMER }
 
 data class Palette(val id: String, val accent: Long, val deep: Long)
 
@@ -47,7 +47,11 @@ object Rewards {
         SoundPack("glass"),
     )
 
-    val defaults = setOf("mustard", "dim", "click")
+    val boards = listOf("classic", "tiles", "minimal", "blueprint", "screen")
+
+    val timers = listOf("seg", "mono", "flipclock", "nixie", "bar")
+
+    val defaults = setOf("mustard", "dim", "click", "classic", "seg")
 
     val achievements = listOf(
         Achievement("first", RewardKind.NOTES, "accent", 1) { it.total },
@@ -65,6 +69,14 @@ object Rewards {
         Achievement("student", RewardKind.SOUND, "typewriter", 1) { if (it.tutorialDone) 1 else 0 },
         Achievement("habit", RewardKind.PALETTE, "ice", 7) { it.days.size },
         Achievement("marathon", RewardKind.PALETTE, "lcd", 50) { it.total },
+        Achievement("grinder", RewardKind.BOARD, "tiles", 25) { it.solvedAtLeast(Difficulty.HARD) },
+        Achievement("minimalist", RewardKind.BOARD, "minimal", 1) { it.noNotesHardPlus },
+        Achievement("dedicated", RewardKind.BOARD, "blueprint", 30) { it.days.size },
+        Achievement("master", RewardKind.BOARD, "screen", 25) { it.solvedAtLeast(Difficulty.SPECIALIST) },
+        Achievement("clockwork", RewardKind.TIMER, "mono", 1) { if (it.best(Difficulty.MEDIUM) in 1..599) 1 else 0 },
+        Achievement("streak", RewardKind.TIMER, "flipclock", 3) { it.bestStreak },
+        Achievement("nightowl", RewardKind.TIMER, "nixie", 1) { it.night },
+        Achievement("zen", RewardKind.TIMER, "bar", 5) { it.zen },
         Achievement("century", RewardKind.SOUND, "glass", 100) { it.total },
     )
 

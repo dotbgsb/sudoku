@@ -42,6 +42,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     var pending by mutableStateOf<Difficulty?>(null)
     var unlockedNotice by mutableStateOf<List<Achievement>>(emptyList())
 
+    private val audible = setOf(Sfx.START, Sfx.WIN, Sfx.ERROR, Sfx.UNLOCK)
+
     private val stack = mutableStateListOf(Screen.HOME)
     val screen: Screen get() = stack.last()
 
@@ -67,7 +69,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun feedback(sfx: Sfx) {
-        if (settings.sound) sounds.play(settings.soundPack, sfx)
+        if (settings.sound && sfx in audible) sounds.play(settings.soundPack, sfx)
     }
 
     fun update(s: Settings) {
@@ -87,6 +89,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             generating = null
             win = null
             go(Screen.GAME)
+            feedback(Sfx.START)
         }
     }
 

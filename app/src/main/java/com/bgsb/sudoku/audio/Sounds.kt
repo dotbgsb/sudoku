@@ -12,7 +12,7 @@ import kotlin.math.sign
 import kotlin.math.sin
 import kotlin.random.Random
 
-enum class Sfx { TAP, PLACE, NOTE, ERASE, ERROR, WIN, UNLOCK }
+enum class Sfx { TAP, PLACE, NOTE, ERASE, ERROR, WIN, UNLOCK, START }
 
 class Sounds(private val context: Context) {
     private val pool = SoundPool.Builder()
@@ -114,7 +114,7 @@ object Synth {
     }
 
     private fun click(sfx: Sfx): FloatArray {
-        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK) 0.9 else 0.12)
+        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK || sfx == Sfx.START) 0.9 else 0.12)
         when (sfx) {
             Sfx.TAP -> { noise(o, 0.0, 0.03, 0.35, 180.0, 1); tone(o, 0.0, 2400.0, 0.03, 0.2, 160.0) }
             Sfx.PLACE -> { noise(o, 0.0, 0.04, 0.4, 140.0, 2); tone(o, 0.0, 1500.0, 0.06, 0.35, 70.0) }
@@ -123,12 +123,13 @@ object Synth {
             Sfx.ERROR -> { tone(o, 0.0, 220.0, 0.1, 0.4, 25.0, tri); tone(o, 0.0, 233.0, 0.1, 0.3, 25.0, tri) }
             Sfx.WIN -> arp(o, listOf(523.3, 659.3, 784.0, 1046.5), 0.09, 0.5, 0.3, 7.0, tri)
             Sfx.UNLOCK -> arp(o, listOf(784.0, 1174.7, 1568.0), 0.07, 0.6, 0.28, 6.0, tri)
+            Sfx.START -> arp(o, listOf(392.0, 523.3), 0.08, 0.4, 0.28, 8.0, tri)
         }
         return o
     }
 
     private fun pads(sfx: Sfx): FloatArray {
-        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK) 1.0 else 0.25)
+        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK || sfx == Sfx.START) 1.0 else 0.25)
         when (sfx) {
             Sfx.TAP -> noise(o, 0.0, 0.05, 0.35, 90.0, 3)
             Sfx.PLACE -> tone(o, 0.0, 180.0, 0.2, 0.8, 18.0, slide = 14.0)
@@ -143,12 +144,13 @@ object Synth {
                 tone(o, 0.48, 523.3, 0.5, 0.3, 5.0, tri)
             }
             Sfx.UNLOCK -> { tone(o, 0.0, 160.0, 0.2, 0.7, 18.0, slide = 14.0); arp(o, listOf(659.3, 987.8), 0.1, 0.5, 0.25, 6.0, tri) }
+            Sfx.START -> { tone(o, 0.0, 160.0, 0.2, 0.7, 18.0, slide = 14.0); noise(o, 0.12, 0.05, 0.25, 90.0, 20); tone(o, 0.12, 392.0, 0.4, 0.25, 7.0, tri) }
         }
         return o
     }
 
     private fun chip(sfx: Sfx): FloatArray {
-        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK) 0.9 else 0.15)
+        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK || sfx == Sfx.START) 0.9 else 0.15)
         when (sfx) {
             Sfx.TAP -> tone(o, 0.0, 1760.0, 0.03, 0.2, 60.0, square)
             Sfx.PLACE -> { tone(o, 0.0, 880.0, 0.04, 0.25, 30.0, square); tone(o, 0.04, 1320.0, 0.05, 0.2, 30.0, square) }
@@ -157,19 +159,20 @@ object Synth {
             Sfx.ERROR -> { tone(o, 0.0, 196.0, 0.06, 0.3, 10.0, square); tone(o, 0.07, 147.0, 0.08, 0.3, 10.0, square) }
             Sfx.WIN -> arp(o, listOf(523.3, 659.3, 784.0, 1046.5, 1318.5), 0.08, 0.12, 0.25, 10.0, square)
             Sfx.UNLOCK -> arp(o, listOf(1046.5, 1568.0, 2093.0), 0.06, 0.1, 0.22, 12.0, square)
+            Sfx.START -> arp(o, listOf(523.3, 784.0), 0.07, 0.1, 0.22, 12.0, square)
         }
         return o
     }
 
     private fun typewriter(sfx: Sfx): FloatArray {
-        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK) 1.2 else 0.15)
+        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK || sfx == Sfx.START) 1.2 else 0.15)
         when (sfx) {
             Sfx.TAP -> { noise(o, 0.0, 0.02, 0.5, 250.0, 10); noise(o, 0.012, 0.02, 0.3, 300.0, 11) }
             Sfx.PLACE -> { noise(o, 0.0, 0.04, 0.6, 120.0, 12); tone(o, 0.0, 3200.0, 0.02, 0.15, 220.0); noise(o, 0.025, 0.02, 0.3, 300.0, 13) }
             Sfx.NOTE -> noise(o, 0.0, 0.02, 0.35, 300.0, 14)
             Sfx.ERASE -> { noise(o, 0.0, 0.1, 0.35, 30.0, 15) }
             Sfx.ERROR -> { noise(o, 0.0, 0.05, 0.6, 80.0, 16); tone(o, 0.0, 150.0, 0.08, 0.3, 40.0, tri) }
-            Sfx.WIN, Sfx.UNLOCK -> {
+            Sfx.WIN, Sfx.UNLOCK, Sfx.START -> {
                 noise(o, 0.0, 0.08, 0.4, 40.0, 17)
                 tone(o, 0.12, 2093.0, 1.0, 0.3, 4.0)
                 tone(o, 0.12, 4186.0, 0.8, 0.1, 6.0)
@@ -180,7 +183,7 @@ object Synth {
     }
 
     private fun glass(sfx: Sfx): FloatArray {
-        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK) 1.6 else 0.5)
+        val o = buffer(if (sfx == Sfx.WIN || sfx == Sfx.UNLOCK || sfx == Sfx.START) 1.6 else 0.5)
         fun bell(t: Double, f: Double, g: Double) {
             tone(o, t, f, 1.4, g, 5.0)
             tone(o, t, f * 2.76, 0.8, g * 0.35, 9.0)
@@ -194,6 +197,7 @@ object Synth {
             Sfx.ERROR -> { bell(0.0, 415.3, 0.2); bell(0.0, 440.0, 0.15) }
             Sfx.WIN -> listOf(1046.5, 1318.5, 1568.0, 2093.0).forEachIndexed { i, f -> bell(i * 0.1, f, 0.2) }
             Sfx.UNLOCK -> listOf(1568.0, 2349.3).forEachIndexed { i, f -> bell(i * 0.12, f, 0.22) }
+            Sfx.START -> bell(0.0, 1046.5, 0.22)
         }
         return o
     }

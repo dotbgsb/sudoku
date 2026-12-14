@@ -110,7 +110,7 @@ fun SettingsScreen(model: AppModel) {
                         {
                             if (have) {
                                 set(s.copy(soundPack = p.id))
-                                model.sounds.play(p.id, Sfx.PLACE)
+                                model.sounds.play(p.id, Sfx.START)
                             } else feedback(Sfx.ERROR)
                         },
                         Modifier.fillMaxWidth(),

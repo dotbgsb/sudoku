@@ -5,6 +5,12 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import android.content.Context
+import androidx.test.core.app.ApplicationProvider
+import org.junit.rules.RuleChain
+import org.junit.rules.TestRule
+import org.junit.runners.model.Statement
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.bgsb.sudoku.MainActivity
 import com.github.takahirom.roborazzi.captureRoboImage
@@ -18,8 +24,20 @@ import org.robolectric.annotation.GraphicsMode
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [35], qualifiers = "w393dp-h852dp-xxhdpi")
 class ScreensTest {
-    @get:Rule
     val rule = createAndroidComposeRule<MainActivity>()
+
+    private val clean = TestRule { base, _ ->
+        object : Statement() {
+            override fun evaluate() {
+                ApplicationProvider.getApplicationContext<Context>()
+                    .getSharedPreferences("bgsb.sudoku", Context.MODE_PRIVATE).edit().clear().commit()
+                base.evaluate()
+            }
+        }
+    }
+
+    @get:Rule
+    val chain: RuleChain = RuleChain.outerRule(clean).around(rule)
 
     private fun shot(name: String) {
         rule.waitForIdle()
@@ -27,12 +45,15 @@ class ScreensTest {
     }
 
     private fun open(text: String) {
-        rule.onNodeWithText(text, ignoreCase = true).performClick()
+        val node = rule.onNodeWithText(text, ignoreCase = true)
+        runCatching { node.performScrollTo() }
+        node.performClick()
         rule.waitForIdle()
     }
 
     private fun startGame(level: String) {
         open(level)
+        if (rule.onAllNodesWithText("CONTINUE?").fetchSemanticsNodes().isNotEmpty()) open("NEW $level GAME")
         rule.waitUntil(10_000) { rule.onAllNodesWithText("UNDO").fetchSemanticsNodes().isNotEmpty() }
     }
 
@@ -74,6 +95,15 @@ class ScreensTest {
         open("EXTRAS")
         open("MESSAGE FROM THE AUTHOR")
         shot("11-author")
+    }
+
+    @Test
+    fun resumePrompt() {
+        startGame("EASY")
+        rule.activity.onBackPressedDispatcher.onBackPressed()
+        shot("13-home-saved")
+        open("HARD")
+        shot("14-resume-prompt")
     }
 
     @Test

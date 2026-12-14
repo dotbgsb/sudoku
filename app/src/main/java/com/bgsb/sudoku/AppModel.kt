@@ -39,6 +39,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     var generating by mutableStateOf<Difficulty?>(null)
         private set
     var win by mutableStateOf<Win?>(null)
+    var pending by mutableStateOf<Difficulty?>(null)
     var unlockedNotice by mutableStateOf<List<Achievement>>(emptyList())
 
     private val stack = mutableStateListOf(Screen.HOME)
@@ -87,6 +88,10 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             win = null
             go(Screen.GAME)
         }
+    }
+
+    fun pick(d: Difficulty) {
+        if (game?.complete == false) pending = d else newGame(d)
     }
 
     fun resume() {

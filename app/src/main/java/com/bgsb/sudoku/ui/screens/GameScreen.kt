@@ -93,11 +93,7 @@ fun GameScreen(model: AppModel) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TextKey("<", { model.back() }, style = KeyStyle.GHOST, height = 40.dp)
                 Spacer(Modifier.width(10.dp))
-                Column {
-                    Tag(game.difficulty.label, TagStyle.ACCENT)
-                    Spacer(Modifier.height(4.dp))
-                    Txt("mistakes ${game.mistakes} · hints ${game.hints}", Type.small, c.fgDim)
-                }
+                Tag(game.difficulty.label, TagStyle.ACCENT)
                 Spacer(Modifier.weight(1f))
                 if (s.showTimer) Lcd { SevenSeg(clock(game.elapsed), 28.dp) }
             }
@@ -133,8 +129,13 @@ fun GameScreen(model: AppModel) {
                         Spacer(Modifier.width(10.dp))
                         Txt(hint.message, Type.small, c.fg)
                     }
-                } else if (game.notesMode) {
-                    Txt("// notes on. numbers go in as small marks.", Type.small, c.fgDim, Modifier.padding(top = 12.dp))
+                } else {
+                    Txt(
+                        if (game.notesMode) "// notes on. numbers go in as small marks." else "mistakes ${game.mistakes} · hints ${game.hints}",
+                        Type.small,
+                        c.fgDim,
+                        Modifier.padding(top = 12.dp),
+                    )
                 }
             }
 

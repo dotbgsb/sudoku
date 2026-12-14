@@ -82,7 +82,6 @@ fun AchievementsScreen(model: AppModel) {
     val seenBefore = remember { stats.seen }
     LaunchedEffect(Unit) { model.markSeen() }
     Page("02 // extras", "achievements", { model.back() }) {
-        Txt("// play to unlock palettes, sound packs and note colors. nothing here is for sale.", Type.small, c.fgDim)
         Rewards.achievements.forEach { a ->
             val progress = a.progress(stats).coerceAtMost(a.goal)
             val done = progress >= a.goal
@@ -101,11 +100,9 @@ fun AchievementsScreen(model: AppModel) {
                 Spacer(Modifier.height(6.dp))
                 Txt(a.about, Type.small, c.fgDim)
                 Spacer(Modifier.height(10.dp))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Meter(progress, a.goal, segments = 10)
-                    Spacer(Modifier.width(10.dp))
-                    Txt("$progress/${a.goal}", Type.small, c.fgDim, maxLines = 1)
-                }
+                Meter(progress, a.goal, segments = 10)
+                Spacer(Modifier.height(6.dp))
+                Txt("$progress/${a.goal}", Type.small, c.accent, maxLines = 1)
                 Spacer(Modifier.height(10.dp))
                 Tag("${a.kind.label}: ${Rewards.rewardName(a)}", if (done) TagStyle.ACCENT else TagStyle.OUTLINE)
             }

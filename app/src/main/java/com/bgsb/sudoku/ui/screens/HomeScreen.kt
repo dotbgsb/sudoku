@@ -5,6 +5,9 @@ import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -19,6 +22,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -36,8 +41,6 @@ import com.bgsb.sudoku.ui.components.Led
 import com.bgsb.sudoku.ui.components.Meter
 import com.bgsb.sudoku.ui.components.SectionTitle
 import com.bgsb.sudoku.ui.components.SevenSeg
-import com.bgsb.sudoku.ui.components.Tag
-import com.bgsb.sudoku.ui.components.TagStyle
 import com.bgsb.sudoku.ui.components.TextKey
 import com.bgsb.sudoku.ui.components.Txt
 import com.bgsb.sudoku.ui.components.clock
@@ -47,6 +50,7 @@ import com.bgsb.sudoku.ui.theme.Type
 @Composable
 fun HomeScreen(model: AppModel) {
     val c = LocalColors.current
+    Box(Modifier.fillMaxSize()) {
     Column(
         Modifier
             .fillMaxSize()
@@ -54,18 +58,8 @@ fun HomeScreen(model: AppModel) {
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp),
     ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Txt(".bgsb", Type.body.copy(fontWeight = FontWeight.Bold, fontSize = 18.sp), c.lcd)
-            Spacer(Modifier.weight(1f))
-            TextKey("settings", { model.go(Screen.SETTINGS) }, style = KeyStyle.GHOST, height = 38.dp)
-        }
-        Column {
-            Txt("SUDOKU.", Type.display.copy(fontSize = 84.sp, lineHeight = 78.sp), c.fg)
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                Tag("free", TagStyle.LIME)
-                Txt("// no ads. no account. nothing.", Type.small, c.fgDim)
-            }
-        }
+        Txt(".bgsb", Type.body.copy(fontWeight = FontWeight.Bold, fontSize = 18.sp), c.lcd)
+        Txt("SUDOKU.", Type.display.copy(fontSize = 84.sp, lineHeight = 78.sp), c.fg)
 
         val saved = model.game?.takeIf { !it.complete }
         if (saved != null) {
@@ -92,14 +86,47 @@ fun HomeScreen(model: AppModel) {
         }
 
         SectionTitle("02", "more")
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             TextKey("learn", { model.go(Screen.LEARN) }, Modifier.weight(1f), style = KeyStyle.KEY)
             val fresh = model.newAchievements
             TextKey(if (fresh > 0) "extras ($fresh)" else "extras", { model.go(Screen.EXTRAS) }, Modifier.weight(1f), style = KeyStyle.KEY, led = if (fresh > 0) true else null)
+            TextKey("settings", { model.go(Screen.SETTINGS) }, Modifier.weight(1f), style = KeyStyle.KEY)
         }
 
         Spacer(Modifier.height(8.dp))
-        Txt("// v0.1 · bring good sh*t back", Type.small, c.fgDim)
+        Txt("// bring good sh*t back", Type.small, c.lcd)
+    }
+    model.pending?.let { d -> ResumePrompt(model, d) }
+    }
+}
+
+@Composable
+private fun ResumePrompt(model: AppModel, d: Difficulty) {
+    val c = LocalColors.current
+    val saved = model.game ?: return
+    Box(
+        Modifier
+            .fillMaxSize()
+            .background(Color.Black.copy(alpha = 0.7f))
+            .clickable(remember { MutableInteractionSource() }, null) { model.pending = null }
+            .padding(20.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Frame(Modifier.fillMaxWidth().clickable(remember { MutableInteractionSource() }, null) {}, head = "saved game", headAccent = saved.difficulty.label) {
+            Txt("CONTINUE?", Type.heading, c.fg)
+            Spacer(Modifier.height(8.dp))
+            Txt("you have ${if (saved.difficulty == Difficulty.EASY) "an" else "a"} ${saved.difficulty.label} game in progress at ${clock(saved.elapsed)}. a new game replaces it.", Type.body, c.fgDim)
+            Spacer(Modifier.height(16.dp))
+            TextKey("continue ${saved.difficulty.label}", {
+                model.pending = null
+                model.resume()
+            }, Modifier.fillMaxWidth(), style = KeyStyle.ACCENT, height = 52.dp)
+            Spacer(Modifier.height(10.dp))
+            TextKey("new ${d.label} game", {
+                model.pending = null
+                model.newGame(d)
+            }, Modifier.fillMaxWidth(), height = 52.dp)
+        }
     }
 }
 
@@ -110,7 +137,7 @@ private fun DifficultyKey(model: AppModel, d: Difficulty) {
     val blink by rememberInfiniteTransition(label = "gen").animateFloat(1f, 0.2f, infiniteRepeatable(tween(400), RepeatMode.Reverse), label = "blink")
     val best = model.stats.best(d)
     Key(
-        onClick = { model.newGame(d) },
+        onClick = { model.pick(d) },
         modifier = Modifier.fillMaxWidth(),
         style = KeyStyle.PAD,
         enabled = busy == null || busy == d,

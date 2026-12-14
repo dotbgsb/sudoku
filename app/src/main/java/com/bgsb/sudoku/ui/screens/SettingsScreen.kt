@@ -1,5 +1,13 @@
 package com.bgsb.sudoku.ui.screens
 
+import com.bgsb.sudoku.ui.soundName
+import com.bgsb.sudoku.ui.noteName
+import com.bgsb.sudoku.ui.paletteName
+import com.bgsb.sudoku.ui.about
+import com.bgsb.sudoku.ui.Languages
+import androidx.activity.compose.LocalActivity
+import androidx.compose.ui.res.stringResource
+import com.bgsb.sudoku.R
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -22,6 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.bgsb.sudoku.AppModel
 import com.bgsb.sudoku.audio.Sfx
@@ -45,17 +54,17 @@ fun SettingsScreen(model: AppModel) {
     val s = model.settings
     val owned = model.owned
     val set: (Settings) -> Unit = { model.update(it) }
-    Page("01 // options", "settings", { model.back() }) {
-        SectionTitle("01", "look")
+    Page("01 // " + stringResource(R.string.kicker_options), stringResource(R.string.settings), { model.back() }) {
+        SectionTitle("01", stringResource(R.string.look))
         Frame {
-            Label("theme")
+            Label(stringResource(R.string.theme))
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 ThemeMode.entries.forEach { m ->
                     TextKey(
                         when (m) {
-                            ThemeMode.SYSTEM -> "auto"
-                            ThemeMode.SCREEN -> "dark"
-                            ThemeMode.PAPER -> "light"
+                            ThemeMode.SYSTEM -> stringResource(R.string.theme_auto)
+                            ThemeMode.SCREEN -> stringResource(R.string.theme_dark)
+                            ThemeMode.PAPER -> stringResource(R.string.theme_light)
                         },
                         { set(s.copy(theme = m)) },
                         Modifier.weight(1f),
@@ -65,19 +74,19 @@ fun SettingsScreen(model: AppModel) {
                 }
             }
             Spacer(Modifier.height(18.dp))
-            Label("palette")
+            Label(stringResource(R.string.palette))
             Swatches(
-                items = Rewards.palettes.map { Swatch(it.id, it.name, Color(it.accent)) },
+                items = Rewards.palettes.map { Swatch(it.id, paletteName(it.id), Color(it.accent)) },
                 selected = s.palette,
                 owned = owned,
                 onPick = { set(s.copy(palette = it)) },
             )
             Spacer(Modifier.height(18.dp))
-            Label("note color")
+            Label(stringResource(R.string.note_color))
             val c = LocalColors.current
             Swatches(
                 items = Rewards.noteColors.map {
-                    Swatch(it.id, it.name, when (it.color) { null -> c.fgDim; 0L -> c.accent; else -> Color(it.color) })
+                    Swatch(it.id, noteName(it.id), when (it.color) { null -> c.fgDim; 0L -> c.accent; else -> Color(it.color) })
                 },
                 selected = s.noteColor,
                 owned = owned,
@@ -85,19 +94,19 @@ fun SettingsScreen(model: AppModel) {
             )
         }
 
-        SectionTitle("02", "sound")
+        SectionTitle("02", stringResource(R.string.sound))
         Frame {
-            Switch("sound", s.sound) { set(s.copy(sound = it)) }
-            Switch("vibration", s.haptics) { set(s.copy(haptics = it)) }
+            Switch(stringResource(R.string.sound), s.sound) { set(s.copy(sound = it)) }
+            Switch(stringResource(R.string.vibration), s.haptics) { set(s.copy(haptics = it)) }
             Spacer(Modifier.height(10.dp))
-            Label("sound pack")
+            Label(stringResource(R.string.sound_pack))
             val feedback = LocalFeedback.current
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Rewards.soundPacks.forEach { p ->
                     val have = p.id in owned
                     val source = Rewards.achievements.firstOrNull { it.reward == p.id }
                     TextKey(
-                        if (have) p.name else "${p.name} · locked",
+                        if (have) soundName(p.id) else stringResource(R.string.locked_item, soundName(p.id)),
                         {
                             if (have) {
                                 set(s.copy(soundPack = p.id))
@@ -111,20 +120,40 @@ fun SettingsScreen(model: AppModel) {
                         led = if (have) s.soundPack == p.id else null,
                         sfx = null,
                     )
-                    if (!have && source != null) Txt("// ${source.about} to unlock", Type.small, LocalColors.current.fgDim)
+                    if (!have && source != null) Txt("// " + stringResource(R.string.unlock_with, source.about()), Type.small, LocalColors.current.fgDim)
                 }
             }
         }
 
-        SectionTitle("03", "game")
+        SectionTitle("03", stringResource(R.string.game))
         Frame {
-            Switch("show timer", s.showTimer) { set(s.copy(showTimer = it)) }
-            Switch("show mistakes", s.highlightMistakes) { set(s.copy(highlightMistakes = it)) }
-            Switch("highlight same numbers", s.highlightSame) { set(s.copy(highlightSame = it)) }
-            Switch("highlight row, column, box", s.highlightPeers) { set(s.copy(highlightPeers = it)) }
-            Switch("clear notes after a number", s.autoRemoveNotes) { set(s.copy(autoRemoveNotes = it)) }
+            Switch(stringResource(R.string.show_timer), s.showTimer) { set(s.copy(showTimer = it)) }
+            Switch(stringResource(R.string.show_mistakes), s.highlightMistakes) { set(s.copy(highlightMistakes = it)) }
+            Switch(stringResource(R.string.highlight_same), s.highlightSame) { set(s.copy(highlightSame = it)) }
+            Switch(stringResource(R.string.highlight_peers), s.highlightPeers) { set(s.copy(highlightPeers = it)) }
+            Switch(stringResource(R.string.clear_notes), s.autoRemoveNotes) { set(s.copy(autoRemoveNotes = it)) }
+        }
+
+        SectionTitle("04", stringResource(R.string.language))
+        Frame {
+            val activity = LocalActivity.current
+            val pick: (String) -> Unit = { tag ->
+                if (tag != s.language) {
+                    set(s.copy(language = tag))
+                    activity?.recreate()
+                }
+            }
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                LangKey(stringResource(R.string.language_system), s.language == "") { pick("") }
+                Languages.all.forEach { (tag, name) -> LangKey(name, s.language == tag) { pick(tag) } }
+            }
         }
     }
+}
+
+@Composable
+private fun LangKey(name: String, active: Boolean, onClick: () -> Unit) {
+    TextKey(name, onClick, Modifier.fillMaxWidth(), style = if (active) KeyStyle.ACCENT else KeyStyle.KEY, height = 42.dp, led = active)
 }
 
 @Composable
@@ -178,12 +207,12 @@ private fun Swatches(items: List<Swatch>, selected: String, owned: Set<String>, 
                     if (!have) Txt("?", Type.key, Bgsb.black)
                 }
                 Spacer(Modifier.height(4.dp))
-                Txt(item.name, Type.small, if (have) c.fg else c.fgDim, maxLines = 1)
+                Txt(item.name, Type.small, if (have) c.fg else c.fgDim, align = TextAlign.Center, maxLines = 2)
             }
         }
     }
     if (items.any { it.id !in owned }) {
         Spacer(Modifier.height(8.dp))
-        Txt("// locked colors come from achievements in extras", Type.small, c.fgDim)
+        Txt("// " + stringResource(R.string.locked_colors), Type.small, c.fgDim)
     }
 }

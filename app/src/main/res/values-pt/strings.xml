@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">sudoku</string>
+    <string name="title">sudoku.</string>
+
+    <string name="diff_easy">fácil</string>
+    <string name="diff_medium">médio</string>
+    <string name="diff_hard">difícil</string>
+    <string name="diff_specialist">especialista</string>
+
+    <string name="quick_play">jogo rápido</string>
+    <string name="more">mais</string>
+    <string name="learn">aprender</string>
+    <string name="extras">extras</string>
+    <string name="extras_count">extras (%d)</string>
+    <string name="settings">ajustes</string>
+    <string name="saved_game">jogo salvo</string>
+    <string name="progress">progresso</string>
+    <string name="continue_game">continuar</string>
+    <string name="building">criando…</string>
+    <string name="best_time">recorde %s</string>
+    <string name="best_none">recorde --:--</string>
+    <string name="solved_count">%d resolvidos</string>
+    <string name="resume_title">continuar?</string>
+    <string name="resume_body">Seu jogo salvo (%1$s) está em %2$s. Um jogo novo substitui ele.</string>
+    <string name="resume_continue">continuar %s</string>
+    <string name="resume_new">novo jogo: %s</string>
+
+    <string name="undo">desfazer</string>
+    <string name="erase">apagar</string>
+    <string name="notes">notas</string>
+    <string name="hint">dica</string>
+    <string name="mistakes_hints">erros %1$d · dicas %2$d</string>
+    <string name="notes_on">notas ligadas. os números entram como marcas pequenas.</string>
+    <string name="hint_wrong">Este %d está errado. Toque em dica de novo para corrigir.</string>
+    <string name="hint_naked">Único nu: só o %d cabe aqui. Os outros números já estão na linha, coluna ou bloco. Toque em dica de novo para colocar.</string>
+    <string name="hint_hidden_row">Único oculto: o %d tem só um lugar livre nesta linha. Toque em dica de novo para colocar.</string>
+    <string name="hint_hidden_col">Único oculto: o %d tem só um lugar livre nesta coluna. Toque em dica de novo para colocar.</string>
+    <string name="hint_hidden_box">Único oculto: o %d tem só um lugar livre neste bloco. Toque em dica de novo para colocar.</string>
+    <string name="hint_reveal">Não há um passo simples aqui. Esta célula é %d. Toque em dica de novo para colocar.</string>
+    <string name="result">resultado</string>
+    <string name="solved">resolvido.</string>
+    <string name="new_best">novo recorde</string>
+    <string name="unlocked">desbloqueado</string>
+    <string name="home">início</string>
+    <string name="next">próximo</string>
+
+    <string name="kicker_options">opções</string>
+    <string name="kicker_bonus">bônus</string>
+    <string name="kicker_extras">extras</string>
+    <string name="kicker_tutorial">tutorial</string>
+    <string name="look">visual</string>
+    <string name="theme">tema</string>
+    <string name="theme_auto">auto</string>
+    <string name="theme_dark">escuro</string>
+    <string name="theme_light">claro</string>
+    <string name="palette">paleta</string>
+    <string name="note_color">cor das notas</string>
+    <string name="locked_colors">As cores bloqueadas vêm das conquistas em extras.</string>
+    <string name="sound">som</string>
+    <string name="vibration">vibração</string>
+    <string name="sound_pack">pacote de som</string>
+    <string name="locked_item">%s · bloqueado</string>
+    <string name="unlock_with">Para desbloquear: %s</string>
+    <string name="game">jogo</string>
+    <string name="show_timer">mostrar cronômetro</string>
+    <string name="show_mistakes">mostrar erros</string>
+    <string name="highlight_same">destacar números iguais</string>
+    <string name="highlight_peers">destacar linha, coluna e bloco</string>
+    <string name="clear_notes">limpar notas ao colocar um número</string>
+    <string name="language">idioma</string>
+    <string name="language_system">idioma do sistema</string>
+
+    <string name="kind_palette">paleta</string>
+    <string name="kind_notes">cor das notas</string>
+    <string name="kind_sound">pacote de som</string>
+
+    <string name="palette_mustard">mostarda</string>
+    <string name="palette_flip">laranja flip</string>
+    <string name="palette_cobalt">cobalto</string>
+    <string name="palette_signal">vermelho sinal</string>
+    <string name="palette_lcd">verde lcd</string>
+    <string name="palette_lime">lima</string>
+    <string name="palette_lavender">lavanda</string>
+    <string name="palette_ice">gelo</string>
+
+    <string name="note_dim">suave</string>
+    <string name="note_accent">destaque</string>
+    <string name="note_blue">azul</string>
+    <string name="note_green">verde</string>
+    <string name="note_red">vermelho</string>
+    <string name="note_acid">ácido</string>
+
+    <string name="sound_click">clique</string>
+    <string name="sound_pads">pads</string>
+    <string name="sound_chip">chip</string>
+    <string name="sound_typewriter">máquina de escrever</string>
+    <string name="sound_glass">vidro</string>
+
+    <string name="menu">menu</string>
+    <string name="achievements">conquistas</string>
+    <string name="achievements_count">%1$d de %2$d desbloqueadas</string>
+    <string name="author_menu">mensagem do autor</string>
+    <string name="your_stats">suas estatísticas</string>
+    <string name="record">histórico</string>
+    <string name="new_tag">novo</string>
+
+    <string name="ach_first">primeiros passos</string>
+    <string name="ach_first_about">Resolva 1 sudoku.</string>
+    <string name="ach_warmup">aquecendo</string>
+    <string name="ach_warmup_about">Resolva 5 sudokus no fácil ou acima.</string>
+    <string name="ach_regular">frequente</string>
+    <string name="ach_regular_about">Resolva 10 sudokus no médio ou acima.</string>
+    <string name="ach_hardboiled">casca grossa</string>
+    <string name="ach_hardboiled_about">Resolva 5 sudokus no difícil ou acima.</string>
+    <string name="ach_specialist">especialista</string>
+    <string name="ach_specialist_about">Resolva 1 sudoku no especialista.</string>
+    <string name="ach_veteran">veterano</string>
+    <string name="ach_veteran_about">Resolva 10 sudokus no especialista.</string>
+    <string name="ach_flawless">impecável</string>
+    <string name="ach_flawless_about">Resolva um sudoku com 0 erros.</string>
+    <string name="ach_nohelp">sem ajuda</string>
+    <string name="ach_nohelp_about">Resolva médio ou acima com 0 dicas.</string>
+    <string name="ach_pure">puro</string>
+    <string name="ach_pure_about">Resolva especialista com 0 erros e 0 dicas.</string>
+    <string name="ach_speedrun">speedrun</string>
+    <string name="ach_speedrun_about">Resolva fácil em menos de 5 minutos.</string>
+    <string name="ach_fasthands">mãos rápidas</string>
+    <string name="ach_fasthands_about">Resolva difícil em menos de 15 minutos.</string>
+    <string name="ach_notetaker">anotador</string>
+    <string name="ach_notetaker_about">Use notas em 10 sudokus resolvidos.</string>
+    <string name="ach_student">estudante</string>
+    <string name="ach_student_about">Termine o tutorial.</string>
+    <string name="ach_habit">hábito</string>
+    <string name="ach_habit_about">Resolva sudokus em 7 dias diferentes.</string>
+    <string name="ach_marathon">maratona</string>
+    <string name="ach_marathon_about">Resolva 50 sudokus.</string>
+    <string name="ach_century">centenário</string>
+    <string name="ach_century_about">Resolva 100 sudokus.</string>
+
+    <string name="message">mensagem</string>
+    <string name="from_the_author">do autor</string>
+    <string name="the_author">o autor</string>
+    <string name="author_title">por que mais um sudoku?</string>
+    <string name="author_message">Existem mil apps de sudoku. A maioria mostra um anúncio depois de cada jogo, tranca os níveis difíceis atrás de uma assinatura ou pede seu email antes de você jogar.\n\nEu só queria jogar sudoku.\n\nEntão este é grátis. Tudo. Sem anúncios, sem conta, sem rastreamento, sem cronômetros que punem você. Os extras que você desbloqueia aqui vêm de jogar, não de pagar.\n\nEste é o primeiro app da .bgsb. A ideia é simples: pegar um software que todo mundo conhece e fazer uma versão que não incomoda.\n\nObrigado por jogar.</string>
+    <string name="author_sign">o autor</string>
+
+    <string name="learn_intro">Como jogar e como melhorar. Sem pressão.</string>
+    <string name="finished_tutorial">terminei o tutorial</string>
+    <string name="done">feito</string>
+    <string name="tutorial_finished">tutorial concluído</string>
+
+    <string name="lesson_rules">as regras</string>
+    <string-array name="lesson_rules_text">
+        <item>Preencha a grade para que cada linha, cada coluna e cada bloco 3x3 tenha os números de 1 a 9.</item>
+        <item>Um número pode aparecer só uma vez na linha, uma vez na coluna e uma vez no bloco.</item>
+        <item>Todo jogo deste app tem exatamente uma solução. Você nunca precisa chutar.</item>
+    </string-array>
+    <string name="lesson_controls">os controles</string>
+    <string-array name="lesson_controls_text">
+        <item>Toque em uma célula e depois em um número. O dígito pequeno embaixo de cada número mostra quantos faltam.</item>
+        <item>NOTAS muda para marcas a lápis: números candidatos pequenos que você pode guardar em uma célula.</item>
+        <item>APAGAR limpa uma célula. DESFAZER volta um passo. Nada tem limite.</item>
+        <item>DICA explica o próximo passo lógico e mostra onde olhar. Toque de novo para colocar o número.</item>
+    </string-array>
+    <string name="lesson_naked">único nu</string>
+    <string-array name="lesson_naked_text">
+        <item>Olhe uma célula vazia e liste os números que a linha, a coluna e o bloco dela já têm.</item>
+        <item>Aqui a linha tem 1, 2 e 3, a coluna tem 4, 5 e 6, e o bloco tem 7 e 8. Só sobra o 9, então a célula é 9.</item>
+    </string-array>
+    <string name="lesson_hidden">único oculto</string>
+    <string-array name="lesson_hidden_text">
+        <item>Escolha um número e um bloco, e pergunte: onde este número pode ficar?</item>
+        <item>Os 5 das linhas 2 e 3 e das colunas 2 e 3 bloqueiam as outras células do bloco superior esquerdo. O 5 tem que ir no canto.</item>
+        <item>Esta é a técnica mais útil do jogo. Procure cada número de 1 a 9 em todos os blocos.</item>
+    </string-array>
+    <string name="lesson_pair">par nu</string>
+    <string-array name="lesson_pair_text">
+        <item>Duas células de uma linha têm só os mesmos dois candidatos: 2 e 7.</item>
+        <item>Uma é 2 e a outra é 7, então nenhuma outra célula dessa linha pode ser 2 ou 7. Risque esses números.</item>
+        <item>A mesma ideia funciona com três células e três números (um trio nu).</item>
+    </string-array>
+    <string name="lesson_pointing">par apontador</string>
+    <string-array name="lesson_pointing_text">
+        <item>No bloco da esquerda, o 4 só pode ficar na linha de cima.</item>
+        <item>Então o 4 dessa linha tem que estar dentro deste bloco. Tire o 4 do resto da linha.</item>
+        <item>Também funciona ao contrário: se uma linha só aceita um número dentro de um bloco, tire ele do resto desse bloco.</item>
+    </string-array>
+    <string name="lesson_xwing">x-wing</string>
+    <string-array name="lesson_xwing_text">
+        <item>Encontre um número com exatamente duas células possíveis em uma linha, e as mesmas duas colunas em outra linha.</item>
+        <item>Essas quatro células formam um retângulo. O número fica em dois cantos opostos, então você pode tirar ele do resto das duas colunas.</item>
+        <item>Você precisa disso nos jogos especialista. Use notas para enxergar.</item>
+    </string-array>
+    <string name="lesson_tips">dicas</string>
+    <string-array name="lesson_tips_text">
+        <item>Comece pelos números que mais aparecem. Eles têm menos lugares sobrando.</item>
+        <item>Procure únicos ocultos antes de escrever notas. Notas em um tabuleiro vazio deixam você lento.</item>
+        <item>Quando escrever notas, escreva todas da célula. Notas pela metade causam erros.</item>
+        <item>Travou? Procure um bloco, linha ou coluna com só duas ou três células vazias.</item>
+        <item>Nunca chute. Se duas opções parecem certas, existe um passo que você ainda não viu.</item>
+        <item>Faça uma pausa. Um olhar descansado encontra o passo que faltou.</item>
+    </string-array>
+</resources>

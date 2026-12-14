@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सुडोकू</string>
+    <string name="title">सुडोकू.</string>
+
+    <string name="diff_easy">आसान</string>
+    <string name="diff_medium">मध्यम</string>
+    <string name="diff_hard">कठिन</string>
+    <string name="diff_specialist">विशेषज्ञ</string>
+
+    <string name="quick_play">तुरंत खेलें</string>
+    <string name="more">और</string>
+    <string name="learn">सीखें</string>
+    <string name="extras">अतिरिक्त</string>
+    <string name="extras_count">अतिरिक्त (%d)</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="saved_game">सहेजा गया खेल</string>
+    <string name="progress">प्रगति</string>
+    <string name="continue_game">जारी रखें</string>
+    <string name="building">बन रहा है…</string>
+    <string name="best_time">सबसे अच्छा %s</string>
+    <string name="best_none">सबसे अच्छा --:--</string>
+    <string name="solved_count">%d हल किए</string>
+    <string name="resume_title">जारी रखें?</string>
+    <string name="resume_body">आपका सहेजा गया खेल (%1$s) %2$s पर है। नया खेल इसकी जगह ले लेगा।</string>
+    <string name="resume_continue">%s जारी रखें</string>
+    <string name="resume_new">नया खेल: %s</string>
+
+    <string name="undo">पूर्ववत</string>
+    <string name="erase">मिटाएँ</string>
+    <string name="notes">नोट्स</string>
+    <string name="hint">संकेत</string>
+    <string name="mistakes_hints">गलतियाँ %1$d · संकेत %2$d</string>
+    <string name="notes_on">नोट्स चालू हैं। अंक छोटे निशान के रूप में लिखे जाते हैं।</string>
+    <string name="hint_wrong">यह %d गलत है। ठीक करने के लिए संकेत फिर से दबाएँ।</string>
+    <string name="hint_naked">अकेला विकल्प: यहाँ सिर्फ %d आ सकता है। बाकी सभी अंक इसकी पंक्ति, स्तंभ या बॉक्स में पहले से हैं। भरने के लिए संकेत फिर से दबाएँ।</string>
+    <string name="hint_hidden_row">छिपा अकेला: इस पंक्ति में %d के लिए सिर्फ एक जगह बची है। भरने के लिए संकेत फिर से दबाएँ।</string>
+    <string name="hint_hidden_col">छिपा अकेला: इस स्तंभ में %d के लिए सिर्फ एक जगह बची है। भरने के लिए संकेत फिर से दबाएँ।</string>
+    <string name="hint_hidden_box">छिपा अकेला: इस बॉक्स में %d के लिए सिर्फ एक जगह बची है। भरने के लिए संकेत फिर से दबाएँ।</string>
+    <string name="hint_reveal">यहाँ कोई आसान कदम नहीं है। यह खाना %d है। भरने के लिए संकेत फिर से दबाएँ।</string>
+    <string name="result">परिणाम</string>
+    <string name="solved">हल हो गया.</string>
+    <string name="new_best">नया रिकॉर्ड</string>
+    <string name="unlocked">अनलॉक हुआ</string>
+    <string name="home">होम</string>
+    <string name="next">अगला</string>
+
+    <string name="kicker_options">विकल्प</string>
+    <string name="kicker_bonus">बोनस</string>
+    <string name="kicker_extras">अतिरिक्त</string>
+    <string name="kicker_tutorial">ट्यूटोरियल</string>
+    <string name="look">रूप</string>
+    <string name="theme">थीम</string>
+    <string name="theme_auto">ऑटो</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_light">लाइट</string>
+    <string name="palette">रंग सेट</string>
+    <string name="note_color">नोट्स का रंग</string>
+    <string name="locked_colors">लॉक रंग अतिरिक्त में उपलब्धियों से मिलते हैं।</string>
+    <string name="sound">आवाज़</string>
+    <string name="vibration">कंपन</string>
+    <string name="sound_pack">साउंड पैक</string>
+    <string name="locked_item">%s · लॉक</string>
+    <string name="unlock_with">अनलॉक करने के लिए: %s</string>
+    <string name="game">खेल</string>
+    <string name="show_timer">टाइमर दिखाएँ</string>
+    <string name="show_mistakes">गलतियाँ दिखाएँ</string>
+    <string name="highlight_same">एक जैसे अंक हाइलाइट करें</string>
+    <string name="highlight_peers">पंक्ति, स्तंभ और बॉक्स हाइलाइट करें</string>
+    <string name="clear_notes">अंक भरने के बाद नोट्स हटाएँ</string>
+    <string name="language">भाषा</string>
+    <string name="language_system">सिस्टम की भाषा</string>
+
+    <string name="kind_palette">रंग सेट</string>
+    <string name="kind_notes">नोट्स का रंग</string>
+    <string name="kind_sound">साउंड पैक</string>
+
+    <string name="palette_mustard">सरसों</string>
+    <string name="palette_flip">फ्लिप नारंगी</string>
+    <string name="palette_cobalt">कोबाल्ट</string>
+    <string name="palette_signal">सिग्नल लाल</string>
+    <string name="palette_lcd">एलसीडी हरा</string>
+    <string name="palette_lime">नींबू</string>
+    <string name="palette_lavender">लैवेंडर</string>
+    <string name="palette_ice">बर्फ़</string>
+
+    <string name="note_dim">हल्का</string>
+    <string name="note_accent">मुख्य रंग</string>
+    <string name="note_blue">नीला</string>
+    <string name="note_green">हरा</string>
+    <string name="note_red">लाल</string>
+    <string name="note_acid">एसिड</string>
+
+    <string name="sound_click">क्लिक</string>
+    <string name="sound_pads">पैड</string>
+    <string name="sound_chip">चिप</string>
+    <string name="sound_typewriter">टाइपराइटर</string>
+    <string name="sound_glass">काँच</string>
+
+    <string name="menu">मेन्यू</string>
+    <string name="achievements">उपलब्धियाँ</string>
+    <string name="achievements_count">%2$d में से %1$d अनलॉक</string>
+    <string name="author_menu">लेखक का संदेश</string>
+    <string name="your_stats">आपके आँकड़े</string>
+    <string name="record">रिकॉर्ड</string>
+    <string name="new_tag">नया</string>
+
+    <string name="ach_first">पहला कदम</string>
+    <string name="ach_first_about">1 सुडोकू हल करें।</string>
+    <string name="ach_warmup">वार्म-अप</string>
+    <string name="ach_warmup_about">आसान या उससे ऊपर पर 5 सुडोकू हल करें।</string>
+    <string name="ach_regular">नियमित</string>
+    <string name="ach_regular_about">मध्यम या उससे ऊपर पर 10 सुडोकू हल करें।</string>
+    <string name="ach_hardboiled">पक्का खिलाड़ी</string>
+    <string name="ach_hardboiled_about">कठिन या उससे ऊपर पर 5 सुडोकू हल करें।</string>
+    <string name="ach_specialist">विशेषज्ञ</string>
+    <string name="ach_specialist_about">विशेषज्ञ पर 1 सुडोकू हल करें।</string>
+    <string name="ach_veteran">अनुभवी</string>
+    <string name="ach_veteran_about">विशेषज्ञ पर 10 सुडोकू हल करें।</string>
+    <string name="ach_flawless">बेदाग</string>
+    <string name="ach_flawless_about">0 गलतियों के साथ एक सुडोकू हल करें।</string>
+    <string name="ach_nohelp">बिना मदद</string>
+    <string name="ach_nohelp_about">0 संकेतों के साथ मध्यम या उससे ऊपर हल करें।</string>
+    <string name="ach_pure">शुद्ध</string>
+    <string name="ach_pure_about">0 गलतियों और 0 संकेतों के साथ विशेषज्ञ हल करें।</string>
+    <string name="ach_speedrun">स्पीडरन</string>
+    <string name="ach_speedrun_about">आसान को 5 मिनट से कम में हल करें।</string>
+    <string name="ach_fasthands">तेज़ हाथ</string>
+    <string name="ach_fasthands_about">कठिन को 15 मिनट से कम में हल करें।</string>
+    <string name="ach_notetaker">नोट लेने वाला</string>
+    <string name="ach_notetaker_about">10 हल किए गए सुडोकू में नोट्स का उपयोग करें।</string>
+    <string name="ach_student">विद्यार्थी</string>
+    <string name="ach_student_about">ट्यूटोरियल पूरा करें।</string>
+    <string name="ach_habit">आदत</string>
+    <string name="ach_habit_about">7 अलग-अलग दिनों में सुडोकू हल करें।</string>
+    <string name="ach_marathon">मैराथन</string>
+    <string name="ach_marathon_about">50 सुडोकू हल करें।</string>
+    <string name="ach_century">शतक</string>
+    <string name="ach_century_about">100 सुडोकू हल करें।</string>
+
+    <string name="message">संदेश</string>
+    <string name="from_the_author">लेखक की ओर से</string>
+    <string name="the_author">लेखक</string>
+    <string name="author_title">एक और सुडोकू क्यों?</string>
+    <string name="author_message">सुडोकू के हज़ारों ऐप हैं। ज़्यादातर हर पहेली के बाद विज्ञापन दिखाते हैं, कठिन स्तरों को सब्सक्रिप्शन के पीछे बंद कर देते हैं, या खेलने से पहले आपका ईमेल माँगते हैं।\n\nमैं बस सुडोकू खेलना चाहता था।\n\nइसलिए यह मुफ़्त है। पूरा का पूरा। कोई विज्ञापन नहीं, कोई अकाउंट नहीं, कोई ट्रैकिंग नहीं, कोई सज़ा देने वाला टाइमर नहीं। यहाँ के अतिरिक्त इनाम खेलकर मिलते हैं, पैसे देकर नहीं।\n\nयह .bgsb की पहली रिलीज़ है। विचार सीधा है: जिस सॉफ़्टवेयर को सब जानते हैं, उसका ऐसा संस्करण बनाना जो आपको परेशान न करे।\n\nखेलने के लिए धन्यवाद।</string>
+    <string name="author_sign">लेखक</string>
+
+    <string name="learn_intro">कैसे खेलें, और बेहतर कैसे बनें। कोई दबाव नहीं।</string>
+    <string name="finished_tutorial">मैंने ट्यूटोरियल पूरा किया</string>
+    <string name="done">पूरा</string>
+    <string name="tutorial_finished">ट्यूटोरियल पूरा हुआ</string>
+
+    <string name="lesson_rules">नियम</string>
+    <string-array name="lesson_rules_text">
+        <item>ग्रिड ऐसे भरें कि हर पंक्ति, हर स्तंभ और हर 3x3 बॉक्स में 1 से 9 तक के अंक हों।</item>
+        <item>एक अंक अपनी पंक्ति में एक बार, अपने स्तंभ में एक बार और अपने बॉक्स में एक बार ही आ सकता है।</item>
+        <item>इस ऐप की हर पहेली का ठीक एक हल है। आपको कभी अंदाज़ा लगाने की ज़रूरत नहीं।</item>
+    </string-array>
+    <string name="lesson_controls">नियंत्रण</string>
+    <string-array name="lesson_controls_text">
+        <item>एक खाना छुएँ, फिर एक अंक छुएँ। हर अंक के नीचे का छोटा अंक बताता है कि कितने बचे हैं।</item>
+        <item>नोट्स पेंसिल निशान पर बदल देता है: छोटे संभावित अंक जिन्हें आप खाने में रख सकते हैं।</item>
+        <item>मिटाएँ एक खाना साफ़ करता है। पूर्ववत एक कदम पीछे जाता है। कुछ भी सीमित नहीं है।</item>
+        <item>संकेत अगला तार्किक कदम समझाता है और दिखाता है कि कहाँ देखना है। अंक भरने के लिए इसे फिर से दबाएँ।</item>
+    </string-array>
+    <string name="lesson_naked">अकेला विकल्प</string>
+    <string-array name="lesson_naked_text">
+        <item>एक खाली खाना देखें और लिखें कि उसकी पंक्ति, स्तंभ और बॉक्स में कौन से अंक पहले से हैं।</item>
+        <item>यहाँ पंक्ति में 1, 2 और 3 हैं, स्तंभ में 4, 5 और 6, और बॉक्स में 7 और 8। सिर्फ 9 बचा है, इसलिए यह खाना 9 है।</item>
+    </string-array>
+    <string name="lesson_hidden">छिपा अकेला</string>
+    <string-array name="lesson_hidden_text">
+        <item>एक अंक और एक बॉक्स चुनें, फिर पूछें: यह अंक कहाँ जा सकता है?</item>
+        <item>पंक्ति 2 और 3 तथा स्तंभ 2 और 3 के 5 ऊपर बाएँ बॉक्स के बाकी सभी खानों को रोक देते हैं। 5 को कोने में ही जाना होगा।</item>
+        <item>यह खेल की सबसे काम की तकनीक है। हर बॉक्स में 1 से 9 तक हर अंक जाँचें।</item>
+    </string-array>
+    <string name="lesson_pair">खुला जोड़ा</string>
+    <string-array name="lesson_pair_text">
+        <item>एक पंक्ति के दो खानों में सिर्फ वही दो संभावित अंक हैं: 2 और 7।</item>
+        <item>एक 2 है और दूसरा 7, इसलिए उस पंक्ति का कोई और खाना 2 या 7 नहीं हो सकता। उन्हें काट दें।</item>
+        <item>यही विचार तीन खानों और तीन अंकों के साथ भी काम करता है (खुली तिकड़ी)।</item>
+    </string-array>
+    <string name="lesson_pointing">इशारा करता जोड़ा</string>
+    <string-array name="lesson_pointing_text">
+        <item>बाएँ बॉक्स में 4 सिर्फ सबसे ऊपर की पंक्ति में जा सकता है।</item>
+        <item>तो उस पंक्ति का 4 इसी बॉक्स के अंदर होना चाहिए। पंक्ति के बाकी हिस्से से 4 हटा दें।</item>
+        <item>यह उल्टा भी काम करता है: अगर कोई पंक्ति किसी अंक को सिर्फ एक बॉक्स के अंदर ही जगह देती है, तो उसे उस बॉक्स के बाकी हिस्से से हटा दें।</item>
+    </string-array>
+    <string name="lesson_xwing">एक्स-विंग</string>
+    <string-array name="lesson_xwing_text">
+        <item>ऐसा अंक ढूँढें जिसके एक पंक्ति में ठीक दो संभावित खाने हों, और दूसरी पंक्ति में भी वही दो स्तंभ हों।</item>
+        <item>ये चार खाने एक आयत बनाते हैं। अंक दो आमने-सामने के कोनों में जाता है, इसलिए आप उसे दोनों स्तंभों के बाकी हिस्से से हटा सकते हैं।</item>
+        <item>विशेषज्ञ पहेलियों में इसकी ज़रूरत पड़ती है। इसे देखने के लिए नोट्स का उपयोग करें।</item>
+    </string-array>
+    <string name="lesson_tips">सुझाव</string>
+    <string-array name="lesson_tips_text">
+        <item>उन अंकों से शुरू करें जो सबसे ज़्यादा दिखते हैं। उनके लिए सबसे कम जगह बची होती है।</item>
+        <item>नोट्स लिखने से पहले छिपे अकेले ढूँढें। खाली बोर्ड पर नोट्स आपको धीमा करते हैं।</item>
+        <item>नोट्स लिखें तो एक खाने के सभी विकल्प लिखें। आधे नोट्स गलतियाँ करवाते हैं।</item>
+        <item>अटक गए? ऐसा बॉक्स, पंक्ति या स्तंभ ढूँढें जिसमें सिर्फ दो या तीन खाली खाने हों।</item>
+        <item>कभी अंदाज़ा न लगाएँ। अगर दो विकल्प सही लगें, तो कोई कदम है जो आपने अभी तक नहीं देखा।</item>
+        <item>थोड़ा आराम करें। ताज़ा नज़र छूटा हुआ कदम ढूँढ लेती है।</item>
+    </string-array>
+</resources>

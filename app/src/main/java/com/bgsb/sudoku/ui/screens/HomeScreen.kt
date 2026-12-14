@@ -1,5 +1,8 @@
 package com.bgsb.sudoku.ui.screens
 
+import com.bgsb.sudoku.ui.text
+import androidx.compose.ui.res.stringResource
+import com.bgsb.sudoku.R
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
@@ -59,16 +62,16 @@ fun HomeScreen(model: AppModel) {
         verticalArrangement = Arrangement.spacedBy(18.dp),
     ) {
         Txt(".bgsb", Type.body.copy(fontWeight = FontWeight.Bold, fontSize = 18.sp), c.lcd)
-        Txt("SUDOKU.", Type.display.copy(fontSize = 84.sp, lineHeight = 78.sp), c.fg)
+        Txt(stringResource(R.string.title).uppercase(), Type.display.copy(fontSize = 84.sp, lineHeight = 78.sp), c.fg)
 
         val saved = model.game?.takeIf { !it.complete }
         if (saved != null) {
-            Frame(head = "saved game", headAccent = saved.difficulty.label) {
+            Frame(head = stringResource(R.string.saved_game), headAccent = saved.difficulty.text()) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Lcd { SevenSeg(clock(saved.elapsed), 30.dp) }
                     Spacer(Modifier.width(14.dp))
                     Column(Modifier.weight(1f)) {
-                        Txt("PROGRESS", Type.kicker, c.fgDim)
+                        Txt(stringResource(R.string.progress).uppercase(), Type.kicker, c.fgDim)
                         Spacer(Modifier.height(6.dp))
                         val filled = (0 until 81).count { saved.values[it] != 0 && !saved.given(it) }
                         val open = saved.givens.count { it == 0 }
@@ -76,25 +79,25 @@ fun HomeScreen(model: AppModel) {
                     }
                 }
                 Spacer(Modifier.height(14.dp))
-                TextKey("continue", { model.resume() }, Modifier.fillMaxWidth(), style = KeyStyle.ACCENT, height = 52.dp)
+                TextKey(stringResource(R.string.continue_game), { model.resume() }, Modifier.fillMaxWidth(), style = KeyStyle.ACCENT, height = 52.dp)
             }
         }
 
-        SectionTitle("01", "quick play")
+        SectionTitle("01", stringResource(R.string.quick_play))
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Difficulty.entries.forEach { d -> DifficultyKey(model, d) }
         }
 
-        SectionTitle("02", "more")
+        SectionTitle("02", stringResource(R.string.more))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            TextKey("learn", { model.go(Screen.LEARN) }, Modifier.weight(1f), style = KeyStyle.KEY)
+            TextKey(stringResource(R.string.learn), { model.go(Screen.LEARN) }, Modifier.weight(1f), style = KeyStyle.KEY)
             val fresh = model.newAchievements
-            TextKey(if (fresh > 0) "extras ($fresh)" else "extras", { model.go(Screen.EXTRAS) }, Modifier.weight(1f), style = KeyStyle.KEY, led = if (fresh > 0) true else null)
-            TextKey("settings", { model.go(Screen.SETTINGS) }, Modifier.weight(1f), style = KeyStyle.KEY)
+            TextKey(if (fresh > 0) stringResource(R.string.extras_count, fresh) else stringResource(R.string.extras), { model.go(Screen.EXTRAS) }, Modifier.weight(1f), style = KeyStyle.KEY, led = if (fresh > 0) true else null)
+            TextKey(stringResource(R.string.settings), { model.go(Screen.SETTINGS) }, Modifier.weight(1f), style = KeyStyle.KEY)
         }
 
         Spacer(Modifier.height(8.dp))
-        Txt("// bring good sh*t back", Type.small, c.lcd)
+        Txt("// " + stringResource(R.string.tagline), Type.small, c.lcd)
     }
     model.pending?.let { d -> ResumePrompt(model, d) }
     }
@@ -112,17 +115,17 @@ private fun ResumePrompt(model: AppModel, d: Difficulty) {
             .padding(20.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Frame(Modifier.fillMaxWidth().clickable(remember { MutableInteractionSource() }, null) {}, head = "saved game", headAccent = saved.difficulty.label) {
-            Txt("CONTINUE?", Type.heading, c.fg)
+        Frame(Modifier.fillMaxWidth().clickable(remember { MutableInteractionSource() }, null) {}, head = stringResource(R.string.saved_game), headAccent = saved.difficulty.text()) {
+            Txt(stringResource(R.string.resume_title).uppercase(), Type.heading, c.fg)
             Spacer(Modifier.height(8.dp))
-            Txt("you have ${if (saved.difficulty == Difficulty.EASY) "an" else "a"} ${saved.difficulty.label} game in progress at ${clock(saved.elapsed)}. a new game replaces it.", Type.body, c.fgDim)
+            Txt(stringResource(R.string.resume_body, saved.difficulty.text(), clock(saved.elapsed)), Type.body, c.fgDim)
             Spacer(Modifier.height(16.dp))
-            TextKey("continue ${saved.difficulty.label}", {
+            TextKey(stringResource(R.string.resume_continue, saved.difficulty.text()), {
                 model.pending = null
                 model.resume()
             }, Modifier.fillMaxWidth(), style = KeyStyle.ACCENT, height = 52.dp)
             Spacer(Modifier.height(10.dp))
-            TextKey("new ${d.label} game", {
+            TextKey(stringResource(R.string.resume_new, d.text()), {
                 model.pending = null
                 model.newGame(d)
             }, Modifier.fillMaxWidth(), height = 52.dp)
@@ -148,14 +151,14 @@ private fun DifficultyKey(model: AppModel, d: Difficulty) {
                 repeat(4) { Led(it <= d.ordinal, color = if (it <= d.ordinal) c.accentDeep else ink) }
             }
             Spacer(Modifier.width(14.dp))
-            Txt(d.label.uppercase(), Type.key.copy(fontSize = 16.sp), ink)
+            Txt(d.text().uppercase(), Type.key.copy(fontSize = 16.sp), ink)
             Spacer(Modifier.weight(1f))
             Box(Modifier.alpha(if (busy == d) blink else 1f)) {
                 Txt(
                     when {
-                        busy == d -> "building..."
-                        best > 0 -> "best ${clock(best)}"
-                        else -> "${model.stats.solved[d.ordinal]} solved"
+                        busy == d -> stringResource(R.string.building)
+                        best > 0 -> stringResource(R.string.best_time, clock(best))
+                        else -> stringResource(R.string.solved_count, model.stats.solved[d.ordinal])
                     },
                     Type.small,
                     ink.copy(alpha = 0.65f),

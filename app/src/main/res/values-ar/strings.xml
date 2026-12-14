@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سودوكو</string>
+    <string name="title">سودوكو.</string>
+
+    <string name="diff_easy">سهل</string>
+    <string name="diff_medium">متوسط</string>
+    <string name="diff_hard">صعب</string>
+    <string name="diff_specialist">خبير</string>
+
+    <string name="quick_play">لعب سريع</string>
+    <string name="more">المزيد</string>
+    <string name="learn">تعلّم</string>
+    <string name="extras">إضافات</string>
+    <string name="extras_count">إضافات (%d)</string>
+    <string name="settings">الإعدادات</string>
+    <string name="saved_game">لعبة محفوظة</string>
+    <string name="progress">التقدم</string>
+    <string name="continue_game">متابعة</string>
+    <string name="building">جارٍ الإنشاء…</string>
+    <string name="best_time">الأفضل %s</string>
+    <string name="best_none">الأفضل --:--</string>
+    <string name="solved_count">%d محلولة</string>
+    <string name="resume_title">متابعة؟</string>
+    <string name="resume_body">لعبتك المحفوظة (%1$s) عند %2$s. اللعبة الجديدة ستحلّ محلها.</string>
+    <string name="resume_continue">متابعة %s</string>
+    <string name="resume_new">لعبة جديدة: %s</string>
+
+    <string name="undo">تراجع</string>
+    <string name="erase">مسح</string>
+    <string name="notes">ملاحظات</string>
+    <string name="hint">تلميح</string>
+    <string name="mistakes_hints">أخطاء %1$d · تلميحات %2$d</string>
+    <string name="notes_on">الملاحظات مفعّلة. الأرقام تُكتب كعلامات صغيرة.</string>
+    <string name="hint_wrong">هذا الرقم %d خطأ. اضغط تلميح مرة أخرى لتصحيحه.</string>
+    <string name="hint_naked">الخيار الوحيد: فقط %d يناسب هنا. كل الأرقام الأخرى موجودة في صفه أو عموده أو مربعه. اضغط تلميح مرة أخرى لوضعه.</string>
+    <string name="hint_hidden_row">المفرد المخفي: للرقم %d مكان واحد فقط متبقٍ في هذا الصف. اضغط تلميح مرة أخرى لوضعه.</string>
+    <string name="hint_hidden_col">المفرد المخفي: للرقم %d مكان واحد فقط متبقٍ في هذا العمود. اضغط تلميح مرة أخرى لوضعه.</string>
+    <string name="hint_hidden_box">المفرد المخفي: للرقم %d مكان واحد فقط متبقٍ في هذا المربع. اضغط تلميح مرة أخرى لوضعه.</string>
+    <string name="hint_reveal">لا توجد خطوة بسيطة هنا. هذه الخانة هي %d. اضغط تلميح مرة أخرى لوضعه.</string>
+    <string name="result">النتيجة</string>
+    <string name="solved">تم الحل.</string>
+    <string name="new_best">رقم قياسي جديد</string>
+    <string name="unlocked">تم الفتح</string>
+    <string name="home">الرئيسية</string>
+    <string name="next">التالي</string>
+
+    <string name="kicker_options">خيارات</string>
+    <string name="kicker_bonus">مكافآت</string>
+    <string name="kicker_extras">إضافات</string>
+    <string name="kicker_tutorial">درس تعليمي</string>
+    <string name="look">المظهر</string>
+    <string name="theme">السمة</string>
+    <string name="theme_auto">تلقائي</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="palette">لوحة الألوان</string>
+    <string name="note_color">لون الملاحظات</string>
+    <string name="locked_colors">الألوان المقفلة تأتي من الإنجازات في الإضافات.</string>
+    <string name="sound">الصوت</string>
+    <string name="vibration">الاهتزاز</string>
+    <string name="sound_pack">حزمة الأصوات</string>
+    <string name="locked_item">%s · مقفل</string>
+    <string name="unlock_with">للفتح: %s</string>
+    <string name="game">اللعبة</string>
+    <string name="show_timer">إظهار المؤقت</string>
+    <string name="show_mistakes">إظهار الأخطاء</string>
+    <string name="highlight_same">تمييز الأرقام المتشابهة</string>
+    <string name="highlight_peers">تمييز الصف والعمود والمربع</string>
+    <string name="clear_notes">مسح الملاحظات بعد وضع رقم</string>
+    <string name="language">اللغة</string>
+    <string name="language_system">لغة النظام</string>
+
+    <string name="kind_palette">لوحة ألوان</string>
+    <string name="kind_notes">لون الملاحظات</string>
+    <string name="kind_sound">حزمة أصوات</string>
+
+    <string name="palette_mustard">خردلي</string>
+    <string name="palette_flip">برتقالي flip</string>
+    <string name="palette_cobalt">كوبالت</string>
+    <string name="palette_signal">أحمر إشارة</string>
+    <string name="palette_lcd">أخضر lcd</string>
+    <string name="palette_lime">ليموني</string>
+    <string name="palette_lavender">لافندر</string>
+    <string name="palette_ice">جليدي</string>
+
+    <string name="note_dim">خافت</string>
+    <string name="note_accent">لون مميز</string>
+    <string name="note_blue">أزرق</string>
+    <string name="note_green">أخضر</string>
+    <string name="note_red">أحمر</string>
+    <string name="note_acid">فسفوري</string>
+
+    <string name="sound_click">نقرة</string>
+    <string name="sound_pads">طبول</string>
+    <string name="sound_chip">رقاقة</string>
+    <string name="sound_typewriter">آلة كاتبة</string>
+    <string name="sound_glass">زجاج</string>
+
+    <string name="menu">القائمة</string>
+    <string name="achievements">الإنجازات</string>
+    <string name="achievements_count">%1$d من %2$d مفتوحة</string>
+    <string name="author_menu">رسالة من المؤلف</string>
+    <string name="your_stats">إحصاءاتك</string>
+    <string name="record">السجل</string>
+    <string name="new_tag">جديد</string>
+
+    <string name="ach_first">الخطوة الأولى</string>
+    <string name="ach_first_about">حلّ لغز سودوكو واحدًا.</string>
+    <string name="ach_warmup">إحماء</string>
+    <string name="ach_warmup_about">حلّ 5 ألغاز على سهل أو أعلى.</string>
+    <string name="ach_regular">منتظم</string>
+    <string name="ach_regular_about">حلّ 10 ألغاز على متوسط أو أعلى.</string>
+    <string name="ach_hardboiled">صلب</string>
+    <string name="ach_hardboiled_about">حلّ 5 ألغاز على صعب أو أعلى.</string>
+    <string name="ach_specialist">خبير</string>
+    <string name="ach_specialist_about">حلّ لغزًا واحدًا على خبير.</string>
+    <string name="ach_veteran">محترف</string>
+    <string name="ach_veteran_about">حلّ 10 ألغاز على خبير.</string>
+    <string name="ach_flawless">بلا أخطاء</string>
+    <string name="ach_flawless_about">حلّ لغزًا بـ 0 أخطاء.</string>
+    <string name="ach_nohelp">بلا مساعدة</string>
+    <string name="ach_nohelp_about">حلّ متوسط أو أعلى بـ 0 تلميحات.</string>
+    <string name="ach_pure">نقي</string>
+    <string name="ach_pure_about">حلّ خبير بـ 0 أخطاء و0 تلميحات.</string>
+    <string name="ach_speedrun">سباق السرعة</string>
+    <string name="ach_speedrun_about">حلّ سهل في أقل من 5 دقائق.</string>
+    <string name="ach_fasthands">أيدٍ سريعة</string>
+    <string name="ach_fasthands_about">حلّ صعب في أقل من 15 دقيقة.</string>
+    <string name="ach_notetaker">مدوّن الملاحظات</string>
+    <string name="ach_notetaker_about">استخدم الملاحظات في 10 ألغاز محلولة.</string>
+    <string name="ach_student">طالب</string>
+    <string name="ach_student_about">أنهِ الدرس التعليمي.</string>
+    <string name="ach_habit">عادة</string>
+    <string name="ach_habit_about">حلّ ألغازًا في 7 أيام مختلفة.</string>
+    <string name="ach_marathon">ماراثون</string>
+    <string name="ach_marathon_about">حلّ 50 لغزًا.</string>
+    <string name="ach_century">مئوية</string>
+    <string name="ach_century_about">حلّ 100 لغز.</string>
+
+    <string name="message">رسالة</string>
+    <string name="from_the_author">من المؤلف</string>
+    <string name="the_author">المؤلف</string>
+    <string name="author_title">لماذا سودوكو آخر؟</string>
+    <string name="author_message">هناك ألف تطبيق سودوكو. معظمها يعرض إعلانًا بعد كل لغز، أو يقفل المستويات الصعبة خلف اشتراك، أو يطلب بريدك الإلكتروني قبل أن تلعب.\n\nأردت فقط أن ألعب سودوكو.\n\nلذلك هذا التطبيق مجاني. كله. بلا إعلانات، بلا حساب، بلا تتبع، بلا مؤقتات تعاقبك. الإضافات التي تفتحها هنا تكسبها باللعب، لا بالدفع.\n\nهذا أول إصدار من .bgsb. الفكرة بسيطة: نأخذ برنامجًا يعرفه الجميع ونصنع منه نسخة لا تزعجك.\n\nشكرًا لأنك تلعب.</string>
+    <string name="author_sign">المؤلف</string>
+
+    <string name="learn_intro">كيف تلعب، وكيف تتحسن. بلا ضغط.</string>
+    <string name="finished_tutorial">أنهيت الدرس التعليمي</string>
+    <string name="done">تم</string>
+    <string name="tutorial_finished">انتهى الدرس التعليمي</string>
+
+    <string name="lesson_rules">القواعد</string>
+    <string-array name="lesson_rules_text">
+        <item>املأ الشبكة بحيث يحتوي كل صف وكل عمود وكل مربع 3x3 على الأرقام من 1 إلى 9.</item>
+        <item>يظهر الرقم مرة واحدة فقط في صفه، ومرة واحدة في عموده، ومرة واحدة في مربعه.</item>
+        <item>لكل لغز في هذا التطبيق حل واحد فقط. لا تحتاج أبدًا إلى التخمين.</item>
+    </string-array>
+    <string name="lesson_controls">التحكم</string>
+    <string-array name="lesson_controls_text">
+        <item>المس خانة، ثم المس رقمًا. الرقم الصغير تحت كل رقم يبيّن كم تبقى منه.</item>
+        <item>ملاحظات تنتقل إلى علامات القلم: أرقام مرشحة صغيرة يمكنك إبقاؤها في الخانة.</item>
+        <item>مسح يفرغ الخانة. تراجع يعود خطوة إلى الخلف. لا شيء محدود.</item>
+        <item>تلميح يشرح الخطوة المنطقية التالية ويبيّن أين تنظر. اضغطه مرة أخرى لوضع الرقم.</item>
+    </string-array>
+    <string name="lesson_naked">الخيار الوحيد</string>
+    <string-array name="lesson_naked_text">
+        <item>انظر إلى خانة فارغة واكتب الأرقام الموجودة أصلًا في صفها وعمودها ومربعها.</item>
+        <item>هنا يحتوي الصف على 1 و2 و3، والعمود على 4 و5 و6، والمربع على 7 و8. يتبقى 9 فقط، إذن الخانة هي 9.</item>
+    </string-array>
+    <string name="lesson_hidden">المفرد المخفي</string>
+    <string-array name="lesson_hidden_text">
+        <item>اختر رقمًا واحدًا ومربعًا واحدًا، ثم اسأل: أين يمكن أن يذهب هذا الرقم؟</item>
+        <item>الأرقام 5 في الصفين 2 و3 وفي العمودين 2 و3 تسدّ كل الخانات الأخرى في المربع العلوي الأيسر. يجب أن يذهب 5 إلى الزاوية.</item>
+        <item>هذه أكثر تقنية مفيدة في اللعبة. افحص كل رقم من 1 إلى 9 في جميع المربعات.</item>
+    </string-array>
+    <string name="lesson_pair">الزوج الظاهر</string>
+    <string-array name="lesson_pair_text">
+        <item>خانتان في صف واحد لديهما المرشحان نفسهما فقط: 2 و7.</item>
+        <item>إحداهما 2 والأخرى 7، لذلك لا يمكن لأي خانة أخرى في ذلك الصف أن تكون 2 أو 7. اشطبهما.</item>
+        <item>الفكرة نفسها تنجح مع ثلاث خانات وثلاثة أرقام (ثلاثية ظاهرة).</item>
+    </string-array>
+    <string name="lesson_pointing">الزوج المشير</string>
+    <string-array name="lesson_pointing_text">
+        <item>في المربع الأيسر، يمكن أن يذهب 4 إلى الصف العلوي فقط.</item>
+        <item>إذن يجب أن يكون 4 الخاص بذلك الصف داخل هذا المربع. احذف 4 من بقية الصف.</item>
+        <item>وتنجح بالعكس أيضًا: إذا كان صفٌ يسمح برقم داخل مربع واحد فقط، فاحذفه من بقية ذلك المربع.</item>
+    </string-array>
+    <string name="lesson_xwing">إكس-وينغ</string>
+    <string-array name="lesson_xwing_text">
+        <item>ابحث عن رقم له خانتان ممكنتان بالضبط في صف، وفي العمودين نفسيهما في صف آخر.</item>
+        <item>هذه الخانات الأربع تشكّل مستطيلًا. يأخذ الرقم زاويتين متقابلتين، لذا يمكنك حذفه من بقية العمودين.</item>
+        <item>تحتاج إلى هذا في ألغاز مستوى خبير. استخدم الملاحظات لتراه.</item>
+    </string-array>
+    <string name="lesson_tips">نصائح</string>
+    <string-array name="lesson_tips_text">
+        <item>ابدأ بالأرقام التي تظهر أكثر. تبقى لها أماكن أقل.</item>
+        <item>ابحث عن المفرد المخفي قبل كتابة الملاحظات. الملاحظات على لوحة فارغة تبطئك.</item>
+        <item>عندما تكتب ملاحظات، اكتبها كلها للخانة. الملاحظات الناقصة تسبب الأخطاء.</item>
+        <item>عالق؟ ابحث عن مربع أو صف أو عمود فيه خانتان أو ثلاث فارغة فقط.</item>
+        <item>لا تخمّن أبدًا. إذا بدا خياران صحيحين، فهناك خطوة لم ترها بعد.</item>
+        <item>خذ استراحة. النظرة الجديدة تجد الخطوة التي فاتتك.</item>
+    </string-array>
+</resources>

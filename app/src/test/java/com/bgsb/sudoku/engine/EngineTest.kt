@@ -54,7 +54,7 @@ class EngineTest {
             val ms = System.currentTimeMillis() - start
             val clues = p.givens.count { it != 0 }
             val level = Logic(p.givens).grade()
-            println("${d.label}: clues=$clues level=$level ${ms}ms")
+            println("${d.name}: clues=$clues level=$level ${ms}ms")
             assertEquals(1, Sudoku.countSolutions(p.givens))
             assertArrayEquals(p.solution, Sudoku.solve(p.givens))
             for (i in 0 until 81) if (p.givens[i] != 0) assertEquals(p.solution[i], p.givens[i])
@@ -69,7 +69,7 @@ class EngineTest {
             val levels = (1..15).map { Logic(Generator.generate(d, random).givens).grade() }
             val avg = (System.currentTimeMillis() - start) / 15
             val hits = levels.count { it in d.levels }
-            println("${d.label}: avg ${avg}ms, on target $hits/15, levels=$levels")
+            println("${d.name}: avg ${avg}ms, on target $hits/15, levels=$levels")
             assertTrue(avg < 1500)
         }
     }

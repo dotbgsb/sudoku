@@ -2,11 +2,11 @@ package com.bgsb.sudoku.engine
 
 import kotlin.random.Random
 
-enum class Difficulty(val label: String, val clues: IntRange, val levels: IntRange) {
-    EASY("easy", 36..40, 1..2),
-    MEDIUM("medium", 30..34, 2..2),
-    HARD("hard", 26..30, 3..3),
-    SPECIALIST("specialist", 22..27, 4..5),
+enum class Difficulty(val clues: IntRange, val levels: IntRange) {
+    EASY(36..40, 1..2),
+    MEDIUM(30..34, 2..2),
+    HARD(26..30, 3..3),
+    SPECIALIST(22..27, 4..5),
 }
 
 data class Puzzle(val difficulty: Difficulty, val givens: IntArray, val solution: IntArray)

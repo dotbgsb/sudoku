@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">সুডোকু</string>
+    <string name="title">সুডোকু.</string>
+
+    <string name="diff_easy">সহজ</string>
+    <string name="diff_medium">মাঝারি</string>
+    <string name="diff_hard">কঠিন</string>
+    <string name="diff_specialist">বিশেষজ্ঞ</string>
+
+    <string name="quick_play">দ্রুত খেলা</string>
+    <string name="more">আরও</string>
+    <string name="learn">শিখুন</string>
+    <string name="extras">অতিরিক্ত</string>
+    <string name="extras_count">অতিরিক্ত (%d)</string>
+    <string name="settings">সেটিংস</string>
+    <string name="saved_game">সংরক্ষিত খেলা</string>
+    <string name="progress">অগ্রগতি</string>
+    <string name="continue_game">চালিয়ে যান</string>
+    <string name="building">তৈরি হচ্ছে…</string>
+    <string name="best_time">সেরা %s</string>
+    <string name="best_none">সেরা --:--</string>
+    <string name="solved_count">%d সমাধান</string>
+    <string name="resume_title">চালিয়ে যাবেন?</string>
+    <string name="resume_body">আপনার সংরক্ষিত খেলা (%1$s) %2$s-এ আছে। নতুন খেলা এটিকে প্রতিস্থাপন করবে।</string>
+    <string name="resume_continue">%s চালিয়ে যান</string>
+    <string name="resume_new">নতুন খেলা: %s</string>
+
+    <string name="undo">পূর্বাবস্থা</string>
+    <string name="erase">মুছুন</string>
+    <string name="notes">নোট</string>
+    <string name="hint">সংকেত</string>
+    <string name="mistakes_hints">ভুল %1$d · সংকেত %2$d</string>
+    <string name="notes_on">নোট চালু। সংখ্যা ছোট চিহ্ন হিসেবে বসে।</string>
+    <string name="hint_wrong">এই %d ভুল। ঠিক করতে আবার সংকেত চাপুন।</string>
+    <string name="hint_naked">একক বিকল্প: এখানে শুধু %d বসে। বাকি সব সংখ্যা এর সারি, কলাম বা বাক্সে আগেই আছে। বসাতে আবার সংকেত চাপুন।</string>
+    <string name="hint_hidden_row">লুকানো একক: এই সারিতে %d-এর জন্য মাত্র একটি জায়গা বাকি। বসাতে আবার সংকেত চাপুন।</string>
+    <string name="hint_hidden_col">লুকানো একক: এই কলামে %d-এর জন্য মাত্র একটি জায়গা বাকি। বসাতে আবার সংকেত চাপুন।</string>
+    <string name="hint_hidden_box">লুকানো একক: এই বাক্সে %d-এর জন্য মাত্র একটি জায়গা বাকি। বসাতে আবার সংকেত চাপুন।</string>
+    <string name="hint_reveal">এখানে কোনো সহজ ধাপ নেই। এই ঘরটি %d। বসাতে আবার সংকেত চাপুন।</string>
+    <string name="result">ফলাফল</string>
+    <string name="solved">সমাধান হয়েছে.</string>
+    <string name="new_best">নতুন রেকর্ড</string>
+    <string name="unlocked">আনলক হয়েছে</string>
+    <string name="home">হোম</string>
+    <string name="next">পরেরটি</string>
+
+    <string name="kicker_options">বিকল্প</string>
+    <string name="kicker_bonus">বোনাস</string>
+    <string name="kicker_extras">অতিরিক্ত</string>
+    <string name="kicker_tutorial">টিউটোরিয়াল</string>
+    <string name="look">চেহারা</string>
+    <string name="theme">থিম</string>
+    <string name="theme_auto">অটো</string>
+    <string name="theme_dark">গাঢ়</string>
+    <string name="theme_light">হালকা</string>
+    <string name="palette">রঙের সেট</string>
+    <string name="note_color">নোটের রং</string>
+    <string name="locked_colors">লক করা রং অতিরিক্ত বিভাগের অর্জন থেকে পাওয়া যায়।</string>
+    <string name="sound">শব্দ</string>
+    <string name="vibration">কম্পন</string>
+    <string name="sound_pack">সাউন্ড প্যাক</string>
+    <string name="locked_item">%s · লক</string>
+    <string name="unlock_with">আনলক করতে: %s</string>
+    <string name="game">খেলা</string>
+    <string name="show_timer">টাইমার দেখান</string>
+    <string name="show_mistakes">ভুল দেখান</string>
+    <string name="highlight_same">একই সংখ্যা হাইলাইট করুন</string>
+    <string name="highlight_peers">সারি, কলাম ও বাক্স হাইলাইট করুন</string>
+    <string name="clear_notes">সংখ্যা বসানোর পর নোট মুছুন</string>
+    <string name="language">ভাষা</string>
+    <string name="language_system">সিস্টেমের ভাষা</string>
+
+    <string name="kind_palette">রঙের সেট</string>
+    <string name="kind_notes">নোটের রং</string>
+    <string name="kind_sound">সাউন্ড প্যাক</string>
+
+    <string name="palette_mustard">সরিষা</string>
+    <string name="palette_flip">ফ্লিপ কমলা</string>
+    <string name="palette_cobalt">কোবাল্ট</string>
+    <string name="palette_signal">সিগন্যাল লাল</string>
+    <string name="palette_lcd">এলসিডি সবুজ</string>
+    <string name="palette_lime">লেবু</string>
+    <string name="palette_lavender">ল্যাভেন্ডার</string>
+    <string name="palette_ice">বরফ</string>
+
+    <string name="note_dim">ম্লান</string>
+    <string name="note_accent">প্রধান রং</string>
+    <string name="note_blue">নীল</string>
+    <string name="note_green">সবুজ</string>
+    <string name="note_red">লাল</string>
+    <string name="note_acid">অ্যাসিড</string>
+
+    <string name="sound_click">ক্লিক</string>
+    <string name="sound_pads">প্যাড</string>
+    <string name="sound_chip">চিপ</string>
+    <string name="sound_typewriter">টাইপরাইটার</string>
+    <string name="sound_glass">কাচ</string>
+
+    <string name="menu">মেনু</string>
+    <string name="achievements">অর্জন</string>
+    <string name="achievements_count">%2$d-এর মধ্যে %1$d আনলক</string>
+    <string name="author_menu">লেখকের বার্তা</string>
+    <string name="your_stats">আপনার পরিসংখ্যান</string>
+    <string name="record">রেকর্ড</string>
+    <string name="new_tag">নতুন</string>
+
+    <string name="ach_first">প্রথম পদক্ষেপ</string>
+    <string name="ach_first_about">1টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_warmup">ওয়ার্ম-আপ</string>
+    <string name="ach_warmup_about">সহজ বা তার বেশিতে 5টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_regular">নিয়মিত</string>
+    <string name="ach_regular_about">মাঝারি বা তার বেশিতে 10টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_hardboiled">শক্ত খেলোয়াড়</string>
+    <string name="ach_hardboiled_about">কঠিন বা তার বেশিতে 5টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_specialist">বিশেষজ্ঞ</string>
+    <string name="ach_specialist_about">বিশেষজ্ঞ স্তরে 1টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_veteran">অভিজ্ঞ</string>
+    <string name="ach_veteran_about">বিশেষজ্ঞ স্তরে 10টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_flawless">নিখুঁত</string>
+    <string name="ach_flawless_about">0 ভুলে একটি সুডোকু সমাধান করুন।</string>
+    <string name="ach_nohelp">সাহায্য ছাড়া</string>
+    <string name="ach_nohelp_about">0 সংকেতে মাঝারি বা তার বেশি সমাধান করুন।</string>
+    <string name="ach_pure">বিশুদ্ধ</string>
+    <string name="ach_pure_about">0 ভুল ও 0 সংকেতে বিশেষজ্ঞ সমাধান করুন।</string>
+    <string name="ach_speedrun">স্পিডরান</string>
+    <string name="ach_speedrun_about">সহজ স্তর 5 মিনিটের কম সময়ে সমাধান করুন।</string>
+    <string name="ach_fasthands">দ্রুত হাত</string>
+    <string name="ach_fasthands_about">কঠিন স্তর 15 মিনিটের কম সময়ে সমাধান করুন।</string>
+    <string name="ach_notetaker">নোট লেখক</string>
+    <string name="ach_notetaker_about">10টি সমাধান করা সুডোকুতে নোট ব্যবহার করুন।</string>
+    <string name="ach_student">ছাত্র</string>
+    <string name="ach_student_about">টিউটোরিয়াল শেষ করুন।</string>
+    <string name="ach_habit">অভ্যাস</string>
+    <string name="ach_habit_about">7টি আলাদা দিনে সুডোকু সমাধান করুন।</string>
+    <string name="ach_marathon">ম্যারাথন</string>
+    <string name="ach_marathon_about">50টি সুডোকু সমাধান করুন।</string>
+    <string name="ach_century">সেঞ্চুরি</string>
+    <string name="ach_century_about">100টি সুডোকু সমাধান করুন।</string>
+
+    <string name="message">বার্তা</string>
+    <string name="from_the_author">লেখকের কাছ থেকে</string>
+    <string name="the_author">লেখক</string>
+    <string name="author_title">আরেকটা সুডোকু কেন?</string>
+    <string name="author_message">হাজারো সুডোকু অ্যাপ আছে। বেশিরভাগই প্রতিটি ধাঁধার পরে বিজ্ঞাপন দেখায়, কঠিন স্তরগুলো সাবস্ক্রিপশনের পেছনে আটকে রাখে, বা খেলার আগে আপনার ইমেল চায়।\n\nআমি শুধু সুডোকু খেলতে চেয়েছিলাম।\n\nতাই এটা বিনামূল্যে। পুরোটাই। কোনো বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই, শাস্তি দেওয়া টাইমার নেই। এখানের অতিরিক্ত জিনিস খেলে পাওয়া যায়, টাকা দিয়ে নয়।\n\nএটি .bgsb-এর প্রথম প্রকাশ। ভাবনাটা সহজ: সবাই চেনে এমন সফটওয়্যার নিয়ে এমন একটা সংস্করণ বানানো যা আপনাকে বিরক্ত করে না।\n\nখেলার জন্য ধন্যবাদ।</string>
+    <string name="author_sign">লেখক</string>
+
+    <string name="learn_intro">কীভাবে খেলবেন, আর কীভাবে আরও ভালো হবেন। কোনো চাপ নেই।</string>
+    <string name="finished_tutorial">আমি টিউটোরিয়াল শেষ করেছি</string>
+    <string name="done">সম্পন্ন</string>
+    <string name="tutorial_finished">টিউটোরিয়াল শেষ</string>
+
+    <string name="lesson_rules">নিয়ম</string>
+    <string-array name="lesson_rules_text">
+        <item>গ্রিডটি এমনভাবে পূরণ করুন যাতে প্রতিটি সারি, প্রতিটি কলাম এবং প্রতিটি 3x3 বাক্সে 1 থেকে 9 পর্যন্ত সংখ্যা থাকে।</item>
+        <item>একটি সংখ্যা তার সারিতে একবার, কলামে একবার এবং বাক্সে একবারই আসতে পারে।</item>
+        <item>এই অ্যাপের প্রতিটি ধাঁধার ঠিক একটি সমাধান আছে। আপনাকে কখনো আন্দাজ করতে হবে না।</item>
+    </string-array>
+    <string name="lesson_controls">নিয়ন্ত্রণ</string>
+    <string-array name="lesson_controls_text">
+        <item>একটি ঘরে ট্যাপ করুন, তারপর একটি সংখ্যায়। প্রতিটি সংখ্যার নিচের ছোট অঙ্ক দেখায় কতগুলো বাকি।</item>
+        <item>নোট পেন্সিল চিহ্নে বদলায়: ছোট সম্ভাব্য সংখ্যা যা আপনি ঘরে রাখতে পারেন।</item>
+        <item>মুছুন একটি ঘর খালি করে। পূর্বাবস্থা এক ধাপ পিছনে যায়। কিছুই সীমিত নয়।</item>
+        <item>সংকেত পরের যৌক্তিক ধাপ ব্যাখ্যা করে এবং কোথায় দেখতে হবে দেখায়। সংখ্যা বসাতে আবার চাপুন।</item>
+    </string-array>
+    <string name="lesson_naked">একক বিকল্প</string>
+    <string-array name="lesson_naked_text">
+        <item>একটি খালি ঘর দেখুন এবং তার সারি, কলাম ও বাক্সে আগে থেকে থাকা সংখ্যাগুলো লিখুন।</item>
+        <item>এখানে সারিতে 1, 2 ও 3, কলামে 4, 5 ও 6, এবং বাক্সে 7 ও 8 আছে। শুধু 9 বাকি, তাই ঘরটি 9।</item>
+    </string-array>
+    <string name="lesson_hidden">লুকানো একক</string>
+    <string-array name="lesson_hidden_text">
+        <item>একটি সংখ্যা ও একটি বাক্স বেছে নিন, তারপর জিজ্ঞেস করুন: এই সংখ্যা কোথায় যেতে পারে?</item>
+        <item>সারি 2 ও 3 এবং কলাম 2 ও 3-এর 5 উপরের বাম বাক্সের বাকি সব ঘর আটকে দেয়। 5-কে কোণেই যেতে হবে।</item>
+        <item>এটি খেলার সবচেয়ে কাজের কৌশল। সব বাক্সে 1 থেকে 9 প্রতিটি সংখ্যা খুঁজে দেখুন।</item>
+    </string-array>
+    <string name="lesson_pair">খোলা জোড়া</string>
+    <string-array name="lesson_pair_text">
+        <item>একটি সারির দুটি ঘরে শুধু একই দুটি সম্ভাব্য সংখ্যা আছে: 2 ও 7।</item>
+        <item>একটি 2 আর অন্যটি 7, তাই সেই সারির অন্য কোনো ঘর 2 বা 7 হতে পারে না। সেগুলো কেটে দিন।</item>
+        <item>একই ধারণা তিনটি ঘর ও তিনটি সংখ্যাতেও কাজ করে (খোলা ত্রয়ী)।</item>
+    </string-array>
+    <string name="lesson_pointing">নির্দেশক জোড়া</string>
+    <string-array name="lesson_pointing_text">
+        <item>বাম বাক্সে 4 শুধু উপরের সারিতে যেতে পারে।</item>
+        <item>তাই ওই সারির 4 অবশ্যই এই বাক্সের ভেতরে। সারির বাকি অংশ থেকে 4 সরিয়ে দিন।</item>
+        <item>উল্টোভাবেও কাজ করে: যদি কোনো সারি একটি সংখ্যাকে শুধু একটি বাক্সের ভেতরে জায়গা দেয়, তবে সেই বাক্সের বাকি অংশ থেকে সেটি সরিয়ে দিন।</item>
+    </string-array>
+    <string name="lesson_xwing">এক্স-উইং</string>
+    <string-array name="lesson_xwing_text">
+        <item>এমন একটি সংখ্যা খুঁজুন যার এক সারিতে ঠিক দুটি সম্ভাব্য ঘর আছে, এবং অন্য সারিতেও একই দুটি কলামে।</item>
+        <item>এই চারটি ঘর একটি আয়তক্ষেত্র তৈরি করে। সংখ্যাটি দুটি বিপরীত কোণে বসে, তাই দুই কলামের বাকি অংশ থেকে এটি সরাতে পারেন।</item>
+        <item>বিশেষজ্ঞ ধাঁধায় এটি লাগে। এটি দেখতে নোট ব্যবহার করুন।</item>
+    </string-array>
+    <string name="lesson_tips">পরামর্শ</string>
+    <string-array name="lesson_tips_text">
+        <item>যে সংখ্যাগুলো সবচেয়ে বেশি আছে সেগুলো দিয়ে শুরু করুন। ওদের জায়গা সবচেয়ে কম বাকি।</item>
+        <item>নোট লেখার আগে লুকানো একক খুঁজুন। খালি বোর্ডে নোট আপনাকে ধীর করে।</item>
+        <item>নোট লিখলে একটি ঘরের সব বিকল্প লিখুন। অর্ধেক নোট ভুল ঘটায়।</item>
+        <item>আটকে গেছেন? এমন বাক্স, সারি বা কলাম খুঁজুন যেখানে মাত্র দুই বা তিনটি খালি ঘর আছে।</item>
+        <item>কখনো আন্দাজ করবেন না। দুটি বিকল্পই ঠিক মনে হলে, এমন একটি ধাপ আছে যা আপনি এখনো দেখেননি।</item>
+        <item>একটু বিরতি নিন। নতুন চোখে হারানো ধাপটি খুঁজে পাওয়া যায়।</item>
+    </string-array>
+</resources>

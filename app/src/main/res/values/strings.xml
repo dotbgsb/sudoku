@@ -1,7 +1,205 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">sudoku</string>
+    <string name="title">sudoku.</string>
+    <string name="tagline" translatable="false">bring good sh*t back</string>
+
+    <string name="diff_easy">easy</string>
+    <string name="diff_medium">medium</string>
+    <string name="diff_hard">hard</string>
+    <string name="diff_specialist">specialist</string>
+
+    <string name="quick_play">quick play</string>
+    <string name="more">more</string>
+    <string name="learn">learn</string>
+    <string name="extras">extras</string>
+    <string name="extras_count">extras (%d)</string>
+    <string name="settings">settings</string>
+    <string name="saved_game">saved game</string>
+    <string name="progress">progress</string>
+    <string name="continue_game">continue</string>
+    <string name="building">building…</string>
+    <string name="best_time">best %s</string>
+    <string name="best_none">best --:--</string>
+    <string name="solved_count">%d solved</string>
+    <string name="resume_title">continue?</string>
+    <string name="resume_body">Your saved game (%1$s) is at %2$s. A new game replaces it.</string>
+    <string name="resume_continue">continue %s</string>
+    <string name="resume_new">new game: %s</string>
+
+    <string name="undo">undo</string>
+    <string name="erase">erase</string>
+    <string name="notes">notes</string>
+    <string name="hint">hint</string>
+    <string name="mistakes_hints">mistakes %1$d · hints %2$d</string>
+    <string name="notes_on">notes on. numbers go in as small marks.</string>
+    <string name="hint_wrong">This %d is wrong. Press hint again to fix it.</string>
+    <string name="hint_naked">Naked single: only %d fits here. Every other number is already in its row, column or box. Press hint again to place it.</string>
+    <string name="hint_hidden_row">Hidden single: %d has only one place left in this row. Press hint again to place it.</string>
+    <string name="hint_hidden_col">Hidden single: %d has only one place left in this column. Press hint again to place it.</string>
+    <string name="hint_hidden_box">Hidden single: %d has only one place left in this box. Press hint again to place it.</string>
+    <string name="hint_reveal">No simple step here. This cell is %d. Press hint again to place it.</string>
+    <string name="result">result</string>
+    <string name="solved">solved.</string>
+    <string name="new_best">new best</string>
+    <string name="unlocked">unlocked</string>
+    <string name="home">home</string>
+    <string name="next">next</string>
+
+    <string name="kicker_options">options</string>
+    <string name="kicker_bonus">bonus</string>
+    <string name="kicker_extras">extras</string>
+    <string name="kicker_tutorial">tutorial</string>
+    <string name="look">look</string>
+    <string name="theme">theme</string>
+    <string name="theme_auto">auto</string>
+    <string name="theme_dark">dark</string>
+    <string name="theme_light">light</string>
+    <string name="palette">palette</string>
+    <string name="note_color">note color</string>
+    <string name="locked_colors">Locked colors come from achievements in extras.</string>
+    <string name="sound">sound</string>
+    <string name="vibration">vibration</string>
+    <string name="sound_pack">sound pack</string>
+    <string name="locked_item">%s · locked</string>
+    <string name="unlock_with">To unlock: %s</string>
+    <string name="game">game</string>
+    <string name="show_timer">show timer</string>
+    <string name="show_mistakes">show mistakes</string>
+    <string name="highlight_same">highlight same numbers</string>
+    <string name="highlight_peers">highlight row, column and box</string>
+    <string name="clear_notes">clear notes after a number</string>
+    <string name="language">language</string>
+    <string name="language_system">system default</string>
+
+    <string name="kind_palette">palette</string>
+    <string name="kind_notes">note color</string>
+    <string name="kind_sound">sound pack</string>
+
+    <string name="palette_mustard">mustard</string>
+    <string name="palette_flip">flip orange</string>
+    <string name="palette_cobalt">cobalt</string>
+    <string name="palette_signal">signal red</string>
+    <string name="palette_lcd">lcd green</string>
+    <string name="palette_lime">lime</string>
+    <string name="palette_lavender">lavender</string>
+    <string name="palette_ice">ice</string>
+
+    <string name="note_dim">dim</string>
+    <string name="note_accent">accent</string>
+    <string name="note_blue">blue</string>
+    <string name="note_green">green</string>
+    <string name="note_red">red</string>
+    <string name="note_acid">acid</string>
+
+    <string name="sound_click">click</string>
+    <string name="sound_pads">pads</string>
+    <string name="sound_chip">chip</string>
+    <string name="sound_typewriter">typewriter</string>
+    <string name="sound_glass">glass</string>
+
+    <string name="menu">menu</string>
+    <string name="achievements">achievements</string>
+    <string name="achievements_count">%1$d of %2$d unlocked</string>
+    <string name="author_menu">message from the author</string>
+    <string name="your_stats">your stats</string>
+    <string name="record">record</string>
+    <string name="new_tag">new</string>
+
+    <string name="ach_first">first steps</string>
+    <string name="ach_first_about">Solve 1 sudoku.</string>
+    <string name="ach_warmup">warming up</string>
+    <string name="ach_warmup_about">Solve 5 sudokus on easy or higher.</string>
+    <string name="ach_regular">regular</string>
+    <string name="ach_regular_about">Solve 10 sudokus on medium or higher.</string>
+    <string name="ach_hardboiled">hard boiled</string>
+    <string name="ach_hardboiled_about">Solve 5 sudokus on hard or higher.</string>
+    <string name="ach_specialist">specialist</string>
+    <string name="ach_specialist_about">Solve 1 sudoku on specialist.</string>
+    <string name="ach_veteran">veteran</string>
+    <string name="ach_veteran_about">Solve 10 sudokus on specialist.</string>
+    <string name="ach_flawless">flawless</string>
+    <string name="ach_flawless_about">Solve a sudoku with 0 mistakes.</string>
+    <string name="ach_nohelp">no help needed</string>
+    <string name="ach_nohelp_about">Solve medium or higher with 0 hints.</string>
+    <string name="ach_pure">pure</string>
+    <string name="ach_pure_about">Solve specialist with 0 mistakes and 0 hints.</string>
+    <string name="ach_speedrun">speedrun</string>
+    <string name="ach_speedrun_about">Solve easy in less than 5 minutes.</string>
+    <string name="ach_fasthands">fast hands</string>
+    <string name="ach_fasthands_about">Solve hard in less than 15 minutes.</string>
+    <string name="ach_notetaker">note taker</string>
+    <string name="ach_notetaker_about">Use notes in 10 solved sudokus.</string>
+    <string name="ach_student">student</string>
+    <string name="ach_student_about">Finish the tutorial.</string>
+    <string name="ach_habit">habit</string>
+    <string name="ach_habit_about">Solve sudokus on 7 different days.</string>
+    <string name="ach_marathon">marathon</string>
+    <string name="ach_marathon_about">Solve 50 sudokus.</string>
+    <string name="ach_century">century</string>
+    <string name="ach_century_about">Solve 100 sudokus.</string>
+
+    <string name="message">message</string>
+    <string name="from_the_author">from the author</string>
+    <string name="the_author">the author</string>
     <string name="author_title">why another sudoku?</string>
     <string name="author_message">There are a thousand sudoku apps. Most of them show you an ad after every puzzle, lock the hard levels behind a subscription, or ask for your email before you can play.\n\nI just wanted to play sudoku.\n\nSo this one is free. All of it. No ads, no account, no tracking, no timers that punish you. The extras you unlock here are earned by playing, not by paying.\n\nThis is the first release from .bgsb. The idea is simple: take software everyone already knows and make a version that does not bother you.\n\nThanks for playing.</string>
-    <string name="author_sign">// the author</string>
+    <string name="author_sign">the author</string>
+
+    <string name="learn_intro">How to play, and how to get better. No pressure.</string>
+    <string name="finished_tutorial">i finished the tutorial</string>
+    <string name="done">done</string>
+    <string name="tutorial_finished">tutorial finished</string>
+
+    <string name="lesson_rules">the rules</string>
+    <string-array name="lesson_rules_text">
+        <item>Fill the grid so every row, every column and every 3x3 box has the numbers 1 to 9.</item>
+        <item>A number can appear only once in its row, once in its column and once in its box.</item>
+        <item>Every puzzle in this app has exactly one solution. You never need to guess.</item>
+    </string-array>
+    <string name="lesson_controls">the controls</string>
+    <string-array name="lesson_controls_text">
+        <item>Tap a cell, then tap a number. The small digit under each number shows how many are left.</item>
+        <item>NOTES switches to pencil marks: small candidate numbers you can keep in a cell.</item>
+        <item>ERASE clears a cell. UNDO steps back. Nothing is limited.</item>
+        <item>HINT explains the next logical step and shows where to look. Press it again to place the number.</item>
+    </string-array>
+    <string name="lesson_naked">naked single</string>
+    <string-array name="lesson_naked_text">
+        <item>Look at one empty cell and list the numbers that its row, column and box already have.</item>
+        <item>Here the row has 1, 2 and 3, the column has 4, 5 and 6, and the box has 7 and 8. Only 9 is left, so the cell is 9.</item>
+    </string-array>
+    <string name="lesson_hidden">hidden single</string>
+    <string-array name="lesson_hidden_text">
+        <item>Pick one number and one box, then ask: where can this number go?</item>
+        <item>The 5s in rows 2 and 3 and in columns 2 and 3 block every other cell in the top left box. The 5 must go in the corner.</item>
+        <item>This is the most useful technique in the game. Scan each number from 1 to 9 across all boxes.</item>
+    </string-array>
+    <string name="lesson_pair">naked pair</string>
+    <string-array name="lesson_pair_text">
+        <item>Two cells in a row have only the same two candidates: 2 and 7.</item>
+        <item>One of them is 2 and the other is 7, so no other cell in that row can be 2 or 7. Cross them out.</item>
+        <item>The same idea works with three cells and three numbers (a naked triple).</item>
+    </string-array>
+    <string name="lesson_pointing">pointing pair</string>
+    <string-array name="lesson_pointing_text">
+        <item>In the left box, 4 can only go in the top row.</item>
+        <item>So the 4 of that row must be inside this box. Remove 4 from the rest of the row.</item>
+        <item>It also works the other way: if a row allows a number only inside one box, remove it from the rest of that box.</item>
+    </string-array>
+    <string name="lesson_xwing">x-wing</string>
+    <string-array name="lesson_xwing_text">
+        <item>Find a number that has exactly two possible cells in one row, and the same two columns in another row.</item>
+        <item>These four cells make a rectangle. The number goes in two opposite corners, so you can remove it from the rest of both columns.</item>
+        <item>You need this on specialist puzzles. Use notes to see it.</item>
+    </string-array>
+    <string name="lesson_tips">tips</string>
+    <string-array name="lesson_tips_text">
+        <item>Start with the numbers that already appear the most. They have the fewest places left.</item>
+        <item>Look for hidden singles before you write notes. Notes on an empty board slow you down.</item>
+        <item>When you write notes, write all of them for a cell. Half notes cause mistakes.</item>
+        <item>Stuck? Look for a box, row or column with only two or three empty cells.</item>
+        <item>Never guess. If two options both look right, there is a step you have not seen yet.</item>
+        <item>Take a break. A fresh look finds the step you missed.</item>
+    </string-array>
 </resources>

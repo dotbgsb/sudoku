@@ -14,7 +14,9 @@ import com.bgsb.sudoku.engine.Puzzle
 import com.bgsb.sudoku.engine.Sudoku
 import com.bgsb.sudoku.engine.Technique
 
-data class Hint(val cell: Int, val unit: Int?, val message: String, val fix: Int)
+enum class HintKind { WRONG, NAKED, HIDDEN_ROW, HIDDEN_COL, HIDDEN_BOX, REVEAL }
+
+data class Hint(val cell: Int, val unit: Int?, val kind: HintKind, val digit: Int, val fix: Int)
 
 private data class Snap(val values: List<Int>, val notes: List<Int>)
 
@@ -119,24 +121,25 @@ class Game(saved: SavedGame) {
         val wrongCell = (0 until 81).firstOrNull { wrong(it) }
         if (wrongCell != null) {
             selected = wrongCell
-            hint = Hint(wrongCell, null, "this ${values[wrongCell]} is wrong. press hint again to fix it.", solution[wrongCell])
+            hint = Hint(wrongCell, null, HintKind.WRONG, values[wrongCell], solution[wrongCell])
             return Sfx.NOTE
         }
         val grid = IntArray(81) { values[it] }
         val step = Logic.hint(grid)
         if (step != null) {
             selected = step.cell
-            val where = unitName(step.unit)
-            val message = when (step.technique) {
-                Technique.NAKED_SINGLE -> "naked single. only ${step.digit} fits here: every other number is already in its row, column or box."
-                else -> "hidden single. ${step.digit} has only one place left in this $where."
+            val kind = when {
+                step.technique == Technique.NAKED_SINGLE -> HintKind.NAKED
+                step.unit < 9 -> HintKind.HIDDEN_ROW
+                step.unit < 18 -> HintKind.HIDDEN_COL
+                else -> HintKind.HIDDEN_BOX
             }
-            hint = Hint(step.cell, if (step.technique == Technique.HIDDEN_SINGLE) step.unit else null, "$message press hint again to place it.", step.digit)
+            hint = Hint(step.cell, if (step.technique == Technique.HIDDEN_SINGLE) step.unit else null, kind, step.digit, step.digit)
             return Sfx.NOTE
         }
         val target = selected.takeIf { it >= 0 && values[it] == 0 } ?: (0 until 81).first { values[it] == 0 }
         selected = target
-        hint = Hint(target, null, "no simple step here. this cell is ${solution[target]}. press hint again to place it.", solution[target])
+        hint = Hint(target, null, HintKind.REVEAL, solution[target], solution[target])
         return Sfx.NOTE
     }
 
@@ -162,11 +165,5 @@ class Game(saved: SavedGame) {
                 notes = List(81) { 0 },
             )
         )
-
-        fun unitName(u: Int) = when {
-            u < 9 -> "row"
-            u < 18 -> "column"
-            else -> "box"
-        }
     }
 }

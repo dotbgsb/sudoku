@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">sudoku</string>
+    <string name="title">sudoku.</string>
+
+    <string name="diff_easy">mudah</string>
+    <string name="diff_medium">sedang</string>
+    <string name="diff_hard">sulit</string>
+    <string name="diff_specialist">ahli</string>
+
+    <string name="quick_play">main cepat</string>
+    <string name="more">lainnya</string>
+    <string name="learn">belajar</string>
+    <string name="extras">ekstra</string>
+    <string name="extras_count">ekstra (%d)</string>
+    <string name="settings">pengaturan</string>
+    <string name="saved_game">game tersimpan</string>
+    <string name="progress">progres</string>
+    <string name="continue_game">lanjutkan</string>
+    <string name="building">membuat…</string>
+    <string name="best_time">terbaik %s</string>
+    <string name="best_none">terbaik --:--</string>
+    <string name="solved_count">%d selesai</string>
+    <string name="resume_title">lanjutkan?</string>
+    <string name="resume_body">Game tersimpanmu (%1$s) ada di %2$s. Game baru akan menggantinya.</string>
+    <string name="resume_continue">lanjutkan %s</string>
+    <string name="resume_new">game baru: %s</string>
+
+    <string name="undo">urungkan</string>
+    <string name="erase">hapus</string>
+    <string name="notes">catatan</string>
+    <string name="hint">petunjuk</string>
+    <string name="mistakes_hints">salah %1$d · petunjuk %2$d</string>
+    <string name="notes_on">catatan aktif. angka masuk sebagai tanda kecil.</string>
+    <string name="hint_wrong">Angka %d ini salah. Tekan petunjuk lagi untuk memperbaikinya.</string>
+    <string name="hint_naked">Tunggal terbuka: hanya %d yang cocok di sini. Angka lain sudah ada di baris, kolom, atau kotaknya. Tekan petunjuk lagi untuk mengisinya.</string>
+    <string name="hint_hidden_row">Tunggal tersembunyi: %d hanya punya satu tempat tersisa di baris ini. Tekan petunjuk lagi untuk mengisinya.</string>
+    <string name="hint_hidden_col">Tunggal tersembunyi: %d hanya punya satu tempat tersisa di kolom ini. Tekan petunjuk lagi untuk mengisinya.</string>
+    <string name="hint_hidden_box">Tunggal tersembunyi: %d hanya punya satu tempat tersisa di kotak ini. Tekan petunjuk lagi untuk mengisinya.</string>
+    <string name="hint_reveal">Tidak ada langkah sederhana di sini. Sel ini adalah %d. Tekan petunjuk lagi untuk mengisinya.</string>
+    <string name="result">hasil</string>
+    <string name="solved">selesai.</string>
+    <string name="new_best">rekor baru</string>
+    <string name="unlocked">terbuka</string>
+    <string name="home">beranda</string>
+    <string name="next">berikutnya</string>
+
+    <string name="kicker_options">opsi</string>
+    <string name="kicker_bonus">bonus</string>
+    <string name="kicker_extras">ekstra</string>
+    <string name="kicker_tutorial">tutorial</string>
+    <string name="look">tampilan</string>
+    <string name="theme">tema</string>
+    <string name="theme_auto">otomatis</string>
+    <string name="theme_dark">gelap</string>
+    <string name="theme_light">terang</string>
+    <string name="palette">palet</string>
+    <string name="note_color">warna catatan</string>
+    <string name="locked_colors">Warna yang terkunci didapat dari pencapaian di ekstra.</string>
+    <string name="sound">suara</string>
+    <string name="vibration">getar</string>
+    <string name="sound_pack">paket suara</string>
+    <string name="locked_item">%s · terkunci</string>
+    <string name="unlock_with">Cara membuka: %s</string>
+    <string name="game">permainan</string>
+    <string name="show_timer">tampilkan waktu</string>
+    <string name="show_mistakes">tampilkan kesalahan</string>
+    <string name="highlight_same">sorot angka yang sama</string>
+    <string name="highlight_peers">sorot baris, kolom, dan kotak</string>
+    <string name="clear_notes">hapus catatan setelah mengisi angka</string>
+    <string name="language">bahasa</string>
+    <string name="language_system">bawaan sistem</string>
+
+    <string name="kind_palette">palet</string>
+    <string name="kind_notes">warna catatan</string>
+    <string name="kind_sound">paket suara</string>
+
+    <string name="palette_mustard">mustard</string>
+    <string name="palette_flip">oranye flip</string>
+    <string name="palette_cobalt">kobalt</string>
+    <string name="palette_signal">merah sinyal</string>
+    <string name="palette_lcd">hijau lcd</string>
+    <string name="palette_lime">limau</string>
+    <string name="palette_lavender">lavender</string>
+    <string name="palette_ice">es</string>
+
+    <string name="note_dim">redup</string>
+    <string name="note_accent">aksen</string>
+    <string name="note_blue">biru</string>
+    <string name="note_green">hijau</string>
+    <string name="note_red">merah</string>
+    <string name="note_acid">asam</string>
+
+    <string name="sound_click">klik</string>
+    <string name="sound_pads">pad</string>
+    <string name="sound_chip">chip</string>
+    <string name="sound_typewriter">mesin tik</string>
+    <string name="sound_glass">kaca</string>
+
+    <string name="menu">menu</string>
+    <string name="achievements">pencapaian</string>
+    <string name="achievements_count">%1$d dari %2$d terbuka</string>
+    <string name="author_menu">pesan dari pembuat</string>
+    <string name="your_stats">statistikmu</string>
+    <string name="record">catatan</string>
+    <string name="new_tag">baru</string>
+
+    <string name="ach_first">langkah pertama</string>
+    <string name="ach_first_about">Selesaikan 1 sudoku.</string>
+    <string name="ach_warmup">pemanasan</string>
+    <string name="ach_warmup_about">Selesaikan 5 sudoku di mudah atau lebih tinggi.</string>
+    <string name="ach_regular">pemain tetap</string>
+    <string name="ach_regular_about">Selesaikan 10 sudoku di sedang atau lebih tinggi.</string>
+    <string name="ach_hardboiled">tahan banting</string>
+    <string name="ach_hardboiled_about">Selesaikan 5 sudoku di sulit atau lebih tinggi.</string>
+    <string name="ach_specialist">ahli</string>
+    <string name="ach_specialist_about">Selesaikan 1 sudoku di ahli.</string>
+    <string name="ach_veteran">veteran</string>
+    <string name="ach_veteran_about">Selesaikan 10 sudoku di ahli.</string>
+    <string name="ach_flawless">sempurna</string>
+    <string name="ach_flawless_about">Selesaikan sudoku dengan 0 kesalahan.</string>
+    <string name="ach_nohelp">tanpa bantuan</string>
+    <string name="ach_nohelp_about">Selesaikan sedang atau lebih tinggi dengan 0 petunjuk.</string>
+    <string name="ach_pure">murni</string>
+    <string name="ach_pure_about">Selesaikan ahli dengan 0 kesalahan dan 0 petunjuk.</string>
+    <string name="ach_speedrun">speedrun</string>
+    <string name="ach_speedrun_about">Selesaikan mudah dalam kurang dari 5 menit.</string>
+    <string name="ach_fasthands">tangan cepat</string>
+    <string name="ach_fasthands_about">Selesaikan sulit dalam kurang dari 15 menit.</string>
+    <string name="ach_notetaker">pencatat</string>
+    <string name="ach_notetaker_about">Gunakan catatan di 10 sudoku yang selesai.</string>
+    <string name="ach_student">murid</string>
+    <string name="ach_student_about">Selesaikan tutorial.</string>
+    <string name="ach_habit">kebiasaan</string>
+    <string name="ach_habit_about">Selesaikan sudoku di 7 hari berbeda.</string>
+    <string name="ach_marathon">maraton</string>
+    <string name="ach_marathon_about">Selesaikan 50 sudoku.</string>
+    <string name="ach_century">seratus</string>
+    <string name="ach_century_about">Selesaikan 100 sudoku.</string>
+
+    <string name="message">pesan</string>
+    <string name="from_the_author">dari pembuat</string>
+    <string name="the_author">pembuat</string>
+    <string name="author_title">kenapa sudoku lagi?</string>
+    <string name="author_message">Ada seribu aplikasi sudoku. Kebanyakan menampilkan iklan setelah setiap teka-teki, mengunci level sulit di balik langganan, atau meminta emailmu sebelum kamu bisa bermain.\n\nAku cuma ingin main sudoku.\n\nJadi yang ini gratis. Semuanya. Tanpa iklan, tanpa akun, tanpa pelacakan, tanpa timer yang menghukummu. Ekstra yang kamu buka di sini didapat dengan bermain, bukan dengan membayar.\n\nIni rilis pertama dari .bgsb. Idenya sederhana: ambil software yang semua orang sudah kenal dan buat versi yang tidak mengganggumu.\n\nTerima kasih sudah bermain.</string>
+    <string name="author_sign">pembuat</string>
+
+    <string name="learn_intro">Cara bermain, dan cara menjadi lebih baik. Tanpa tekanan.</string>
+    <string name="finished_tutorial">aku sudah selesai tutorial</string>
+    <string name="done">selesai</string>
+    <string name="tutorial_finished">tutorial selesai</string>
+
+    <string name="lesson_rules">aturan</string>
+    <string-array name="lesson_rules_text">
+        <item>Isi kisi sehingga setiap baris, setiap kolom, dan setiap kotak 3x3 berisi angka 1 sampai 9.</item>
+        <item>Sebuah angka hanya boleh muncul sekali di barisnya, sekali di kolomnya, dan sekali di kotaknya.</item>
+        <item>Setiap teka-teki di aplikasi ini punya tepat satu solusi. Kamu tidak perlu menebak.</item>
+    </string-array>
+    <string name="lesson_controls">kontrol</string>
+    <string-array name="lesson_controls_text">
+        <item>Ketuk sel, lalu ketuk angka. Angka kecil di bawah setiap angka menunjukkan berapa yang tersisa.</item>
+        <item>CATATAN beralih ke tanda pensil: angka kandidat kecil yang bisa kamu simpan di sel.</item>
+        <item>HAPUS mengosongkan sel. URUNGKAN mundur satu langkah. Semuanya tanpa batas.</item>
+        <item>PETUNJUK menjelaskan langkah logis berikutnya dan menunjukkan tempat yang harus dilihat. Tekan lagi untuk mengisi angka.</item>
+    </string-array>
+    <string name="lesson_naked">tunggal terbuka</string>
+    <string-array name="lesson_naked_text">
+        <item>Lihat satu sel kosong dan daftar angka yang sudah ada di baris, kolom, dan kotaknya.</item>
+        <item>Di sini baris punya 1, 2, dan 3, kolom punya 4, 5, dan 6, dan kotak punya 7 dan 8. Hanya 9 yang tersisa, jadi sel ini 9.</item>
+    </string-array>
+    <string name="lesson_hidden">tunggal tersembunyi</string>
+    <string-array name="lesson_hidden_text">
+        <item>Pilih satu angka dan satu kotak, lalu tanya: di mana angka ini bisa masuk?</item>
+        <item>Angka 5 di baris 2 dan 3 serta di kolom 2 dan 3 memblokir semua sel lain di kotak kiri atas. Angka 5 harus masuk ke sudut.</item>
+        <item>Ini teknik paling berguna dalam permainan. Periksa setiap angka dari 1 sampai 9 di semua kotak.</item>
+    </string-array>
+    <string name="lesson_pair">pasangan terbuka</string>
+    <string-array name="lesson_pair_text">
+        <item>Dua sel dalam satu baris hanya punya dua kandidat yang sama: 2 dan 7.</item>
+        <item>Satu adalah 2 dan yang lain adalah 7, jadi tidak ada sel lain di baris itu yang bisa 2 atau 7. Coret keduanya.</item>
+        <item>Ide yang sama berlaku untuk tiga sel dan tiga angka (tiga terbuka).</item>
+    </string-array>
+    <string name="lesson_pointing">pasangan penunjuk</string>
+    <string-array name="lesson_pointing_text">
+        <item>Di kotak kiri, 4 hanya bisa masuk di baris atas.</item>
+        <item>Jadi angka 4 di baris itu harus ada di dalam kotak ini. Hapus 4 dari sisa baris.</item>
+        <item>Ini juga berlaku sebaliknya: jika sebuah baris hanya mengizinkan angka di dalam satu kotak, hapus angka itu dari sisa kotak tersebut.</item>
+    </string-array>
+    <string name="lesson_xwing">x-wing</string>
+    <string-array name="lesson_xwing_text">
+        <item>Cari angka yang punya tepat dua sel mungkin di satu baris, dan dua kolom yang sama di baris lain.</item>
+        <item>Empat sel itu membentuk persegi panjang. Angka itu masuk di dua sudut yang berseberangan, jadi kamu bisa menghapusnya dari sisa kedua kolom.</item>
+        <item>Kamu butuh ini di teka-teki ahli. Gunakan catatan untuk melihatnya.</item>
+    </string-array>
+    <string name="lesson_tips">tips</string>
+    <string-array name="lesson_tips_text">
+        <item>Mulai dari angka yang paling sering muncul. Tempat tersisanya paling sedikit.</item>
+        <item>Cari tunggal tersembunyi sebelum menulis catatan. Catatan di papan kosong memperlambatmu.</item>
+        <item>Saat menulis catatan, tulis semuanya untuk satu sel. Catatan setengah-setengah menyebabkan kesalahan.</item>
+        <item>Buntu? Cari kotak, baris, atau kolom yang hanya punya dua atau tiga sel kosong.</item>
+        <item>Jangan pernah menebak. Jika dua pilihan tampak benar, ada langkah yang belum kamu lihat.</item>
+        <item>Istirahatlah. Pandangan segar menemukan langkah yang terlewat.</item>
+    </string-array>
+</resources>

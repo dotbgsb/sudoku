@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">sudoku</string>
+    <string name="title">sudoku.</string>
+
+    <string name="diff_easy">facile</string>
+    <string name="diff_medium">moyen</string>
+    <string name="diff_hard">difficile</string>
+    <string name="diff_specialist">expert</string>
+
+    <string name="quick_play">partie rapide</string>
+    <string name="more">plus</string>
+    <string name="learn">apprendre</string>
+    <string name="extras">bonus</string>
+    <string name="extras_count">bonus (%d)</string>
+    <string name="settings">réglages</string>
+    <string name="saved_game">partie en cours</string>
+    <string name="progress">progression</string>
+    <string name="continue_game">reprendre</string>
+    <string name="building">création…</string>
+    <string name="best_time">record %s</string>
+    <string name="best_none">record --:--</string>
+    <string name="solved_count">%d résolus</string>
+    <string name="resume_title">reprendre ?</string>
+    <string name="resume_body">Ta partie en cours (%1$s) en est à %2$s. Une nouvelle partie la remplace.</string>
+    <string name="resume_continue">reprendre %s</string>
+    <string name="resume_new">nouvelle partie : %s</string>
+
+    <string name="undo">annuler</string>
+    <string name="erase">effacer</string>
+    <string name="notes">notes</string>
+    <string name="hint">indice</string>
+    <string name="mistakes_hints">erreurs %1$d · indices %2$d</string>
+    <string name="notes_on">notes activées. les chiffres sont ajoutés en petit.</string>
+    <string name="hint_wrong">Ce %d est faux. Appuie encore sur indice pour le corriger.</string>
+    <string name="hint_naked">Singleton nu : seul le %d va ici. Les autres chiffres sont déjà dans sa ligne, sa colonne ou son carré. Appuie encore sur indice pour le placer.</string>
+    <string name="hint_hidden_row">Singleton caché : le %d n\'a plus qu\'une place dans cette ligne. Appuie encore sur indice pour le placer.</string>
+    <string name="hint_hidden_col">Singleton caché : le %d n\'a plus qu\'une place dans cette colonne. Appuie encore sur indice pour le placer.</string>
+    <string name="hint_hidden_box">Singleton caché : le %d n\'a plus qu\'une place dans ce carré. Appuie encore sur indice pour le placer.</string>
+    <string name="hint_reveal">Pas d\'étape simple ici. Cette case est un %d. Appuie encore sur indice pour le placer.</string>
+    <string name="result">résultat</string>
+    <string name="solved">résolu.</string>
+    <string name="new_best">nouveau record</string>
+    <string name="unlocked">débloqué</string>
+    <string name="home">accueil</string>
+    <string name="next">suivant</string>
+
+    <string name="kicker_options">options</string>
+    <string name="kicker_bonus">bonus</string>
+    <string name="kicker_extras">bonus</string>
+    <string name="kicker_tutorial">tutoriel</string>
+    <string name="look">apparence</string>
+    <string name="theme">thème</string>
+    <string name="theme_auto">auto</string>
+    <string name="theme_dark">sombre</string>
+    <string name="theme_light">clair</string>
+    <string name="palette">palette</string>
+    <string name="note_color">couleur des notes</string>
+    <string name="locked_colors">Les couleurs verrouillées se gagnent avec les succès dans bonus.</string>
+    <string name="sound">son</string>
+    <string name="vibration">vibration</string>
+    <string name="sound_pack">pack de sons</string>
+    <string name="locked_item">%s · verrouillé</string>
+    <string name="unlock_with">Pour débloquer : %s</string>
+    <string name="game">jeu</string>
+    <string name="show_timer">afficher le chrono</string>
+    <string name="show_mistakes">afficher les erreurs</string>
+    <string name="highlight_same">surligner les chiffres identiques</string>
+    <string name="highlight_peers">surligner ligne, colonne et carré</string>
+    <string name="clear_notes">effacer les notes après un chiffre</string>
+    <string name="language">langue</string>
+    <string name="language_system">langue du système</string>
+
+    <string name="kind_palette">palette</string>
+    <string name="kind_notes">couleur des notes</string>
+    <string name="kind_sound">pack de sons</string>
+
+    <string name="palette_mustard">moutarde</string>
+    <string name="palette_flip">orange flip</string>
+    <string name="palette_cobalt">cobalt</string>
+    <string name="palette_signal">rouge signal</string>
+    <string name="palette_lcd">vert lcd</string>
+    <string name="palette_lime">citron vert</string>
+    <string name="palette_lavender">lavande</string>
+    <string name="palette_ice">glace</string>
+
+    <string name="note_dim">discret</string>
+    <string name="note_accent">accent</string>
+    <string name="note_blue">bleu</string>
+    <string name="note_green">vert</string>
+    <string name="note_red">rouge</string>
+    <string name="note_acid">acide</string>
+
+    <string name="sound_click">clic</string>
+    <string name="sound_pads">pads</string>
+    <string name="sound_chip">chip</string>
+    <string name="sound_typewriter">machine à écrire</string>
+    <string name="sound_glass">verre</string>
+
+    <string name="menu">menu</string>
+    <string name="achievements">succès</string>
+    <string name="achievements_count">%1$d sur %2$d débloqués</string>
+    <string name="author_menu">message de l\'auteur</string>
+    <string name="your_stats">tes statistiques</string>
+    <string name="record">historique</string>
+    <string name="new_tag">nouveau</string>
+
+    <string name="ach_first">premiers pas</string>
+    <string name="ach_first_about">Résous 1 sudoku.</string>
+    <string name="ach_warmup">échauffement</string>
+    <string name="ach_warmup_about">Résous 5 sudokus en facile ou plus.</string>
+    <string name="ach_regular">habitué</string>
+    <string name="ach_regular_about">Résous 10 sudokus en moyen ou plus.</string>
+    <string name="ach_hardboiled">dur à cuire</string>
+    <string name="ach_hardboiled_about">Résous 5 sudokus en difficile ou plus.</string>
+    <string name="ach_specialist">expert</string>
+    <string name="ach_specialist_about">Résous 1 sudoku en expert.</string>
+    <string name="ach_veteran">vétéran</string>
+    <string name="ach_veteran_about">Résous 10 sudokus en expert.</string>
+    <string name="ach_flawless">sans faute</string>
+    <string name="ach_flawless_about">Résous un sudoku avec 0 erreur.</string>
+    <string name="ach_nohelp">sans aide</string>
+    <string name="ach_nohelp_about">Résous moyen ou plus avec 0 indice.</string>
+    <string name="ach_pure">pur</string>
+    <string name="ach_pure_about">Résous expert avec 0 erreur et 0 indice.</string>
+    <string name="ach_speedrun">speedrun</string>
+    <string name="ach_speedrun_about">Résous facile en moins de 5 minutes.</string>
+    <string name="ach_fasthands">mains rapides</string>
+    <string name="ach_fasthands_about">Résous difficile en moins de 15 minutes.</string>
+    <string name="ach_notetaker">preneur de notes</string>
+    <string name="ach_notetaker_about">Utilise les notes dans 10 sudokus résolus.</string>
+    <string name="ach_student">élève</string>
+    <string name="ach_student_about">Termine le tutoriel.</string>
+    <string name="ach_habit">habitude</string>
+    <string name="ach_habit_about">Résous des sudokus sur 7 jours différents.</string>
+    <string name="ach_marathon">marathon</string>
+    <string name="ach_marathon_about">Résous 50 sudokus.</string>
+    <string name="ach_century">centenaire</string>
+    <string name="ach_century_about">Résous 100 sudokus.</string>
+
+    <string name="message">message</string>
+    <string name="from_the_author">de l\'auteur</string>
+    <string name="the_author">l\'auteur</string>
+    <string name="author_title">pourquoi encore un sudoku ?</string>
+    <string name="author_message">Il existe mille applis de sudoku. La plupart affichent une pub après chaque grille, bloquent les niveaux difficiles derrière un abonnement ou demandent ton email avant de jouer.\n\nJe voulais juste jouer au sudoku.\n\nAlors celle-ci est gratuite. Entièrement. Pas de pub, pas de compte, pas de pistage, pas de chrono qui te punit. Les bonus que tu débloques ici se gagnent en jouant, pas en payant.\n\nC\'est la première sortie de .bgsb. L\'idée est simple : prendre un logiciel que tout le monde connaît et en faire une version qui ne te dérange pas.\n\nMerci de jouer.</string>
+    <string name="author_sign">l\'auteur</string>
+
+    <string name="learn_intro">Comment jouer, et comment progresser. Sans pression.</string>
+    <string name="finished_tutorial">j\'ai fini le tutoriel</string>
+    <string name="done">fait</string>
+    <string name="tutorial_finished">tutoriel terminé</string>
+
+    <string name="lesson_rules">les règles</string>
+    <string-array name="lesson_rules_text">
+        <item>Remplis la grille pour que chaque ligne, chaque colonne et chaque carré 3x3 contienne les chiffres de 1 à 9.</item>
+        <item>Un chiffre ne peut apparaître qu\'une fois dans sa ligne, une fois dans sa colonne et une fois dans son carré.</item>
+        <item>Chaque grille de cette appli a une seule solution. Tu n\'as jamais besoin de deviner.</item>
+    </string-array>
+    <string name="lesson_controls">les commandes</string>
+    <string-array name="lesson_controls_text">
+        <item>Touche une case, puis un chiffre. Le petit nombre sous chaque chiffre indique combien il en reste.</item>
+        <item>NOTES passe aux annotations : de petits chiffres candidats que tu peux garder dans une case.</item>
+        <item>EFFACER vide une case. ANNULER revient d\'un pas. Rien n\'est limité.</item>
+        <item>INDICE explique la prochaine étape logique et montre où regarder. Appuie encore pour placer le chiffre.</item>
+    </string-array>
+    <string name="lesson_naked">singleton nu</string>
+    <string-array name="lesson_naked_text">
+        <item>Regarde une case vide et liste les chiffres déjà présents dans sa ligne, sa colonne et son carré.</item>
+        <item>Ici la ligne a 1, 2 et 3, la colonne a 4, 5 et 6, et le carré a 7 et 8. Il ne reste que 9, donc la case est 9.</item>
+    </string-array>
+    <string name="lesson_hidden">singleton caché</string>
+    <string-array name="lesson_hidden_text">
+        <item>Choisis un chiffre et un carré, puis demande-toi : où peut aller ce chiffre ?</item>
+        <item>Les 5 des lignes 2 et 3 et des colonnes 2 et 3 bloquent toutes les autres cases du carré en haut à gauche. Le 5 va dans le coin.</item>
+        <item>C\'est la technique la plus utile du jeu. Cherche chaque chiffre de 1 à 9 dans tous les carrés.</item>
+    </string-array>
+    <string name="lesson_pair">paire nue</string>
+    <string-array name="lesson_pair_text">
+        <item>Deux cases d\'une ligne ont seulement les deux mêmes candidats : 2 et 7.</item>
+        <item>L\'une est 2 et l\'autre est 7, donc aucune autre case de la ligne ne peut être 2 ou 7. Barre-les.</item>
+        <item>La même idée marche avec trois cases et trois chiffres (un triplet nu).</item>
+    </string-array>
+    <string name="lesson_pointing">paire pointante</string>
+    <string-array name="lesson_pointing_text">
+        <item>Dans le carré de gauche, le 4 ne peut aller que dans la ligne du haut.</item>
+        <item>Donc le 4 de cette ligne est forcément dans ce carré. Retire le 4 du reste de la ligne.</item>
+        <item>Ça marche aussi dans l\'autre sens : si une ligne n\'accepte un chiffre que dans un carré, retire-le du reste de ce carré.</item>
+    </string-array>
+    <string name="lesson_xwing">x-wing</string>
+    <string-array name="lesson_xwing_text">
+        <item>Trouve un chiffre qui a exactement deux cases possibles dans une ligne, et les deux mêmes colonnes dans une autre ligne.</item>
+        <item>Ces quatre cases forment un rectangle. Le chiffre occupe deux coins opposés, donc tu peux le retirer du reste des deux colonnes.</item>
+        <item>Tu en as besoin pour les grilles expert. Utilise les notes pour le voir.</item>
+    </string-array>
+    <string name="lesson_tips">conseils</string>
+    <string-array name="lesson_tips_text">
+        <item>Commence par les chiffres qui apparaissent le plus. Il leur reste le moins de places.</item>
+        <item>Cherche les singletons cachés avant d\'écrire des notes. Des notes sur une grille vide te ralentissent.</item>
+        <item>Quand tu notes une case, note tous les candidats. Des notes à moitié causent des erreurs.</item>
+        <item>Bloqué ? Cherche un carré, une ligne ou une colonne avec seulement deux ou trois cases vides.</item>
+        <item>Ne devine jamais. Si deux options semblent justes, il y a une étape que tu n\'as pas encore vue.</item>
+        <item>Fais une pause. Un regard neuf trouve l\'étape qui t\'a échappé.</item>
+    </string-array>
+</resources>

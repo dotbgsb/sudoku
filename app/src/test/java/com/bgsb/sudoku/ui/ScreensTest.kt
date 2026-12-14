@@ -53,7 +53,7 @@ class ScreensTest {
 
     private fun startGame(level: String) {
         open(level)
-        if (rule.onAllNodesWithText("CONTINUE?").fetchSemanticsNodes().isNotEmpty()) open("NEW $level GAME")
+        if (rule.onAllNodesWithText("CONTINUE?").fetchSemanticsNodes().isNotEmpty()) open("NEW GAME: $level")
         rule.waitUntil(10_000) { rule.onAllNodesWithText("UNDO").fetchSemanticsNodes().isNotEmpty() }
     }
 

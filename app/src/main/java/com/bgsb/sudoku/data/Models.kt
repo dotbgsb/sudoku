@@ -19,6 +19,7 @@ data class Settings(
     val highlightSame: Boolean = true,
     val highlightPeers: Boolean = true,
     val autoRemoveNotes: Boolean = true,
+    val language: String = "",
 )
 
 @Serializable

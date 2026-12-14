@@ -63,5 +63,5 @@ fun Page(
 fun clock(seconds: Long): String {
     val m = seconds / 60
     val s = seconds % 60
-    return if (m >= 100) "99:59" else "%02d:%02d".format(m, s)
+    return if (m >= 100) "99:59" else String.format(java.util.Locale.ROOT, "%02d:%02d", m, s)
 }

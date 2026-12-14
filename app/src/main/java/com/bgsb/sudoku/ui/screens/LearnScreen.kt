@@ -1,5 +1,10 @@
 package com.bgsb.sudoku.ui.screens
 
+import com.bgsb.sudoku.ui.rewardText
+import com.bgsb.sudoku.ui.text
+import androidx.compose.ui.res.stringArrayResource
+import androidx.compose.ui.res.stringResource
+import com.bgsb.sudoku.R
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -31,7 +36,7 @@ import com.bgsb.sudoku.ui.theme.Type
 
 private class Diagram(val rows: Int, val cols: Int, val thick: Int, val cells: (Int) -> Cell)
 
-private class Lesson(val tag: String, val title: String, val text: List<String>, val diagram: Diagram? = null)
+private class Lesson(val tag: String, val title: Int, val text: Int, val diagram: Diagram? = null)
 
 private fun notes(vararg d: Int) = d.fold(0) { m, x -> m or Sudoku.bit(x) }
 
@@ -108,86 +113,43 @@ private val pointing = Diagram(3, 9, 3) { i ->
 
 private val lessons = listOf(
     Lesson(
-        "01", "the rules",
-        listOf(
-            "Fill the grid so every row, every column and every 3x3 box has the numbers 1 to 9.",
-            "A number can appear only once in its row, once in its column and once in its box.",
-            "Every puzzle in this app has exactly one solution. You never need to guess.",
-        ),
+        "01", R.string.lesson_rules, R.array.lesson_rules_text,
         rules,
     ),
     Lesson(
-        "02", "the controls",
-        listOf(
-            "Tap a cell, then tap a number. The small digit under each number shows how many are left.",
-            "NOTES switches to pencil marks: small candidate numbers you can keep in a cell.",
-            "ERASE clears a cell. UNDO steps back. Nothing is limited.",
-            "HINT explains the next logical step and highlights where to look. Press it again to place the number.",
-        ),
+        "02", R.string.lesson_controls, R.array.lesson_controls_text,
     ),
     Lesson(
-        "03", "naked single",
-        listOf(
-            "Look at one empty cell and list what its row, column and box already have.",
-            "Here the row has 1, 2, 3, the column has 4, 5, 6 and the box has 7, 8. Only 9 is left, so the cell is 9.",
-        ),
+        "03", R.string.lesson_naked, R.array.lesson_naked_text,
         nakedSingle,
     ),
     Lesson(
-        "04", "hidden single",
-        listOf(
-            "Pick one number and one box, then ask: where can this number go?",
-            "The 5s in rows 2 and 3 and in columns 2 and 3 block every other cell in the top left box. The 5 must go in the corner.",
-            "This is the most useful technique in the game. Scan each number from 1 to 9 across all boxes.",
-        ),
+        "04", R.string.lesson_hidden, R.array.lesson_hidden_text,
         hiddenSingle,
     ),
     Lesson(
-        "05", "naked pair",
-        listOf(
-            "Two cells in a row have only the same two candidates: 2 and 7.",
-            "One of them is 2 and the other is 7, so no other cell in that row can be 2 or 7. Cross them out.",
-            "The same idea works with three cells and three numbers (a naked triple).",
-        ),
+        "05", R.string.lesson_pair, R.array.lesson_pair_text,
         nakedPair,
     ),
     Lesson(
-        "06", "pointing pair",
-        listOf(
-            "In the left box, 4 can only go in the top row.",
-            "So the 4 of that row must be inside this box. Remove 4 from the rest of the row.",
-            "It also works the other way: if a row allows a number only inside one box, remove it from the rest of that box.",
-        ),
+        "06", R.string.lesson_pointing, R.array.lesson_pointing_text,
         pointing,
     ),
     Lesson(
-        "07", "x-wing",
-        listOf(
-            "Find a number that has exactly two possible cells in one row, and the same two columns in another row.",
-            "Those four cells form a rectangle. The number takes two opposite corners, so you can remove it from the rest of both columns.",
-            "You need this on specialist puzzles. Use notes to see it.",
-        ),
+        "07", R.string.lesson_xwing, R.array.lesson_xwing_text,
     ),
     Lesson(
-        "08", "tips",
-        listOf(
-            "Start with the numbers that already appear the most. They have the fewest places left.",
-            "Scan for hidden singles before you write notes. Notes on an empty board slow you down.",
-            "When you write notes, write all of them for a cell. Half notes cause mistakes.",
-            "Stuck? Look for a box, row or column with only two or three empty cells.",
-            "Never guess. If two options both look right, there is a step you have not seen yet.",
-            "Take a break. A fresh look finds the step you missed.",
-        ),
+        "08", R.string.lesson_tips, R.array.lesson_tips_text,
     ),
 )
 
 @Composable
 fun LearnScreen(model: AppModel) {
     val c = LocalColors.current
-    Page("03 // tutorial", "learn", { model.back() }) {
-        Txt("// how to play, and how to get better. no pressure.", Type.small, c.fgDim)
+    Page("03 // " + stringResource(R.string.kicker_tutorial), stringResource(R.string.learn), { model.back() }) {
+        Txt("// " + stringResource(R.string.learn_intro), Type.small, c.fgDim)
         lessons.forEach { lesson ->
-            SectionTitle(lesson.tag, lesson.title)
+            SectionTitle(lesson.tag, stringResource(lesson.title))
             Frame {
                 lesson.diagram?.let { d ->
                     Board(
@@ -200,7 +162,7 @@ fun LearnScreen(model: AppModel) {
                     Spacer(Modifier.height(14.dp))
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    lesson.text.forEach { line ->
+                    stringArrayResource(lesson.text).forEach { line ->
                         Row {
                             Txt(">", Type.body, c.accent, Modifier.width(18.dp))
                             Txt(line, Type.body, c.fg)
@@ -212,18 +174,18 @@ fun LearnScreen(model: AppModel) {
         Spacer(Modifier.height(4.dp))
         if (model.stats.tutorialDone) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Tag("done", TagStyle.LIME)
+                Tag(stringResource(R.string.done), TagStyle.LIME)
                 Spacer(Modifier.width(8.dp))
-                Txt("tutorial finished", Type.small, c.fgDim)
+                Txt(stringResource(R.string.tutorial_finished), Type.small, c.fgDim)
             }
         } else {
-            TextKey("i finished the tutorial", { model.tutorialDone() }, Modifier.fillMaxWidth(), style = KeyStyle.ACCENT, height = 52.dp)
+            TextKey(stringResource(R.string.finished_tutorial), { model.tutorialDone() }, Modifier.fillMaxWidth(), style = KeyStyle.ACCENT, height = 52.dp)
         }
         model.unlockedNotice.forEach { a ->
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Tag("unlocked", TagStyle.ACCENT)
+                Tag(stringResource(R.string.unlocked), TagStyle.ACCENT)
                 Spacer(Modifier.width(8.dp))
-                Txt("${a.kind.label}: ${Rewards.rewardName(a)}", Type.small, c.fg)
+                Txt("${a.kind.text()}: ${a.rewardText()}", Type.small, c.fg)
             }
         }
     }

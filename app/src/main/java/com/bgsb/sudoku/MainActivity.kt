@@ -1,6 +1,10 @@
 package com.bgsb.sudoku
 
+import android.content.Context
+import android.content.res.Configuration
 import android.os.Bundle
+import com.bgsb.sudoku.data.Storage
+import java.util.Locale
 import android.view.HapticFeedbackConstants
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -36,6 +40,18 @@ import com.bgsb.sudoku.ui.theme.SudokuTheme
 
 class MainActivity : ComponentActivity() {
     private val model: AppModel by viewModels()
+
+    override fun attachBaseContext(base: Context) {
+        val tag = Storage(base).settings().language
+        if (tag.isEmpty()) return super.attachBaseContext(base)
+        val locale = Locale.forLanguageTag(tag)
+        Locale.setDefault(locale)
+        val config = Configuration(base.resources.configuration).apply {
+            setLocale(locale)
+            setLayoutDirection(locale)
+        }
+        super.attachBaseContext(base.createConfigurationContext(config))
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge(

@@ -1,5 +1,13 @@
 package com.bgsb.sudoku.ui.screens
 
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.runtime.CompositionLocalProvider
+import com.bgsb.sudoku.ui.rewardText
+import com.bgsb.sudoku.ui.name
+import com.bgsb.sudoku.ui.text
+import androidx.compose.ui.res.stringResource
+import com.bgsb.sudoku.R
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -93,7 +101,7 @@ fun GameScreen(model: AppModel) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TextKey("<", { model.back() }, style = KeyStyle.GHOST, height = 40.dp)
                 Spacer(Modifier.width(10.dp))
-                Tag(game.difficulty.label, TagStyle.ACCENT)
+                Tag(game.difficulty.text(), TagStyle.ACCENT)
                 Spacer(Modifier.weight(1f))
                 if (s.showTimer) Lcd { SevenSeg(clock(game.elapsed), 28.dp) }
             }
@@ -127,11 +135,11 @@ fun GameScreen(model: AppModel) {
                     ) {
                         Txt("?", Type.key.copy(fontSize = 18.sp), c.accent)
                         Spacer(Modifier.width(10.dp))
-                        Txt(hint.message, Type.small, c.fg)
+                        Txt(hint.text(), Type.small, c.fg)
                     }
                 } else {
                     Txt(
-                        if (game.notesMode) "// notes on. numbers go in as small marks." else "mistakes ${game.mistakes} · hints ${game.hints}",
+                        if (game.notesMode) "// " + stringResource(R.string.notes_on) else stringResource(R.string.mistakes_hints, game.mistakes, game.hints),
                         Type.small,
                         c.fgDim,
                         Modifier.padding(top = 12.dp),
@@ -142,12 +150,13 @@ fun GameScreen(model: AppModel) {
             Spacer(Modifier.weight(1f))
 
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                TextKey("undo", { act(game.undo()) }, Modifier.weight(1f), enabled = game.canUndo, sfx = null)
-                TextKey("erase", { act(game.erase()) }, Modifier.weight(1f), sfx = null)
-                TextKey("notes", { game.notesMode = !game.notesMode }, Modifier.weight(1f), style = if (game.notesMode) KeyStyle.PAD else KeyStyle.KEY, led = game.notesMode)
-                TextKey("hint", { act(game.hint()) }, Modifier.weight(1f), style = KeyStyle.ACCENT, sfx = null)
+                TextKey(stringResource(R.string.undo), { act(game.undo()) }, Modifier.weight(1f), enabled = game.canUndo, sfx = null)
+                TextKey(stringResource(R.string.erase), { act(game.erase()) }, Modifier.weight(1f), sfx = null)
+                TextKey(stringResource(R.string.notes), { game.notesMode = !game.notesMode }, Modifier.weight(1f), style = if (game.notesMode) KeyStyle.PAD else KeyStyle.KEY, led = game.notesMode)
+                TextKey(stringResource(R.string.hint), { act(game.hint()) }, Modifier.weight(1f), style = KeyStyle.ACCENT, sfx = null)
             }
 
+            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
             Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 for (d in 1..9) {
                     val left = game.remaining(d)
@@ -165,6 +174,7 @@ fun GameScreen(model: AppModel) {
                         }
                     }
                 }
+            }
             }
         }
 
@@ -211,29 +221,29 @@ private fun WinOverlay(model: AppModel, game: Game) {
             .padding(20.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Frame(Modifier.fillMaxWidth(), head = "result", headAccent = game.difficulty.label, frameColor = c.accent, shadowColor = c.accentDeep) {
+        Frame(Modifier.fillMaxWidth(), head = stringResource(R.string.result), headAccent = game.difficulty.text(), frameColor = c.accent, shadowColor = c.accentDeep) {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Txt("SOLVED.", Type.display, c.fg)
+                Txt(stringResource(R.string.solved).uppercase(), Type.display, c.fg)
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Lcd { SevenSeg(clock(win.time), 34.dp) }
                     Spacer(Modifier.width(12.dp))
-                    if (win.best) Tag("new best", TagStyle.LIME)
+                    if (win.best) Tag(stringResource(R.string.new_best), TagStyle.LIME)
                 }
-                Txt("mistakes ${win.mistakes} · hints ${win.hints}", Type.body, c.fgDim)
+                Txt(stringResource(R.string.mistakes_hints, win.mistakes, win.hints), Type.body, c.fgDim)
                 if (win.unlocked.isNotEmpty()) {
-                    Txt("UNLOCKED", Type.kicker, c.accent)
+                    Txt(stringResource(R.string.unlocked).uppercase(), Type.kicker, c.accent)
                     win.unlocked.forEach { a ->
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            Tag(a.kind.label, TagStyle.ACCENT)
+                            Tag(a.kind.text(), TagStyle.ACCENT)
                             Spacer(Modifier.width(8.dp))
-                            Txt("${a.title} → ${Rewards.rewardName(a)}", Type.small, c.fg)
+                            Txt("${a.name()} → ${a.rewardText()}", Type.small, c.fg)
                         }
                     }
                 }
                 Spacer(Modifier.height(4.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    TextKey("home", { model.closeGame() }, Modifier.weight(1f))
-                    TextKey("next", {
+                    TextKey(stringResource(R.string.home), { model.closeGame() }, Modifier.weight(1f))
+                    TextKey(stringResource(R.string.next), {
                         val d = game.difficulty
                         model.closeGame()
                         model.newGame(d)

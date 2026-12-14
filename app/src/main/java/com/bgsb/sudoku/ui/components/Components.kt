@@ -1,5 +1,7 @@
 package com.bgsb.sudoku.ui.components
 
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.foundation.text.BasicText
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -46,6 +48,7 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.bgsb.sudoku.audio.Sfx
 import com.bgsb.sudoku.ui.theme.Bgsb
 import com.bgsb.sudoku.ui.theme.LocalColors
@@ -147,7 +150,12 @@ fun TextKey(
     sfx: Sfx? = Sfx.TAP,
 ) {
     Key(onClick, modifier, style, enabled, height, sfx, led) { ink ->
-        Txt(label.uppercase(), Type.key, ink, maxLines = 1)
+        BasicText(
+            label.uppercase(),
+            style = Type.key.copy(color = ink),
+            maxLines = 1,
+            autoSize = TextAutoSize.StepBased(minFontSize = 8.sp, maxFontSize = Type.key.fontSize, stepSize = 0.5.sp),
+        )
     }
 }
 

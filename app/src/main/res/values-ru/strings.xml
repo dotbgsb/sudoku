@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">судоку</string>
+    <string name="title">судоку.</string>
+
+    <string name="diff_easy">легко</string>
+    <string name="diff_medium">средне</string>
+    <string name="diff_hard">сложно</string>
+    <string name="diff_specialist">эксперт</string>
+
+    <string name="quick_play">быстрая игра</string>
+    <string name="more">ещё</string>
+    <string name="learn">обучение</string>
+    <string name="extras">бонусы</string>
+    <string name="extras_count">бонусы (%d)</string>
+    <string name="settings">настройки</string>
+    <string name="saved_game">сохранённая игра</string>
+    <string name="progress">прогресс</string>
+    <string name="continue_game">продолжить</string>
+    <string name="building">создаю…</string>
+    <string name="best_time">рекорд %s</string>
+    <string name="best_none">рекорд --:--</string>
+    <string name="solved_count">решено: %d</string>
+    <string name="resume_title">продолжить?</string>
+    <string name="resume_body">Ваша сохранённая игра (%1$s) на отметке %2$s. Новая игра заменит её.</string>
+    <string name="resume_continue">продолжить: %s</string>
+    <string name="resume_new">новая игра: %s</string>
+
+    <string name="undo">отмена</string>
+    <string name="erase">стереть</string>
+    <string name="notes">заметки</string>
+    <string name="hint">подсказка</string>
+    <string name="mistakes_hints">ошибки %1$d · подсказки %2$d</string>
+    <string name="notes_on">заметки включены. цифры ставятся маленькими пометками.</string>
+    <string name="hint_wrong">Цифра %d здесь неверна. Нажмите подсказку ещё раз, чтобы исправить.</string>
+    <string name="hint_naked">Открытая одиночка: сюда подходит только %d. Все остальные цифры уже есть в строке, столбце или блоке. Нажмите подсказку ещё раз, чтобы поставить её.</string>
+    <string name="hint_hidden_row">Скрытая одиночка: у %d осталось только одно место в этой строке. Нажмите подсказку ещё раз, чтобы поставить её.</string>
+    <string name="hint_hidden_col">Скрытая одиночка: у %d осталось только одно место в этом столбце. Нажмите подсказку ещё раз, чтобы поставить её.</string>
+    <string name="hint_hidden_box">Скрытая одиночка: у %d осталось только одно место в этом блоке. Нажмите подсказку ещё раз, чтобы поставить её.</string>
+    <string name="hint_reveal">Простого шага здесь нет. В этой клетке %d. Нажмите подсказку ещё раз, чтобы поставить её.</string>
+    <string name="result">результат</string>
+    <string name="solved">решено.</string>
+    <string name="new_best">новый рекорд</string>
+    <string name="unlocked">открыто</string>
+    <string name="home">меню</string>
+    <string name="next">дальше</string>
+
+    <string name="kicker_options">опции</string>
+    <string name="kicker_bonus">бонус</string>
+    <string name="kicker_extras">бонусы</string>
+    <string name="kicker_tutorial">обучение</string>
+    <string name="look">вид</string>
+    <string name="theme">тема</string>
+    <string name="theme_auto">авто</string>
+    <string name="theme_dark">тёмная</string>
+    <string name="theme_light">светлая</string>
+    <string name="palette">палитра</string>
+    <string name="note_color">цвет заметок</string>
+    <string name="locked_colors">Закрытые цвета открываются достижениями в бонусах.</string>
+    <string name="sound">звук</string>
+    <string name="vibration">вибрация</string>
+    <string name="sound_pack">набор звуков</string>
+    <string name="locked_item">%s · закрыто</string>
+    <string name="unlock_with">Чтобы открыть: %s</string>
+    <string name="game">игра</string>
+    <string name="show_timer">показывать таймер</string>
+    <string name="show_mistakes">показывать ошибки</string>
+    <string name="highlight_same">выделять одинаковые цифры</string>
+    <string name="highlight_peers">выделять строку, столбец и блок</string>
+    <string name="clear_notes">убирать заметки после ввода цифры</string>
+    <string name="language">язык</string>
+    <string name="language_system">как в системе</string>
+
+    <string name="kind_palette">палитра</string>
+    <string name="kind_notes">цвет заметок</string>
+    <string name="kind_sound">набор звуков</string>
+
+    <string name="palette_mustard">горчица</string>
+    <string name="palette_flip">флип</string>
+    <string name="palette_cobalt">кобальт</string>
+    <string name="palette_signal">алый</string>
+    <string name="palette_lcd">lcd</string>
+    <string name="palette_lime">лайм</string>
+    <string name="palette_lavender">лаванда</string>
+    <string name="palette_ice">лёд</string>
+
+    <string name="note_dim">тусклый</string>
+    <string name="note_accent">акцент</string>
+    <string name="note_blue">синий</string>
+    <string name="note_green">зелёный</string>
+    <string name="note_red">красный</string>
+    <string name="note_acid">кислотный</string>
+
+    <string name="sound_click">щелчок</string>
+    <string name="sound_pads">пэды</string>
+    <string name="sound_chip">чип</string>
+    <string name="sound_typewriter">печатная машинка</string>
+    <string name="sound_glass">стекло</string>
+
+    <string name="menu">меню</string>
+    <string name="achievements">достижения</string>
+    <string name="achievements_count">открыто %1$d из %2$d</string>
+    <string name="author_menu">послание от автора</string>
+    <string name="your_stats">ваша статистика</string>
+    <string name="record">рекорды</string>
+    <string name="new_tag">новое</string>
+
+    <string name="ach_first">первые шаги</string>
+    <string name="ach_first_about">Решите 1 судоку.</string>
+    <string name="ach_warmup">разминка</string>
+    <string name="ach_warmup_about">Решите 5 судоку на лёгком уровне или выше.</string>
+    <string name="ach_regular">завсегдатай</string>
+    <string name="ach_regular_about">Решите 10 судоку на среднем уровне или выше.</string>
+    <string name="ach_hardboiled">крепкий орешек</string>
+    <string name="ach_hardboiled_about">Решите 5 судоку на сложном уровне или выше.</string>
+    <string name="ach_specialist">эксперт</string>
+    <string name="ach_specialist_about">Решите 1 судоку на уровне эксперт.</string>
+    <string name="ach_veteran">ветеран</string>
+    <string name="ach_veteran_about">Решите 10 судоку на уровне эксперт.</string>
+    <string name="ach_flawless">без ошибок</string>
+    <string name="ach_flawless_about">Решите судоку с 0 ошибок.</string>
+    <string name="ach_nohelp">без помощи</string>
+    <string name="ach_nohelp_about">Решите средний уровень или выше с 0 подсказок.</string>
+    <string name="ach_pure">чистота</string>
+    <string name="ach_pure_about">Решите эксперт с 0 ошибок и 0 подсказок.</string>
+    <string name="ach_speedrun">спидран</string>
+    <string name="ach_speedrun_about">Решите лёгкий уровень меньше чем за 5 минут.</string>
+    <string name="ach_fasthands">быстрые руки</string>
+    <string name="ach_fasthands_about">Решите сложный уровень меньше чем за 15 минут.</string>
+    <string name="ach_notetaker">конспектор</string>
+    <string name="ach_notetaker_about">Используйте заметки в 10 решённых судоку.</string>
+    <string name="ach_student">ученик</string>
+    <string name="ach_student_about">Пройдите обучение.</string>
+    <string name="ach_habit">привычка</string>
+    <string name="ach_habit_about">Решайте судоку в 7 разных дней.</string>
+    <string name="ach_marathon">марафон</string>
+    <string name="ach_marathon_about">Решите 50 судоку.</string>
+    <string name="ach_century">сотня</string>
+    <string name="ach_century_about">Решите 100 судоку.</string>
+
+    <string name="message">послание</string>
+    <string name="from_the_author">от автора</string>
+    <string name="the_author">автор</string>
+    <string name="author_title">зачем ещё одно судоку?</string>
+    <string name="author_message">Приложений судоку тысячи. Большинство показывают рекламу после каждой головоломки, прячут сложные уровни за подпиской или просят email до начала игры.\n\nЯ просто хотел играть в судоку.\n\nПоэтому это приложение бесплатное. Полностью. Без рекламы, без аккаунта, без слежки, без таймеров, которые наказывают. Бонусы здесь открываются игрой, а не деньгами.\n\nЭто первый релиз .bgsb. Идея простая: взять программу, которую все знают, и сделать версию, которая не мешает.\n\nСпасибо, что играете.</string>
+    <string name="author_sign">автор</string>
+
+    <string name="learn_intro">Как играть и как играть лучше. Без спешки.</string>
+    <string name="finished_tutorial">я прошёл обучение</string>
+    <string name="done">готово</string>
+    <string name="tutorial_finished">обучение пройдено</string>
+
+    <string name="lesson_rules">правила</string>
+    <string-array name="lesson_rules_text">
+        <item>Заполните сетку так, чтобы в каждой строке, каждом столбце и каждом блоке 3x3 были цифры от 1 до 9.</item>
+        <item>Цифра может встречаться только один раз в строке, один раз в столбце и один раз в блоке.</item>
+        <item>У каждой головоломки здесь ровно одно решение. Угадывать никогда не нужно.</item>
+    </string-array>
+    <string name="lesson_controls">управление</string>
+    <string-array name="lesson_controls_text">
+        <item>Нажмите на клетку, затем на цифру. Маленькое число под каждой цифрой показывает, сколько их осталось.</item>
+        <item>ЗАМЕТКИ включают карандашные пометки: маленькие цифры-кандидаты внутри клетки.</item>
+        <item>СТЕРЕТЬ очищает клетку. ОТМЕНА возвращает на шаг назад. Ограничений нет.</item>
+        <item>ПОДСКАЗКА объясняет следующий логический шаг и показывает, куда смотреть. Нажмите ещё раз, чтобы поставить цифру.</item>
+    </string-array>
+    <string name="lesson_naked">открытая одиночка</string>
+    <string-array name="lesson_naked_text">
+        <item>Посмотрите на пустую клетку и перечислите цифры, которые уже есть в её строке, столбце и блоке.</item>
+        <item>Здесь в строке есть 1, 2 и 3, в столбце 4, 5 и 6, а в блоке 7 и 8. Осталась только 9, значит в клетке 9.</item>
+    </string-array>
+    <string name="lesson_hidden">скрытая одиночка</string>
+    <string-array name="lesson_hidden_text">
+        <item>Выберите одну цифру и один блок и спросите себя: куда может встать эта цифра?</item>
+        <item>Пятёрки в строках 2 и 3 и в столбцах 2 и 3 закрывают все остальные клетки левого верхнего блока. Пятёрка должна стоять в углу.</item>
+        <item>Это самый полезный приём в игре. Проверяйте каждую цифру от 1 до 9 во всех блоках.</item>
+    </string-array>
+    <string name="lesson_pair">открытая пара</string>
+    <string-array name="lesson_pair_text">
+        <item>В двух клетках строки только одни и те же два кандидата: 2 и 7.</item>
+        <item>В одной из них 2, в другой 7, поэтому другие клетки этой строки не могут быть 2 или 7. Вычеркните их.</item>
+        <item>Та же идея работает для трёх клеток и трёх цифр (открытая тройка).</item>
+    </string-array>
+    <string name="lesson_pointing">указывающая пара</string>
+    <string-array name="lesson_pointing_text">
+        <item>В левом блоке 4 может стоять только в верхней строке.</item>
+        <item>Значит, 4 этой строки обязательно внутри этого блока. Уберите 4 из остальной части строки.</item>
+        <item>Работает и наоборот: если строка допускает цифру только внутри одного блока, уберите её из остальной части блока.</item>
+    </string-array>
+    <string name="lesson_xwing">x-wing</string>
+    <string-array name="lesson_xwing_text">
+        <item>Найдите цифру, у которой ровно две возможные клетки в одной строке и те же два столбца в другой строке.</item>
+        <item>Эти четыре клетки образуют прямоугольник. Цифра стоит в двух противоположных углах, поэтому её можно убрать из остальных клеток обоих столбцов.</item>
+        <item>Это нужно на уровне эксперт. Используйте заметки, чтобы увидеть приём.</item>
+    </string-array>
+    <string name="lesson_tips">советы</string>
+    <string-array name="lesson_tips_text">
+        <item>Начинайте с цифр, которые встречаются чаще всего. У них меньше всего свободных мест.</item>
+        <item>Ищите скрытые одиночки до заметок. Заметки на пустом поле замедляют.</item>
+        <item>Если пишете заметки, пишите все кандидаты для клетки. Неполные заметки ведут к ошибкам.</item>
+        <item>Застряли? Найдите блок, строку или столбец всего с двумя-тремя пустыми клетками.</item>
+        <item>Никогда не угадывайте. Если два варианта кажутся верными, вы пропустили какой-то шаг.</item>
+        <item>Сделайте перерыв. Свежий взгляд найдёт пропущенный шаг.</item>
+    </string-array>
+</resources>

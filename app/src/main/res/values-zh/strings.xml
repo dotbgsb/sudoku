@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">数独</string>
+    <string name="title">数独.</string>
+
+    <string name="diff_easy">简单</string>
+    <string name="diff_medium">中等</string>
+    <string name="diff_hard">困难</string>
+    <string name="diff_specialist">专家</string>
+
+    <string name="quick_play">快速开始</string>
+    <string name="more">更多</string>
+    <string name="learn">学习</string>
+    <string name="extras">额外</string>
+    <string name="extras_count">额外 (%d)</string>
+    <string name="settings">设置</string>
+    <string name="saved_game">已保存的游戏</string>
+    <string name="progress">进度</string>
+    <string name="continue_game">继续</string>
+    <string name="building">生成中…</string>
+    <string name="best_time">最佳 %s</string>
+    <string name="best_none">最佳 --:--</string>
+    <string name="solved_count">已完成 %d</string>
+    <string name="resume_title">继续游戏？</string>
+    <string name="resume_body">你保存的游戏（%1$s）进行到 %2$s。开始新游戏会覆盖它。</string>
+    <string name="resume_continue">继续%s</string>
+    <string name="resume_new">新游戏：%s</string>
+
+    <string name="undo">撤销</string>
+    <string name="erase">擦除</string>
+    <string name="notes">笔记</string>
+    <string name="hint">提示</string>
+    <string name="mistakes_hints">错误 %1$d · 提示 %2$d</string>
+    <string name="notes_on">笔记已开启。数字会以小标记填入。</string>
+    <string name="hint_wrong">这个 %d 是错的。再按一次提示来修正。</string>
+    <string name="hint_naked">唯余法：这里只能填 %d。其他数字已经出现在它的行、列或宫中。再按一次提示来填入。</string>
+    <string name="hint_hidden_row">排除法：%d 在这一行只剩一个位置。再按一次提示来填入。</string>
+    <string name="hint_hidden_col">排除法：%d 在这一列只剩一个位置。再按一次提示来填入。</string>
+    <string name="hint_hidden_box">排除法：%d 在这一宫只剩一个位置。再按一次提示来填入。</string>
+    <string name="hint_reveal">这里没有简单的步骤。这个格子是 %d。再按一次提示来填入。</string>
+    <string name="result">结果</string>
+    <string name="solved">完成.</string>
+    <string name="new_best">新纪录</string>
+    <string name="unlocked">已解锁</string>
+    <string name="home">主页</string>
+    <string name="next">下一局</string>
+
+    <string name="kicker_options">选项</string>
+    <string name="kicker_bonus">奖励</string>
+    <string name="kicker_extras">额外</string>
+    <string name="kicker_tutorial">教程</string>
+    <string name="look">外观</string>
+    <string name="theme">主题</string>
+    <string name="theme_auto">自动</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_light">浅色</string>
+    <string name="palette">配色</string>
+    <string name="note_color">笔记颜色</string>
+    <string name="locked_colors">锁定的颜色可通过额外中的成就解锁。</string>
+    <string name="sound">声音</string>
+    <string name="vibration">振动</string>
+    <string name="sound_pack">音效包</string>
+    <string name="locked_item">%s · 未解锁</string>
+    <string name="unlock_with">解锁条件：%s</string>
+    <string name="game">游戏</string>
+    <string name="show_timer">显示计时器</string>
+    <string name="show_mistakes">显示错误</string>
+    <string name="highlight_same">高亮相同数字</string>
+    <string name="highlight_peers">高亮行、列和宫</string>
+    <string name="clear_notes">填数后清除笔记</string>
+    <string name="language">语言</string>
+    <string name="language_system">跟随系统</string>
+
+    <string name="kind_palette">配色</string>
+    <string name="kind_notes">笔记颜色</string>
+    <string name="kind_sound">音效包</string>
+
+    <string name="palette_mustard">芥末黄</string>
+    <string name="palette_flip">翻转橙</string>
+    <string name="palette_cobalt">钴蓝</string>
+    <string name="palette_signal">信号红</string>
+    <string name="palette_lcd">液晶绿</string>
+    <string name="palette_lime">青柠</string>
+    <string name="palette_lavender">薰衣草</string>
+    <string name="palette_ice">冰蓝</string>
+
+    <string name="note_dim">暗淡</string>
+    <string name="note_accent">强调色</string>
+    <string name="note_blue">蓝色</string>
+    <string name="note_green">绿色</string>
+    <string name="note_red">红色</string>
+    <string name="note_acid">荧光</string>
+
+    <string name="sound_click">咔嗒</string>
+    <string name="sound_pads">鼓垫</string>
+    <string name="sound_chip">芯片</string>
+    <string name="sound_typewriter">打字机</string>
+    <string name="sound_glass">玻璃</string>
+
+    <string name="menu">菜单</string>
+    <string name="achievements">成就</string>
+    <string name="achievements_count">已解锁 %1$d / %2$d</string>
+    <string name="author_menu">作者的话</string>
+    <string name="your_stats">你的统计</string>
+    <string name="record">记录</string>
+    <string name="new_tag">新</string>
+
+    <string name="ach_first">第一步</string>
+    <string name="ach_first_about">完成 1 局数独。</string>
+    <string name="ach_warmup">热身</string>
+    <string name="ach_warmup_about">在简单或更高难度完成 5 局数独。</string>
+    <string name="ach_regular">常客</string>
+    <string name="ach_regular_about">在中等或更高难度完成 10 局数独。</string>
+    <string name="ach_hardboiled">硬汉</string>
+    <string name="ach_hardboiled_about">在困难或更高难度完成 5 局数独。</string>
+    <string name="ach_specialist">专家</string>
+    <string name="ach_specialist_about">在专家难度完成 1 局数独。</string>
+    <string name="ach_veteran">老手</string>
+    <string name="ach_veteran_about">在专家难度完成 10 局数独。</string>
+    <string name="ach_flawless">完美无瑕</string>
+    <string name="ach_flawless_about">以 0 错误完成一局数独。</string>
+    <string name="ach_nohelp">无需帮助</string>
+    <string name="ach_nohelp_about">以 0 提示完成中等或更高难度。</string>
+    <string name="ach_pure">纯粹</string>
+    <string name="ach_pure_about">以 0 错误和 0 提示完成专家难度。</string>
+    <string name="ach_speedrun">速通</string>
+    <string name="ach_speedrun_about">在 5 分钟内完成简单难度。</string>
+    <string name="ach_fasthands">快手</string>
+    <string name="ach_fasthands_about">在 15 分钟内完成困难难度。</string>
+    <string name="ach_notetaker">笔记达人</string>
+    <string name="ach_notetaker_about">在 10 局完成的数独中使用笔记。</string>
+    <string name="ach_student">学生</string>
+    <string name="ach_student_about">完成教程。</string>
+    <string name="ach_habit">习惯</string>
+    <string name="ach_habit_about">在 7 个不同的日子完成数独。</string>
+    <string name="ach_marathon">马拉松</string>
+    <string name="ach_marathon_about">完成 50 局数独。</string>
+    <string name="ach_century">百局</string>
+    <string name="ach_century_about">完成 100 局数独。</string>
+
+    <string name="message">留言</string>
+    <string name="from_the_author">来自作者</string>
+    <string name="the_author">作者</string>
+    <string name="author_title">为什么又一个数独？</string>
+    <string name="author_message">数独应用有成千上万个。大多数会在每局之后弹广告，把高难度关卡锁在订阅后面，或者要你先留下邮箱才能玩。\n\n我只是想玩数独。\n\n所以这个应用是免费的。全部免费。没有广告，没有账号，没有追踪，没有惩罚你的计时器。这里能解锁的额外内容靠游戏获得，而不是靠付费。\n\n这是 .bgsb 的第一个作品。想法很简单：把大家都熟悉的软件，做成一个不打扰你的版本。\n\n感谢你来玩。</string>
+    <string name="author_sign">作者</string>
+
+    <string name="learn_intro">怎么玩，以及怎么变得更强。没有压力。</string>
+    <string name="finished_tutorial">我完成了教程</string>
+    <string name="done">完成</string>
+    <string name="tutorial_finished">教程已完成</string>
+
+    <string name="lesson_rules">规则</string>
+    <string-array name="lesson_rules_text">
+        <item>填满网格，使每一行、每一列和每个 3x3 宫都包含数字 1 到 9。</item>
+        <item>一个数字在它的行、列和宫中都只能出现一次。</item>
+        <item>本应用的每个谜题都只有唯一解。你永远不需要猜。</item>
+    </string-array>
+    <string name="lesson_controls">操作</string>
+    <string-array name="lesson_controls_text">
+        <item>点一个格子，再点一个数字。每个数字下面的小数字表示还剩几个。</item>
+        <item>笔记切换为铅笔标记：可以在格子里记下小的候选数字。</item>
+        <item>擦除清空一个格子。撤销退回一步。都没有次数限制。</item>
+        <item>提示会说明下一步的逻辑并标出该看哪里。再按一次即可填入数字。</item>
+    </string-array>
+    <string name="lesson_naked">唯余法</string>
+    <string-array name="lesson_naked_text">
+        <item>看一个空格，列出它所在的行、列和宫里已经有的数字。</item>
+        <item>这里行中有 1、2、3，列中有 4、5、6，宫中有 7、8。只剩 9，所以这个格子是 9。</item>
+    </string-array>
+    <string name="lesson_hidden">排除法</string>
+    <string-array name="lesson_hidden_text">
+        <item>选一个数字和一个宫，然后问：这个数字能放在哪里？</item>
+        <item>第 2、3 行和第 2、3 列的 5 挡住了左上宫的其他格子。5 只能放在角上。</item>
+        <item>这是游戏里最有用的技巧。在所有宫里逐个检查 1 到 9。</item>
+    </string-array>
+    <string name="lesson_pair">显性数对</string>
+    <string-array name="lesson_pair_text">
+        <item>一行中有两个格子只有相同的两个候选数：2 和 7。</item>
+        <item>一个是 2，另一个是 7，所以这一行的其他格子不能是 2 或 7。把它们划掉。</item>
+        <item>同样的思路适用于三个格子和三个数字（显性三数组）。</item>
+    </string-array>
+    <string name="lesson_pointing">区块排除</string>
+    <string-array name="lesson_pointing_text">
+        <item>在左边的宫里，4 只能放在最上面一行。</item>
+        <item>所以这一行的 4 一定在这个宫里。把 4 从这一行的其他格子中删掉。</item>
+        <item>反过来也成立：如果一行只允许某个数字出现在一个宫里，就把它从这个宫的其他格子中删掉。</item>
+    </string-array>
+    <string name="lesson_xwing">X-Wing</string>
+    <string-array name="lesson_xwing_text">
+        <item>找一个数字，它在一行中正好有两个可能的格子，而在另一行中也正好在相同的两列。</item>
+        <item>这四个格子组成一个矩形。这个数字占据两个对角，所以可以把它从这两列的其他格子中删掉。</item>
+        <item>专家难度的谜题需要用到它。用笔记来发现它。</item>
+    </string-array>
+    <string name="lesson_tips">技巧</string>
+    <string-array name="lesson_tips_text">
+        <item>从出现次数最多的数字开始。它们剩下的位置最少。</item>
+        <item>写笔记之前先找排除法。在空盘上写笔记会拖慢你。</item>
+        <item>写笔记时，把一个格子的候选数全部写上。只写一半会导致错误。</item>
+        <item>卡住了？找一个只剩两三个空格的宫、行或列。</item>
+        <item>永远不要猜。如果两个选项看起来都对，说明还有一步你没发现。</item>
+        <item>休息一下。换个眼光就能找到漏掉的那一步。</item>
+    </string-array>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">sudoku</string>
+    <string name="author_title">why another sudoku?</string>
+    <string name="author_message">There are a thousand sudoku apps. Most of them show you an ad after every puzzle, lock the hard levels behind a subscription, or ask for your email before you can play.\n\nI just wanted to play sudoku.\n\nSo this one is free. All of it. No ads, no account, no tracking, no timers that punish you. The extras you unlock here are earned by playing, not by paying.\n\nThis is the first release from .bgsb. The idea is simple: take software everyone already knows and make a version that does not bother you.\n\nThanks for playing.</string>
+    <string name="author_sign">// the author</string>
+</resources>
